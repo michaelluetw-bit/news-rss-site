@@ -1,174 +1,151 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "editions": [
     {
-      "label": "2026-11-28",
+      "label": "2026-11-29",
       "publication": "科技日報",
       "url": "./"
     },
     {
-      "label": "2026-11-27 晚報",
-      "publication": "科技晚報",
-      "url": "./"
-    },
-    {
-      "label": "11/27 20:10 ～ 11/28 08:10",
+      "label": "11/28 20:10 ～ 11/29 08:10",
       "publication": "台股雷達早報",
-      "url": "https://tw-radar-site.pages.dev/e/2026-11-28-0810.html"
+      "url": "https://tw-radar-site.pages.dev/e/2026-11-29-0810.html"
     }
   ],
-  "generated_at": "2026-11-28T00:50:23.945344+00:00",
-  "lead": "台股量縮反彈，美股晶片股走強，但美國收緊算力管制可能牽動台灣伺服器與晶圓代工訂單。",
+  "generated_at": "2026-11-29T00:50:21.856864+00:00",
+  "lead": "台股強彈後仍面臨外資賣壓，關稅提案、AI晶片管制與半導體供需變化是今天的觀察重點。",
   "model": "gpt-6.1-terra",
-  "notes": [],
+  "notes": [
+    "昨晚沒有科技晚報，這份總結只合併科技日報與台股雷達早報。"
+  ],
   "points": [
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "台股量縮反彈，外資與官股買盤拉鋸",
-          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88-%E5%9C%8B%E5%AE%B6%E9%9A%8A%E8%AD%B7%E7%9B%A4-%E7%85%A7%E6%A8%A3%E7%8C%9B-%E5%85%AB%E5%A4%A7%E8%A1%8C%E5%BA%AB%E5%86%8D%E7%A0%B8394%E5%84%84-%E9%80%A310%E8%B2%B7-121100559.html"
+          "title": "台股單週反彈逾9%，外資仍大賣",
+          "url": "https://tw.stock.yahoo.com/news/2027%E5%B9%B4%E6%AE%96%E5%88%A9%E7%8E%87%E4%B8%8A%E7%9C%8B8-6-%E5%A4%96%E8%B3%87%E6%92%A42818%E5%84%84%E5%85%83%E8%A1%80%E6%B4%97%E5%8F%B0%E8%82%A1%E8%82%A1%E7%81%BD-%E5%8D%BB118%E5%84%84%E6%8E%83%E9%80%99%E6%AA%94-%E5%9C%8B%E6%B3%B0%E9%87%91-133000917.html"
         },
         {
           "publication": "台股雷達早報",
-          "title": "美股AI與晶片股反彈，費半大漲",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5655793"
+          "title": "美國就業數據將出爐，關注利率預期",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B11%E6%9C%88%E9%9D%9E%E8%BE%B2%E6%96%B0%E5%A2%9E%E4%BA%BA%E6%95%B8%E4%BC%B0%E6%B8%9B%E5%8D%8A%E8%87%B38-2%E8%90%AC-%E5%A4%B1%E6%A5%AD%E7%8E%87%E6%96%99%E5%8D%87%E8%87%B34-2-234730311.html"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "美股科技股修正，資金轉向防禦類股",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E8%B3%87%E9%87%91%E5%A4%A7%E8%BD%89%E5%90%91-%E9%98%B2%E7%A6%A6%E6%80%A7%E9%A1%9E%E8%82%A1%E9%80%86%E5%8B%A2%E6%BC%B2%E9%80%BE-%E6%88%90%E5%BC%95%E7%99%BC%E5%B4%A9%E7%9B%A4%E8%AD%A6%E8%A8%8A-134346399.html"
         }
       ],
-      "text": "台積電撐盤帶動台股上漲，但成交量萎縮，外資十一月賣超逾兆元。美股費半上漲４．６９％、台積電ＡＤＲ上漲３．２１％，但台指期夜盤仍收跌，後續須觀察資金是否回流。",
-      "title": "台股反彈仍待資金回流"
-    },
-    {
-      "sources": [
-        {
-          "publication": "科技日報",
-          "title": "美國收緊海外 AI 算力租賃管制，限制中國企業遠端使用輝達晶片",
-          "url": "https://technews.tw/2026/11/27/us-curbs-china-remote-compute-rentals-new-regulations-crackdowns-secure-ai-race-advantage/"
-        },
-        {
-          "publication": "科技日報",
-          "title": "報導：算力出口管制恐拖慢中國 AI 模型開發，與領先者差距可能擴大至九個月",
-          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/beijings-ai-ambitions-are-under-threat-as-models-may-fall-behind-by-up-to-nine-months-versus-competitors-chinese-ai-labs-are-under-heavy-fire-from-export-controls-maturing-chip-stacks-and-a-distillation-crackdown"
-        },
-        {
-          "publication": "科技日報",
-          "title": "NVIDIA 據報暫停搭載自家晶片的伺服器出貨至東南亞四國，以因應美國出口新規",
-          "url": "https://techorange.com/2026/11/27/nvidia-halts-southeast-asia-servers-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        },
-        {
-          "publication": "科技日報",
-          "title": "美國收緊AI晶片遠端存取管制，傳雲端業者出租算力給中企將難購輝達晶片",
-          "url": "https://technews.tw/2026/11/27/nvidia-chip-buyers-told-to-rule-out-chinese-renters-to-purchase-gpus/"
-        },
-        {
-          "publication": "科技晚報",
-          "title": "美國收緊海外 AI 算力租賃管制，限制中國企業遠端使用輝達晶片",
-          "url": "https://technews.tw/2026/11/27/us-curbs-china-remote-compute-rentals-new-regulations-crackdowns-secure-ai-race-advantage/"
-        },
-        {
-          "publication": "科技晚報",
-          "title": "報導：NVIDIA 暫停向東南亞四國出貨搭載其晶片的伺服器，以因應美國出口新規",
-          "url": "https://techorange.com/2026/11/27/nvidia-halts-southeast-asia-servers-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "傳輝達限制東南亞晶片出貨",
-          "url": "https://money.udn.com/money/story/5612/9906791"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "受管制輝達晶片流入中國，台積電訂單受關注",
-          "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E6%9C%80%E5%BC%B7%E6%99%B6%E7%89%87%E4%BC%BA%E6%9C%8D%E5%99%A8%E7%8F%BE%E8%BA%AB%E4%B8%8A%E6%B5%B7-%E8%83%8C%E5%BE%8C%E7%89%BD%E5%87%BA%E9%BB%83%E6%A8%82-132037235.html"
-        }
-      ],
-      "text": "美國收緊中國企業遠端租用海外先進算力的管制，輝達據報要求夥伴暫停向東南亞四國出貨搭載其晶片的伺服器，恢復時間未明。台灣伺服器組裝與零組件廠訂單可能面臨許可審查或交貨延後；另有報導指台積電暫停部分中國先進製程訂單，晶圓代工需求也受關注。算力限制可能拖慢中國模型開發，但落後幅度仍屬推測。",
-      "title": "美國算力管制衝擊訂單"
-    },
-    {
-      "sources": [
-        {
-          "publication": "科技日報",
-          "title": "台積電揭露 A14 製程技術細節與 PDK 進度，預計 2028 年下半年量產",
-          "url": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376876-tsmc-reveals-details-of-a14-manufacturing-compared-to-n2p/"
-        },
-        {
-          "publication": "科技日報",
-          "title": "台積電展示 AI Design Kit，讓 AI 代理運用晶圓製程知識輔助晶片設計",
-          "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-gives-a-sneap-peak-at-ai-design-kit-agentic-ai-with-foundry-expertise"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "川普預定出席台積電亞利桑那廠擴建動土",
-          "url": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E6%95%91%E5%9B%9E%E9%BB%83%E4%BB%81%E5%8B%B3%E5%BE%8C%E6%94%B9%E7%9B%AF%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E7%99%BD%E5%AE%AE%E8%AD%89%E5%AF%A6%E4%B8%8B%E5%91%A8%E8%A6%AA%E8%B5%B4%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E5%B7%9E-%E5%87%BA%E5%B8%AD%E6%93%B4%E5%BB%BA%E5%8B%95%E5%9C%9F%E5%85%B8%E7%A6%AE-150000970.html"
-        }
-      ],
-      "text": "台積電揭露Ａ１４製程細節，預計二○二八年下半年量產，並展示協助ＡＩ代理運用製程知識的設計工具，實際效率成效尚無數據。川普預定出席亞利桑那廠擴建動土，市場也將關注台積電海外投資及成本。",
-      "title": "台積電推進先進製程"
+      "text": "台股單週反彈逾９％，但外資仍大幅賣超，且２７日成交量縮。美股科技股修正、美國就業數據即將公布，都可能影響市場風險偏好與台股後續走勢。",
+      "title": "台股反彈後留意資金動向"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "集邦示警DRAM漲勢收斂，後年恐轉跌",
-          "url": "https://money.udn.com/money/story/5612/9906803"
+          "title": "美擬對台灣課15%新關稅",
+          "url": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E6%93%AC%E5%90%9114%E8%B2%BF%E6%98%93%E5%A4%A5%E4%BC%B4%E9%96%8B%E5%BE%B5%E6%96%B0%E9%97%9C%E7%A8%85-%E5%8F%B0%E7%81%A3%E9%9D%A2%E8%87%A815-%E7%A8%85%E7%8E%87%E8%A1%9D%E6%93%8A-165624094.html"
         }
       ],
-      "text": "集邦示警ＤＲＡＭ漲勢可能收斂，後年恐轉跌。雲端需求與資料中心建置時程出現變數，採購轉趨保守，可能改變台灣記憶體族群的獲利預期。",
-      "title": "記憶體漲勢恐收斂"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "友達華亞廠197億元出售矽品",
-          "url": "https://money.udn.com/money/story/5612/9906758"
-        }
-      ],
-      "text": "友達華亞廠以１９７億元出售給矽品，預估帶來約１０４億元處分利益。這筆交易直接影響友達獲利，也反映面板廠資產活化與封測業布局。",
-      "title": "友達出售廠房影響獲利"
+      "text": "報導稱美國擬對台灣課徵１５％新關稅，目前仍屬提案，尚未確定實施。若落實，電子、機械及傳產出口族群的成本與訂單配置都可能受影響。",
+      "title": "美國對台新關稅仍屬提案"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "主計總處估2027年台灣出口突破1兆美元，AI基礎設施需求持續",
-          "url": "https://finance.technews.tw/2026/11/27/ai-supply-shortage-dgbass-forecasts-next-year-exports-1-trillion-record-high/"
+          "title": "台積電 A14 製程開放客戶導入設計，0.9 版 PDK 與 EDA 工具完成驗證",
+          "url": "https://finance.technews.tw/2026/11/28/tsmc-announces-a14-process-ecosystem-is-ready/"
+        },
+        {
+          "publication": "科技日報",
+          "title": "台積電3奈米與CoWoS產能吃緊，微軟採用英特爾EMIB封裝",
+          "url": "https://finance.technews.tw/2026/11/28/the-battle-for-ai-production-capacity-intensifies/"
         },
         {
           "publication": "台股雷達早報",
-          "title": "台灣今年經濟成長預測上修至13.28%",
-          "url": "https://tw.news.yahoo.com/%E7%B6%93%E6%BF%9F%E6%88%90%E9%95%B7%E7%8E%87%E5%A4%A7%E5%B9%85%E4%B8%8A%E8%AA%BF-%E4%BB%8A%E5%B9%B4%E7%A0%B413-%E6%98%8E%E5%B9%B46-51-193708669.html"
+          "title": "Google新一代TPU傳採客製記憶體，聯發科被點名",
+          "url": "https://news.cnyes.com/news/id/6674598"
         }
       ],
-      "text": "主計總處上修台灣今年經濟成長率預測至１３．２８％，並預估明年商品出口突破１兆美元。ＡＩ基礎設施投資有助半導體供應鏈與整體景氣，但出口管制、融資成本及應用進展仍是變數。",
-      "title": "ＡＩ投資支撐台灣出口"
+      "text": "台積電A14製程已開放客戶導入設計，預計２０２８年下半年量產；另一方面，報導指出３奈米與CoWoS產能吃緊，微軟已選用英特爾EMIB封裝自研晶片。報導另稱Google部分與聯發科合作設計的TPU未來可能採用EMIB，另有客製記憶體合作傳聞，仍須觀察後續確認與供應鏈變化。",
+      "title": "台積電先進製程與封裝受矚目"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "中國PCB廠擴產搶攻AI伺服器供應鏈，銅箔與微型鑽頭可能短缺",
-          "url": "https://www.tomshardware.com/tech-industry/manufacturing/chinas-ai-hardware-push-is-moving-beyond-gpus-to-the-pcbs-underneath-them-beijing-races-to-corner-the-market-on-copper-foil-and-micro-drill-bits-as-board-complexity-explodes"
+          "title": "上海資料中心出現受美國出口管制的 Nvidia Blackwell AI 伺服器機櫃",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+        },
+        {
+          "publication": "科技日報",
+          "title": "中國企業以技嘉製輝達 GB300 機櫃抵押貸款，受限 AI 硬體流向引關注",
+          "url": "https://finance.technews.tw/2026/11/28/chinese-enterprises-use-nvidia-gb300-racks-as-collateral-for-loans/"
         },
         {
           "publication": "台股雷達早報",
-          "title": "智邦擴產並看好明年AI網路需求",
-          "url": "https://money.udn.com/money/story/5710/9906499"
+          "title": "黃仁勳赴美國會，AI晶片管制受關注",
+          "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%B7%B1%E9%99%B7%E8%AA%BF%E6%9F%A5%E9%A2%A8%E6%9A%B4%E6%81%90%E7%BC%BA%E5%B8%AD%E8%BC%9D%E9%81%94gtc-%E5%A4%A7%E6%9C%83%E9%A6%96%E6%AC%A1%E8%90%BD%E5%9C%B0%E8%8F%AF%E7%9B%9B%E9%A0%93-%E7%AE%97%E5%8A%9B%E5%95%86%E6%A9%9F%E8%88%87%E7%BE%8E%E5%9C%8B%E6%88%B0%E7%95%A5%E6%88%90%E7%84%A6%E9%BB%9E-121005448.html"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "台灣AI伺服器流向東南亞，引發法遵關注",
+          "url": "https://money.udn.com/money/story/5612/9908437"
         }
       ],
-      "text": "智邦募資擴產，布局高速交換器、光通訊及機櫃方案，可作為觀察ＡＩ資料中心網通需求的指標。另一方面，中國ＰＣＢ廠加速擴產，報告警告銅箔與微型鑽頭可能短缺，顯示伺服器供應鏈仍有材料與耗材瓶頸。",
-      "title": "ＡＩ網通擴產與材料瓶頸"
+      "text": "報導指出，受美國出口管制的輝達Blackwell設備出現在上海資料中心，其中一座機櫃由技嘉製造，進入中國的管道仍不明。黃仁勳赴美國會及台灣AI伺服器流向東南亞也引發管制與法遵關注，台積電、伺服器及相關零組件供應鏈值得留意。",
+      "title": "AI晶片流向與出口管制升溫"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "野村下修輝達 Rubin 量產與 2026 年出貨預測，仍看好 2027 年 AI 伺服器成長",
+          "url": "https://finance.technews.tw/2026/11/28/rubin-mass-production-progress-falls-short-of-expectations/"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "全球AI融資連兩季縮水",
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%A8%E7%90%83ai%E8%9E%8D%E8%B3%87%E9%80%A3%E5%85%A9%E5%AD%A3%E7%B8%AE%E6%B0%B4-%E5%B8%82%E5%A0%B4%E6%86%82%E9%87%8D%E6%BC%94%E5%8D%83%E7%A6%A7%E5%B9%B4%E7%B6%B2%E8%B7%AF%E6%B3%A1%E6%B2%AB-211822855.html"
+        }
+      ],
+      "text": "野村指出，輝達Rubin量產低於預期，部分機櫃交付延至２０２７年初，並下修２０２６年出貨預測，但上調２０２７年預測。全球AI融資連兩季縮水，若進一步影響算力支出，也可能牽動台灣晶片與伺服器需求預期。",
+      "title": "AI伺服器出貨預期調整"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "TrendForce 預估記憶體價格將於 2027 年趨穩、2028 年下跌",
+          "url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028"
+        }
+      ],
+      "text": "TrendForce預估，記憶體價格可能在２０２７年中後期趨穩，並從２０２８年開始下跌；較悲觀情境下，跌勢可能更早出現。漲價已抑制部分需求，價格走向將影響記憶體製造商獲利與下游成本。",
+      "title": "記憶體價格後勢恐轉弱"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "美國新一輪關稅與晶片政策牽動台股",
-          "url": "https://www.cna.com.tw/news/aopl/202611270242.aspx"
+          "title": "廢除非核家園公投通過",
+          "url": "https://www.cna.com.tw/news/afe/202611280198.aspx"
         }
       ],
-      "text": "美國３０１關稅提案及晶片關稅訊號增加貿易不確定性。電子、紡織等出口產業的成本與競爭條件可能因此改變，仍須留意後續政策。",
-      "title": "美國關稅政策增添變數"
+      "text": "廢除非核家園公投通過，可能影響長期供電與電力設備題材。經濟部強調將審慎作業，不能視為核電會立即重啟。",
+      "title": "核電政策留意後續作業"
+    },
+    {
+      "sources": [
+        {
+          "publication": "台股雷達早報",
+          "title": "房市交易轉冷，新推案規模縮水",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5653756"
+        }
+      ],
+      "text": "房仲銷售額下滑，建商新推案規模也縮水。交易轉冷可能壓抑營建及房仲相關公司的營收與獲利預期。",
+      "title": "房市轉冷影響營建預期"
     }
   ],
   "schema_version": 1
