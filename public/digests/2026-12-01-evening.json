@@ -1,0 +1,3229 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "date": "2026-12-01",
+    "edition": "evening",
+    "generated_at": "2026-12-01T11:50:16.570024+00:00",
+    "provider": "AI Engine",
+    "model": "gpt-6.1-terra",
+    "scanned_articles": 114
+  },
+  "highlights": [
+    {
+      "cluster_id": "cluster_511b909ac4665e97_32",
+      "category": "software_cloud",
+      "title": "OpenAI與Anthropic呼籲限制前沿AI發展速度，Anthropic延後下一代模型預訓練",
+      "original_title": "OpenAI與Anthropic再度呼籲放慢AI發展速度，避免超級智慧失控",
+      "published_at": "2026-12-01T12:12:01+00:00",
+      "freshness_status": "fresh",
+      "importance_score": 8.5,
+      "is_top_story": true,
+      "summary_bullets": [
+        "OpenAI與Anthropic同日呼籲限制頂尖AI能力的提升速度，避免人類喪失對超級智慧的控制。",
+        "Anthropic提出強制風險評估、安全稽核及60至90天模型能力研發等待期等立法建議，並計畫自主試行14天等待期。",
+        "Anthropic為加強模型權重安全與AI對齊，將下一代模型預訓練由11月延至翌年1月，至少延後6週；若未達安全標準，將繼續延後。",
+        "OpenAI主張隨安全技術與人類能力提升逐步調整超級智慧的能力上限；但歐洲AI業者及中國方面先前質疑類似倡議可能鞏固美國大廠優勢。"
+      ],
+      "why_it_matters": "前沿AI業者推動能力限制與外部稽核，可能影響未來模型開發速度、安全標準及市場競爭。",
+      "divergent_views": null,
+      "primary_url": "https://www.ithome.com.tw/news/180915",
+      "primary_content_quality": "extracted",
+      "sources": [
+        {
+          "name": "iThome",
+          "url": "https://www.ithome.com.tw/news/180915",
+          "published_at": "2026-12-01T12:12:01+00:00",
+          "content_quality": "extracted"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster_a766645eb75f6a5c_89",
+      "category": "business_market",
+      "title": "公開資料庫暴露近 20 億筆登入紀錄，含工作階段權杖與多平台帳密",
+      "original_title": "史上最大規模帳密外洩！近 20 億筆登入資料裸奔網路，Google、Netflix 全上榜",
+      "published_at": "2026-12-01T04:40:11+00:00",
+      "freshness_status": "fresh",
+      "importance_score": 8.3,
+      "is_top_story": true,
+      "summary_bullets": [
+        "資安研究員 Jeremiah Fowler 發現一個未加密且未設密碼保護的資料庫，存有近 20 億筆登入紀錄，涵蓋 Google、Netflix、PayPal 等服務。",
+        "資料包含帳密、瀏覽器 Cookie 與工作階段權杖；攻擊者可能利用有效權杖繞過雙重驗證。紀錄可能重複、過期或來自既有外洩事件，不等於受影響的獨立用戶數。",
+        "研究人員推測資料來自感染使用者裝置的竊資惡意軟體，目前沒有證據顯示相關企業系統遭直接入侵。資料庫公開存取已被封鎖，但無法確認此前是否遭下載。"
+      ],
+      "why_it_matters": "大規模憑證與工作階段資料暴露凸顯裝置端竊資及帳號接管風險，單靠更換密碼或雙重驗證未必足以防範。",
+      "divergent_views": null,
+      "primary_url": "https://infosecu.technews.tw/2026/12/01/largest-ever-account-credentials-leak/",
+      "primary_content_quality": "extracted",
+      "sources": [
+        {
+          "name": "科技新報 TechNews",
+          "url": "https://infosecu.technews.tw/2026/12/01/largest-ever-account-credentials-leak/",
+          "published_at": "2026-12-01T04:40:11+00:00",
+          "content_quality": "extracted"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster_ae62946ce1e95fa3_36",
+      "category": "business_market",
+      "title": "韓國11月出口年增100.2%，前11月累計首破1兆美元",
+      "original_title": "AI 商機熱  韓 11 月出口翻倍、全年首度破兆美元",
+      "published_at": "2026-12-01T07:10:25+00:00",
+      "freshness_status": "fresh",
+      "importance_score": 8.2,
+      "is_top_story": true,
+      "summary_bullets": [
+        "據韓國產業通商部數據，11月出口額年增100.2%至1,216.4億美元，前11月累計出口額達1.052兆美元。",
+        "受高頻寬記憶體（HBM）及AI資料中心需求帶動，11月半導體出口額達629.8億美元，創單月新高；電腦出口額年增410.3%。",
+        "11月進口額年增42.4%至730.3億美元，貿易順差達486.1億美元。分析師認為，若AI基礎建設投資未急遽降溫或美中科技衝突未大幅升級，韓國半導體出口可望持續成長。"
+      ],
+      "why_it_matters": "韓國出口表現凸顯AI基礎建設對半導體需求與整體貿易的帶動作用，後續仍取決於AI投資及國際科技競爭走向。",
+      "divergent_views": null,
+      "primary_url": "https://finance.technews.tw/2026/12/01/ai-boom-south-korea-november-exports-double-full-year-1-trillion/",
+      "primary_content_quality": "extracted",
+      "sources": [
+        {
+          "name": "科技新報 TechNews",
+          "url": "https://finance.technews.tw/2026/12/01/ai-boom-south-korea-november-exports-double-full-year-1-trillion/",
+          "published_at": "2026-12-01T07:10:25+00:00",
+          "content_quality": "extracted"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster_51df2229e8ed6b5b_37",
+      "category": "software_cloud",
+      "title": "Nvidia 擬強制海外新興 AI 雲端業者使用工具追蹤晶片部署位置",
+      "original_title": "Nvidia強化出口管制，將追蹤海外AI晶片部署位置",
+      "published_at": "2026-12-01T09:12:56+00:00",
+      "freshness_status": "fresh",
+      "importance_score": 7.4,
+      "is_top_story": true,
+      "summary_bullets": [
+        "據 iThome 報導，Nvidia 宣布擴大出口管制法遵計畫，要求美國境外的新興 AI 雲端服務供應商使用 Fleet Intelligence，以防範晶片走私與違規轉運。",
+        "報導指出，Fleet Intelligence 可驗證 GPU 身分與所在地，目前涵蓋逾 10 萬顆資料中心 GPU；相關資訊將供美國商務部工業暨安全局稽核。",
+        "Nvidia 同時擴充法遵與國家安全管理職務，並持續執行出貨後實地查驗；措施可能增加海外雲端業者的合規要求。"
+      ],
+      "why_it_matters": "若措施落實，AI 晶片的海外部署與流向將受到更嚴密監督，影響雲端業者的採購及營運合規。",
+      "divergent_views": null,
+      "primary_url": "https://www.ithome.com.tw/news/180908",
+      "primary_content_quality": "extracted",
+      "sources": [
+        {
+          "name": "iThome",
+          "url": "https://www.ithome.com.tw/news/180908",
+          "published_at": "2026-12-01T09:12:56+00:00",
+          "content_quality": "extracted"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai_research",
+      "label": "AI / 模型",
+      "icon": "brain",
+      "items": []
+    },
+    {
+      "id": "semiconductor_hardware",
+      "label": "半導體 / 硬體",
+      "icon": "cpu",
+      "items": [
+        {
+          "cluster_id": "cluster_e264e7be79006349_43",
+          "category": "semiconductor_hardware",
+          "title": "晶片產業技術與市場摘要：光互連、車用感測器老化及新創募資動態",
+          "original_title": "Chip Industry Technical Paper Roundup: Dec. 1",
+          "published_at": "2026-12-01T08:01:06+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "資料彙整多項晶片產業報導，包括車用感測器老化、AI 資料中心互連、半導體財報與新創募資，並非單一事件。",
+            "隨 AI 叢集規模擴大，光互連與光路交換被視為突破銅線互連限制的技術方向；車用 AI 工作負載增加也引發安全關鍵感測器壽命疑慮。",
+            "摘要指出，2026 年第三季有 80 家新創企業共募得 85 億美元，部分資金流向資料搬移與記憶體技術；另一項財報彙整涵蓋超過 80 家半導體公司。"
+          ],
+          "why_it_matters": "這些動態反映 AI 運算需求正影響晶片互連、記憶體投資與車用系統可靠性。",
+          "divergent_views": null,
+          "primary_url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Semiconductor Engineering",
+              "url": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-1/",
+              "published_at": "2026-12-01T08:01:06+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software_cloud",
+      "label": "軟體 / Cloud / Developer",
+      "icon": "cloud",
+      "items": [
+        {
+          "cluster_id": "cluster_511b909ac4665e97_32",
+          "category": "software_cloud",
+          "title": "OpenAI與Anthropic呼籲限制前沿AI發展速度，Anthropic延後下一代模型預訓練",
+          "original_title": "OpenAI與Anthropic再度呼籲放慢AI發展速度，避免超級智慧失控",
+          "published_at": "2026-12-01T12:12:01+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 8.5,
+          "is_top_story": true,
+          "summary_bullets": [
+            "OpenAI與Anthropic同日呼籲限制頂尖AI能力的提升速度，避免人類喪失對超級智慧的控制。",
+            "Anthropic提出強制風險評估、安全稽核及60至90天模型能力研發等待期等立法建議，並計畫自主試行14天等待期。",
+            "Anthropic為加強模型權重安全與AI對齊，將下一代模型預訓練由11月延至翌年1月，至少延後6週；若未達安全標準，將繼續延後。",
+            "OpenAI主張隨安全技術與人類能力提升逐步調整超級智慧的能力上限；但歐洲AI業者及中國方面先前質疑類似倡議可能鞏固美國大廠優勢。"
+          ],
+          "why_it_matters": "前沿AI業者推動能力限制與外部稽核，可能影響未來模型開發速度、安全標準及市場競爭。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180915",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180915",
+              "published_at": "2026-12-01T12:12:01+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_51df2229e8ed6b5b_37",
+          "category": "software_cloud",
+          "title": "Nvidia 擬強制海外新興 AI 雲端業者使用工具追蹤晶片部署位置",
+          "original_title": "Nvidia強化出口管制，將追蹤海外AI晶片部署位置",
+          "published_at": "2026-12-01T09:12:56+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": true,
+          "summary_bullets": [
+            "據 iThome 報導，Nvidia 宣布擴大出口管制法遵計畫，要求美國境外的新興 AI 雲端服務供應商使用 Fleet Intelligence，以防範晶片走私與違規轉運。",
+            "報導指出，Fleet Intelligence 可驗證 GPU 身分與所在地，目前涵蓋逾 10 萬顆資料中心 GPU；相關資訊將供美國商務部工業暨安全局稽核。",
+            "Nvidia 同時擴充法遵與國家安全管理職務，並持續執行出貨後實地查驗；措施可能增加海外雲端業者的合規要求。"
+          ],
+          "why_it_matters": "若措施落實，AI 晶片的海外部署與流向將受到更嚴密監督，影響雲端業者的採購及營運合規。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180908",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180908",
+              "published_at": "2026-12-01T09:12:56+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_3c00114ccae85363_62",
+          "category": "software_cloud",
+          "title": "AWS推出AI原生文件、試算表與簡報工具，拓展企業辦公軟體市場",
+          "original_title": "AWS跨足辦公軟體市場，推出AI原生文件、試算表及簡報工具",
+          "published_at": "2026-12-01T09:12:39+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "AWS宣布推出Quick Docs、Quick Sheets與Quick Slides，讓AI代理人與員工共同編輯辦公文件；三款工具預計於未來兩個月陸續開放預覽。",
+            "AI代理人可直接編輯內容、評論並保留修改紀錄，也能連接企業即時資料，提出附來源的更新建議，交由員工確認。",
+            "AWS另推出七大產業專屬AI工具，並與HP合作，預計明年在部分HP AI PC導入可分配雲端與本機運算任務的Quick功能。"
+          ],
+          "why_it_matters": "AWS將企業AI平台延伸至辦公軟體，可能加劇辦公協作與企業AI市場的競爭。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180909",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180909",
+              "published_at": "2026-12-01T09:12:39+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_a428ef0307b703fa_90",
+          "category": "software_cloud",
+          "title": "IBM開源三組Granite文件AI模型，支援頁面結構化、視覺資料擷取與檢索",
+          "original_title": "IBM開源三款Granite文件處理模型，免OCR直接讀取頁面支援視覺檢索",
+          "published_at": "2026-12-01T06:12:07+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "IBM推出三組採Apache 2.0授權的Granite模型，可直接處理文件頁面影像，減少企業建置檢索增強生成應用時對獨立OCR、版面分析與文字切塊工具的依賴。",
+            "Granite Docling V2提供5億與20億參數版本，可將頁面轉成保留位置及閱讀順序的結構化資料；Granite Vision 5.0 4B則可擷取圖表、表格與表單資料。",
+            "Granite Embedding 748M Vision R2可直接將頁面編碼為檢索向量；IBM公布其在8項視覺文件檢索基準的平均nDCG為0.721，使用單張Nvidia H200 GPU每秒可編碼35.3頁。"
+          ],
+          "why_it_matters": "開放模型可望簡化企業文件檢索與AI代理人的建置流程，降低版面或表格資訊在前處理時流失的風險。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180931",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180931",
+              "published_at": "2026-12-01T06:12:07+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_6c9ffe5ab97812e9_42",
+          "category": "software_cloud",
+          "title": "柏克萊資安研究：AI降低網路犯罪門檻，擴大身分冒用與詐騙規模",
+          "original_title": "柏克萊研究揭AI降低網路犯罪門檻，助長身分冒用與大規模詐騙",
+          "published_at": "2026-12-01T08:12:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "加州大學柏克萊分校長期網路安全中心報告指出，AI目前主要讓既有詐騙與身分冒用更容易執行、成本更低，而非催生全新攻擊手法；報告以22名專家參與的桌上演練為基礎。",
+            "報告指出，生成式AI可協助攻擊者快速製作大量客製化釣魚訊息與合成語音；Google另曾觀察到攻擊者在遭入侵的雲端環境運用多代理AI，於不到6小時內竊取數千組第三方登入憑證。",
+            "深偽影音、冒用身分求職及攻擊工具租售，可能增加企業身分驗證與應變負擔；AI加速利用已知漏洞，也可能壓縮企業部署修補程式的時間。"
+          ],
+          "why_it_matters": "AI讓低技術門檻的詐騙與資安攻擊更易擴大規模，企業需強化身分驗證及事件應變能力。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180867",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180867",
+              "published_at": "2026-12-01T08:12:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_3c15cc0087cc9370_33",
+          "category": "software_cloud",
+          "title": "21名密碼學專家成立CIRG，協助因應密碼機制遭破解的風險",
+          "original_title": "21名國際密碼學專家成立獨立審查小組CIRG，協助因應密碼學機制遭破解的風險",
+          "published_at": "2026-12-01T08:12:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "來自學術界與產業界的21名研究人員以個人身分成立獨立密碼學事件審查小組CIRG，將針對密碼機制遭破解時的資訊揭露、溝通與韌性提供建議。",
+            "近期有傳聞指AI可能在公開金鑰密碼分析取得突破，包括與RSA安全性相關的大整數質因數分解，但消息尚未獲證實；CIRG成員Vinod Vaikuntanathan認為部分說法過於誇大或錯誤。",
+            "專家建議高風險系統預先準備替代密碼機制並演練移轉，以提升密碼學韌性與敏捷性。"
+          ],
+          "why_it_matters": "密碼學是通訊與金融系統的基礎，提前建立審查與遷移機制有助於降低未來密碼突破帶來的系統性風險。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180897",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180897",
+              "published_at": "2026-12-01T08:12:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_89a8711f6a2ad972_19",
+          "category": "software_cloud",
+          "title": "台灣電信三雄推出 5G SA 商用服務，導入身分識別加密與網路切片",
+          "original_title": "電信三雄正式推出5G SA獨立組網服務！支援SUCI加密及網路切片",
+          "published_at": "2026-12-01T03:12:04+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.5,
+          "is_top_story": false,
+          "summary_bullets": [
+            "中華電信、遠傳電信與台灣大哥大宣布推出 5G SA 獨立組網服務，採用 5G 基地臺與 5G 核心網路，不再依賴 4G 核心網路作為控制面錨點。",
+            "5G SA 支援 SUCI 訂閱隱藏識別碼機制，可加密用戶的永久識別資訊，降低遭偽基地臺攔截身分資料的風險；用戶須具備支援 5G SA 的手機，並更換 SIM 卡或 eSIM。",
+            "網路切片可依不同場域需求配置頻寬、延遲與服務品質，為大型活動、智慧工廠及企業專網等應用提供差異化連線服務。"
+          ],
+          "why_it_matters": "5G SA 商轉有助電信業者擴展企業專網與差異化服務，並改善行動網路的隱私保護及連線能力。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180923",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180923",
+              "published_at": "2026-12-01T03:12:04+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_41f366a30f0376c0_49",
+          "category": "software_cloud",
+          "title": "迪卡儂外部服務商遭入侵，外洩資料含逾13.7萬個不重複電子郵件地址",
+          "original_title": "迪卡儂外部服務商遭入侵，逾13.7萬筆客戶電子郵件地址外洩",
+          "published_at": "2026-12-01T11:12:46+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "迪卡儂證實，攻擊者於11月22日未經授權存取外部服務供應商持有的客戶資料，影響部分透過法國官網購物的消費者；公司已封鎖遭入侵的存取管道。",
+            "資安研究人員分析攻擊者公開聲稱竊取的資料，發現16萬3,646筆聯絡與配送紀錄，包含約13萬7,549個不重複電子郵件地址，另有超過25萬筆訂單紀錄。迪卡儂表示事件未涉及銀行資料或密碼。",
+            "部分資料包含配送地址細節，可能遭用於假冒物流業者發送釣魚訊息；迪卡儂尚未公布供應商名稱及實際受影響人數。"
+          ],
+          "why_it_matters": "事件凸顯第三方服務供應商的資安風險，以及配送資訊外洩可能助長精準釣魚詐騙。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180912",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180912",
+              "published_at": "2026-12-01T11:12:46+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_d43822ed1f53d620_79",
+          "category": "software_cloud",
+          "title": "新光人壽電子保單下載系統遭未經授權存取，已通報主管機關",
+          "original_title": "新光人壽電子保單下載系統遭未經授權存取",
+          "published_at": "2026-12-01T12:12:19+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "台新新光金控於11月30日晚間公告，子公司新光人壽電子保單下載系統遭未經授權存取。",
+            "新光人壽已啟動防禦措施、進行資安鑑識並通報主管機關，也主動通知受影響客戶及加強反詐騙宣導。",
+            "公司初步評估事件對財務或業務無重大影響；文章未說明受影響客戶人數或資料存取範圍。"
+          ],
+          "why_it_matters": "事件凸顯保險業線上系統的資安與客戶資料風險，後續影響仍取決於鑑識結果。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180917",
+          "primary_content_quality": "summary_only",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180917",
+              "published_at": "2026-12-01T12:12:19+00:00",
+              "content_quality": "summary_only"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_d101b417c084d710_51",
+          "category": "software_cloud",
+          "title": "報導：Grok Build 重寫代理人視窗，支援數百個 AI 代理人並行",
+          "original_title": "Grok Build重寫代理人視窗，支援數百個代理並行運作",
+          "published_at": "2026-12-01T03:12:44+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "據報導，SpaceX 收購 Cursor 後，將相關 AI 程式開發產品整合至 Grok Build 品牌，並重新設計桌面版代理人視窗。",
+            "新版將繁重工作移至獨立執行緒，並捨棄原有 VS Code 架構；SpaceX 表示操作反應速度達舊版 3 倍，可支援數十至數百個代理人並行。",
+            "Grok Build 近期也新增多人專案、應用程式託管與代理人開發套件等功能，擴展 AI 開發工具的協作與部署用途。"
+          ],
+          "why_it_matters": "介面效能與並行能力的提升，可能降低開發者管理大量 AI 程式代理人的操作負擔。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180922",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180922",
+              "published_at": "2026-12-01T03:12:44+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_d368436746f20687_110",
+          "category": "software_cloud",
+          "title": "京都銀行導入生成式 AI 整理客戶面談與 KYC 紀錄，預計 2027 年 2 月達 2400 名使用者",
+          "original_title": "日本京都銀行用GAI快速整理客戶KYC面談紀錄，預計超過2400名行員採用",
+          "published_at": "2026-12-01T02:12:20+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "京都銀行自 2026 年 12 月 3 日起分批導入 Meeting Note，運用大和總研的 AI 語音辨識與摘要服務整理客戶面談紀錄，預計 2027 年 2 月涵蓋 10 至 20 家分行、約 2400 名使用者。",
+            "系統可辨識金融術語與不同發言者，並依需求訪談、客戶提案、合規確認及內部會議等範本產出紀錄；行員須審核逐字稿與摘要後，才寫入客戶關係管理系統。",
+            "銀行表示，11 月少數分行試用時，業務人員文書作業時間減少逾五成；大和總研服務依總錄音時間計費，不限制使用人數。"
+          ],
+          "why_it_matters": "此案例顯示金融機構可結合生成式 AI 與人工審核，縮減合規紀錄的文書負擔。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180921",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180921",
+              "published_at": "2026-12-01T02:12:20+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_339a34843f1380fe_30",
+          "category": "software_cloud",
+          "title": "奈及利亞推出國家級永續申報平臺，整合企業揭露與監管作業",
+          "original_title": "奈及利亞耗時9月打造國家級永續申報平臺，整合企業揭露及推動監管數位化",
+          "published_at": "2026-12-01T06:12:18+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "奈及利亞財務報告委員會推出國家級數位平臺，供企業評估永續報告準備度、提交報告及佐證文件，並協助主管機關追蹤申報進度。",
+            "平臺配合 IFRS S1 永續相關財務資訊及 IFRS S2 氣候資訊揭露準則，規劃分階段導入，並為中小企業提供較簡化的流程。",
+            "計畫由監管機關與 SALI Technologies、RCRA 合作開發，從 2026 年 2 月簽約至 11 月底推出約歷時 9 個月；企業未來可能需要加強跨系統資料整合與查核能力。"
+          ],
+          "why_it_matters": "統一數位申報管道有助改善永續資料分散與人工處理問題，也將提高企業對資料治理及系統整合的需求。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180933",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180933",
+              "published_at": "2026-12-01T06:12:18+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business_market",
+      "label": "市場與產業",
+      "icon": "chart-line",
+      "items": [
+        {
+          "cluster_id": "cluster_a766645eb75f6a5c_89",
+          "category": "business_market",
+          "title": "公開資料庫暴露近 20 億筆登入紀錄，含工作階段權杖與多平台帳密",
+          "original_title": "史上最大規模帳密外洩！近 20 億筆登入資料裸奔網路，Google、Netflix 全上榜",
+          "published_at": "2026-12-01T04:40:11+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 8.3,
+          "is_top_story": true,
+          "summary_bullets": [
+            "資安研究員 Jeremiah Fowler 發現一個未加密且未設密碼保護的資料庫，存有近 20 億筆登入紀錄，涵蓋 Google、Netflix、PayPal 等服務。",
+            "資料包含帳密、瀏覽器 Cookie 與工作階段權杖；攻擊者可能利用有效權杖繞過雙重驗證。紀錄可能重複、過期或來自既有外洩事件，不等於受影響的獨立用戶數。",
+            "研究人員推測資料來自感染使用者裝置的竊資惡意軟體，目前沒有證據顯示相關企業系統遭直接入侵。資料庫公開存取已被封鎖，但無法確認此前是否遭下載。"
+          ],
+          "why_it_matters": "大規模憑證與工作階段資料暴露凸顯裝置端竊資及帳號接管風險，單靠更換密碼或雙重驗證未必足以防範。",
+          "divergent_views": null,
+          "primary_url": "https://infosecu.technews.tw/2026/12/01/largest-ever-account-credentials-leak/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://infosecu.technews.tw/2026/12/01/largest-ever-account-credentials-leak/",
+              "published_at": "2026-12-01T04:40:11+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_ae62946ce1e95fa3_36",
+          "category": "business_market",
+          "title": "韓國11月出口年增100.2%，前11月累計首破1兆美元",
+          "original_title": "AI 商機熱  韓 11 月出口翻倍、全年首度破兆美元",
+          "published_at": "2026-12-01T07:10:25+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 8.2,
+          "is_top_story": true,
+          "summary_bullets": [
+            "據韓國產業通商部數據，11月出口額年增100.2%至1,216.4億美元，前11月累計出口額達1.052兆美元。",
+            "受高頻寬記憶體（HBM）及AI資料中心需求帶動，11月半導體出口額達629.8億美元，創單月新高；電腦出口額年增410.3%。",
+            "11月進口額年增42.4%至730.3億美元，貿易順差達486.1億美元。分析師認為，若AI基礎建設投資未急遽降溫或美中科技衝突未大幅升級，韓國半導體出口可望持續成長。"
+          ],
+          "why_it_matters": "韓國出口表現凸顯AI基礎建設對半導體需求與整體貿易的帶動作用，後續仍取決於AI投資及國際科技競爭走向。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/ai-boom-south-korea-november-exports-double-full-year-1-trillion/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/ai-boom-south-korea-november-exports-double-full-year-1-trillion/",
+              "published_at": "2026-12-01T07:10:25+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_c0c2197d97a2912f_63",
+          "category": "business_market",
+          "title": "台積電與 ASML 攜手開發大型 EUV 光罩，目標 2033 年前實用化",
+          "original_title": "30 年規格首更新！台積電、ASML 開發大型化光罩，拚 2033 年商用化",
+          "published_at": "2026-12-01T02:31:34+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 8.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "台積電與 ASML 推動 EUV 光罩由現行 6 吋正方形擴大為 6 吋乘 12 吋長方形，目標在 2033 年前實現新型曝光設備實用化。",
+            "大型光罩預計增加單次曝光範圍，使曝光工序生產效率提升至現行的兩倍；業者規劃在 2031 年前建立試製產線。",
+            "HOYA、大日本印刷及 Lasertec 等供應商參與開發，三星與英特爾也宣布參與或支持；若計畫成功，將是光罩規格逾 30 年來首次重大更新。"
+          ],
+          "why_it_matters": "大型光罩若能順利商用，可能提升先進晶片微影效率，並帶動曝光設備及光罩供應鏈的規格升級。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/asml-tsmc-euv/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/asml-tsmc-euv/",
+              "published_at": "2026-12-01T02:31:34+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_0604ad315e2c6487_50",
+          "category": "business_market",
+          "title": "報導：川普將出席台積電亞利桑那州第五期擴建工程動土典禮",
+          "original_title": "川普 4 日將赴亞利桑那州出席台積電新廠動土典禮，傳黃仁勳與馬斯克將再度同台",
+          "published_at": "2026-12-01T08:15:30+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "報導指出，美國總統川普將於 12 月 4 日前往鳳凰城，出席台積電亞利桑那州擴建計畫第五期工程的動土典禮；台積電董事長魏哲家及多位高階主管預計與會。",
+            "黃仁勳與馬斯克也傳出可能出席，但報導未確認兩人行程。",
+            "報導稱台積電已將美國晶片製造承諾投資額提高至 2,650 億美元；白宮預估擴建計畫可創造約 1 萬個直接及 1.1 萬個間接工作機會。",
+            "台積電亞利桑那州廠布局有助美國擴大先進晶片本土產能，但計畫早在拜登政府時期便已啟動，並獲《晶片與科學法案》部分財務支持。"
+          ],
+          "why_it_matters": "台積電持續擴建美國產能，將影響先進晶片供應鏈的地域布局及科技業客戶的供貨韌性。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/trump-to-attend-tsmc-new-plant-groundbreaking-ceremony-in-arizona-on-the-4th/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/trump-to-attend-tsmc-new-plant-groundbreaking-ceremony-in-arizona-on-the-4th/",
+              "published_at": "2026-12-01T08:15:30+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_c14053c5a032a0ed_74",
+          "category": "business_market",
+          "title": "Nscale 與騰訊、字節跳動約 30 億美元算力租約面臨美國晶片管制審查",
+          "original_title": "英國新雲端業者 Nscale 與騰訊、字節跳動算力租約，面臨美國晶片新規審查",
+          "published_at": "2026-12-01T08:00:17+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "《金融時報》報導，獲輝達投資的英國雲端業者 Nscale 與中國客戶的算力租賃合約總額約 30 億美元，可能受到美國新規更嚴格審查；路透表示尚無法證實該報導。",
+            "騰訊將透過 Nscale 使用印尼的 6,000 顆輝達 GB300 晶片；字節跳動旗下新加坡子公司則使用挪威資料中心的 2,304 顆 B200 晶片，該合約占 Nscale 2025 年營收約 73%。",
+            "美國新規要求，出口至海外資料中心的先進 AI 晶片與伺服器，若向中國等受管制國家企業提供超過指定門檻的算力，出口商須取得許可；這可能增加 Nscale 的合規與上市風險。"
+          ],
+          "why_it_matters": "美國擴大管制海外資料中心的遠端算力，可能衝擊中國企業取得 AI 運算資源及雲端業者的營收。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/nscales-chinese-ai-deals-face-scrutiny-amid-new-us-chip-controls/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/nscales-chinese-ai-deals-face-scrutiny-amid-new-us-chip-controls/",
+              "published_at": "2026-12-01T08:00:17+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_73e58826e11b80ac_108",
+          "category": "business_market",
+          "title": "Amazon 計畫於 2027 年底對外銷售 Trainium 晶片，改善軟體以挑戰 NVIDIA",
+          "original_title": "Amazon 借 AI 代理重做 Trainium 開發工具，拚 2027 年底對外賣晶片、挑戰 NVIDIA",
+          "published_at": "2026-12-01T05:45:01+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Amazon 計畫建立對外銷售自研 AI 晶片的業務，首批晶片預計於 2027 年底出貨至客戶資料中心；目前 Trainium 主要透過 AWS 出租運算資源。",
+            "Trainium 早期軟體堆疊難用，曾令客戶難以部署模型；Amazon 表示近期在晶片開發軟體方面取得進展，並預計推出 Trainium4。",
+            "Amazon 也計畫收購 AI 新創 Decart AI 的多數技術與團隊，以協助改善軟體問題；據知情人士透露交易金額為 75 億美元，但交易尚未完成，Amazon 未公布金額。"
+          ],
+          "why_it_matters": "若 Amazon 能改善開發工具並取得足夠晶圓代工產能，其對外售晶片計畫可能擴大 AI 硬體市場競爭，但仍須突破 NVIDIA 的 CUDA 生態系優勢。",
+          "divergent_views": null,
+          "primary_url": "https://techorange.com/2026/12/01/amazon-chips-ai-nvidia/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/01/amazon-chips-ai-nvidia/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-01T05:45:01+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_3cab18aee2bd68e1_12",
+          "category": "business_market",
+          "title": "輝達攜手鴻海在美生產 DSX POD 模組化 AI 工廠，預計 2027 年初推出",
+          "original_title": "Nvidia AI 工廠邁入模組化時代，鴻海將率先於美國投產 DSX POD",
+          "published_at": "2026-12-01T10:47:57+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "輝達宣布擴大美國本土製造布局，鴻海將率先在德州休士頓生產採用 DSX POD 參考設計的模組化 AI 工廠貨櫃，預計 2027 年初推出。",
+            "DSX POD 將 Vera Rubin 運算平台、網路、供電與液冷散熱整合至標準化貨櫃；輝達表示，在場址已具備必要基礎設施的前提下，部署時間可從約六個月縮短至最快 14 天。",
+            "模組化設計有助於客戶依需求擴充算力，也使鴻海的 AI 基礎設施業務從伺服器與機櫃製造延伸至整體系統整合。"
+          ],
+          "why_it_matters": "模組化與美國本土製造可能加快 AI 算力部署，並帶動資料中心供應鏈朝整體系統整合發展。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/nvidia-ai-factory-foxconn-dsx-pod/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/nvidia-ai-factory-foxconn-dsx-pod/",
+              "published_at": "2026-12-01T10:47:57+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_844721fb7cf72196_14",
+          "category": "business_market",
+          "title": "Anthropic 未公開 Claude 模型提出格密碼量子攻擊演算法，現行後量子標準暫無實際威脅",
+          "original_title": "未公開 Claude 新模型揭格密碼學弱點，對密碼系統還未構成實際威脅",
+          "published_at": "2026-12-01T05:14:33+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Anthropic 表示，尚未公開的 Claude 模型發現一項格密碼學研究成果，並已公開論文與證明供外界檢驗。",
+            "新量子演算法可在極大金鑰尺寸下，漸近地更快求解部分結構化格問題；但針對 NIST 的 ML-KEM 與 ML-DSA 標準，其運算成本仍遠高於既有攻擊方法。",
+            "Anthropic 與外部密碼學家認為，目前攻擊不會實際危及現行標準，並建議持續轉換至後量子密碼學，同時追蹤後續研究。"
+          ],
+          "why_it_matters": "這項研究顯示 AI 可能協助發現密碼學理論弱點，也凸顯後量子標準需要持續接受檢驗。",
+          "divergent_views": null,
+          "primary_url": "https://infosecu.technews.tw/2026/12/01/initial-assessment-of-anthropic-s-findings-on-lattice-cryptography/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://infosecu.technews.tw/2026/12/01/initial-assessment-of-anthropic-s-findings-on-lattice-cryptography/",
+              "published_at": "2026-12-01T05:14:33+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_99c0973c9de51c10_26",
+          "category": "business_market",
+          "title": "中國將自 12 月 29 日起管制部分腿式機器人、關節及相關軟體技術出口",
+          "original_title": "中國腿式機器人出口新規：符合 7 項指標之一即列管，關節、軟體與技術也要許可",
+          "published_at": "2026-12-01T04:52:46+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "中國商務部與海關總署宣布，部分腿式機器人整機、一體化關節及相關軟體與技術出口須事先申請許可。",
+            "整機符合重量、環境適應性、通訊或機動性能等七項指標之一即列管；特定一體化關節則須同時超過最大扭力 200 牛頓米及每公斤 100 牛頓米的扭力密度門檻。",
+            "軟體與技術管制涵蓋專為各類腿式機器人設計的四類軟體及十類技術，範圍比整機管制更廣；新規可能增加出口申報負擔，並引發海外買家對供應鏈風險的疑慮。"
+          ],
+          "why_it_matters": "新規可能影響中國機器人及相關技術的海外供應，並促使國際買家重新評估採購與供應鏈布局。",
+          "divergent_views": "中國官方強調軍民兩用風險、國家安全與防擴散；產業顧問則指出許可制度可能提醒海外買家注意供應鏈風險。",
+          "primary_url": "https://techorange.com/2026/12/01/china-legged-robot-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/01/china-legged-robot-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-01T04:52:46+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_82ca4fb427cf6f9a_72",
+          "category": "business_market",
+          "title": "Summit 肺癌新藥第三期試驗優於 Keytruda，股價飆漲 92%",
+          "original_title": "Summit 新藥肺癌臨床試驗報捷  股價飆 92%",
+          "published_at": "2026-12-01T04:00:38+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Summit Therapeutics 公布全球第三期肺癌臨床試驗初步結果，其新藥 ivonescimab 合併化療的效果優於默克 Keytruda 合併化療，公司股價當日上漲 92%。",
+            "試驗涵蓋 603 名轉移性鱗狀非小細胞肺癌患者；相較 Keytruda 組，ivonescimab 組病情惡化或死亡風險降低 30%，無惡化存活期中位數延長 4 個月。",
+            "結果凸顯 ivonescimab 挑戰 Keytruda 市場地位的潛力，但其是否改善整體存活率仍待確認，且治療相關不良事件發生率較高。"
+          ],
+          "why_it_matters": "試驗結果可能改變肺癌治療競爭格局，並影響 Summit 與默克的未來營收前景，但仍須觀察整體存活率與安全性數據。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/summit-lung-cancer-trial-success-sends-shares-surging-92/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/summit-lung-cancer-trial-success-sends-shares-surging-92/",
+              "published_at": "2026-12-01T04:00:38+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_115dd5ef8af9087c_93",
+          "category": "business_market",
+          "title": "TrendForce：北美雲端業者追加伺服器記憶體訂單，2026年第三季DRAM營收季增24.5%",
+          "original_title": "北美 CSP 追加訂單驅動，3Q26 DRAM 產業營收季增 24.5%",
+          "published_at": "2026-12-01T06:16:05+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "TrendForce指出，北美雲端服務供應商簽訂多年長約後追加RDIMM訂單，推升一般型DRAM合約價格，帶動第三季產業營收季增24.5%。",
+            "三星以37.8%市占率居首，SK海力士營收季增43.4%，市占率升至28.7%；美光市占率為20.6%。",
+            "TrendForce預估第四季一般型DRAM合約價季增10%至15%，計入高頻寬記憶體（HBM）後，整體合約價季增15%至20%。"
+          ],
+          "why_it_matters": "雲端伺服器需求與記憶體漲價持續推升DRAM供應商營收，也可能增加下游設備業者的成本壓力。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/north-american-csp-additional-orders-drive-3q26-dram-industry-revenue-increase-24-5-qoq/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/north-american-csp-additional-orders-drive-3q26-dram-industry-revenue-increase-24-5-qoq/",
+              "published_at": "2026-12-01T06:16:05+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_69d4d803333687c8_41",
+          "category": "business_market",
+          "title": "中國管制先進人型及帶腿式機器人出口，涵蓋關鍵零組件與技術",
+          "original_title": "中國管制人型、帶腿機器人出口，強化科技戰略布局",
+          "published_at": "2026-12-01T02:45:35+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "中國宣布對具軍民兩用性質的人型及其他帶腿式機器人實施出口管制，相關規定將於12月29日生效，符合管制規格的產品出口須事先申請許可。",
+            "管制規格涉及機器人重量、移動速度及極端溫度下的運作能力，部分輪腿式機器人、一體化關節，以及導航定位、靈巧操作和多機協同等技術也受涵蓋。",
+            "分析師預計今年全球人型機器人出貨量超過5萬台，絕大多數由中國製造；新規可能影響海外採購與機器人供應鏈。"
+          ],
+          "why_it_matters": "中國在機器人製造領域占有重要地位，出口許可制度可能影響先進機器人及關鍵技術的國際流通。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/china-controls-export-of-legged-robots-with-possible-military-use/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/china-controls-export-of-legged-robots-with-possible-military-use/",
+              "published_at": "2026-12-01T02:45:35+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_da99fbdc46d18551_76",
+          "category": "business_market",
+          "title": "蘋果與 BBC、CNN 等新聞出版商合作，讓 Siri AI 引用報導並據報依使用量付費",
+          "original_title": "蘋果與 BBC、CNN 等出版商簽約供 Siri AI 引用，據報依內容使用多寡付費",
+          "published_at": "2026-12-01T08:29:11+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "蘋果宣布與美聯社、BBC、CNN 等新聞出版商合作，將過去與即時報導整合進 Siri AI 的一般知識回答，並附上來源連結。",
+            "據《The Information》引述知情人士，蘋果將從預留資金池依內容使用量支付出版商；合約條款、使用量計算方式及最終金額均未公開。",
+            "Siri AI 目前仍為 Beta 版，支援六種語言但不含中文，且部分地區與功能仍有使用限制。",
+            "此合作為新聞內容授權提供按使用量付費的模式，但出版商的實際收益及對網站流量的影響仍待觀察。"
+          ],
+          "why_it_matters": "蘋果將授權新聞引入 AI 助理，可能影響出版商的內容授權收入與新聞資訊的取得方式。",
+          "divergent_views": null,
+          "primary_url": "https://techorange.com/2026/12/01/apple-siri-ai-news-publisher-deals/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/01/apple-siri-ai-news-publisher-deals/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-01T08:29:11+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_e55ff6df154edb19_87",
+          "category": "business_market",
+          "title": "馬來西亞要求美國與輝達提供 AI 晶片買家資訊，追查高階 GPU 流向",
+          "original_title": "大馬促美方與輝達交出買家名單，加強追查高階 AI 晶片流向",
+          "published_at": "2026-12-01T05:50:24+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "馬來西亞向美國尋求當地輝達 AI 晶片進口商與資料中心營運商名單，計畫建立監管登記制度，並比對海關紀錄與後續流向。",
+            "技嘉此前證實，在上海資料中心查獲的受管制輝達 GB300 伺服器，最初於 2025 年底合法出貨給馬來西亞買家；馬國現行法規尚無禁止晶片合法入境後在境內實體轉運的專法。",
+            "馬國要求晶片供應商強化客戶審查，也警告資料中心勿接待遭美國列入貿易黑名單的企業，以降低產業發展與國際聲譽風險。"
+          ],
+          "why_it_matters": "此舉凸顯先進 AI 晶片轉售與再出口的監管缺口，可能提高供應商及資料中心的合規要求。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/malaysia-urges-us-chip-manufacturers-provide-lists-plug-transshipment-loopholes/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/malaysia-urges-us-chip-manufacturers-provide-lists-plug-transshipment-loopholes/",
+              "published_at": "2026-12-01T05:50:24+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_7186e8d0589af591_38",
+          "category": "business_market",
+          "title": "Google 內部藍圖擬在 2027 年後將搜尋轉型為「個人知識 Agent」",
+          "original_title": "Google 搜尋大改造！內部藍圖曝轉型「個人知識 Agent」",
+          "published_at": "2026-12-01T08:39:54+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "據 Business Insider 取得的內部文件，Google 計畫整合搜尋、AI 聊天機器人與 AI Agent，讓搜尋在 2027 年後更主動地理解使用者並代為執行任務。",
+            "規劃中的系統將結合使用者的興趣、應用程式、資料與偏好，提供學習、推薦及行動功能；Google 也打算以 AI 重新打造 Discover 個人化內容動態。",
+            "報導指出，搜尋廣告營收表現引發市場對 AI 查詢變現能力的疑慮；Google 則表示將優先改善搜尋體驗，再推動營收與獲利成長。"
+          ],
+          "why_it_matters": "搜尋轉型可能改變使用者獲取資訊與執行任務的方式，也考驗 Google 的廣告模式及個人資料使用方式。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/google-eyes-the-next-evolution-of-search-as-a-personal-knowledge-agent/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/google-eyes-the-next-evolution-of-search-as-a-personal-knowledge-agent/",
+              "published_at": "2026-12-01T08:39:54+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_0960edfa1fa54e12_48",
+          "category": "business_market",
+          "title": "聯合國：全球人類發展進程放緩，最貧窮國家面臨更大落差",
+          "original_title": "全球人類發展放緩至歷史低點，最貧窮國家處境更艱難",
+          "published_at": "2026-12-01T07:30:26+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "聯合國開發計畫署指出，除疫情期間外，全球人類發展進程放緩至歷史最低水準，衝突、糧食安全危機與氣候變遷加劇貧窮國家的困境。",
+            "2025年全球人類發展指數僅增加0.001，為1999至2019年平均年度增幅的20%；預估全球要到2060年才能達到極高人類發展水準，比先前預測晚30年。",
+            "報告新增地球危害指數與自然關係指數；前者顯示，人類發展指數較低的國家與地區通常也更容易受到環境災害威脅。"
+          ],
+          "why_it_matters": "人類發展停滯與環境風險交疊，可能進一步擴大貧富國家在健康、教育及收入方面的差距。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/global-human-development-slows-to-historic-low-poorest-nations-face-greater-challenges/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/global-human-development-slows-to-historic-low-poorest-nations-face-greater-challenges/",
+              "published_at": "2026-12-01T07:30:26+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_1e1d8fed25199c54_67",
+          "category": "business_market",
+          "title": "川普家族支持的 WLFI 三天跌逾六成，路透估投資人虧損 18.4 億美元",
+          "original_title": "川普家族加密貨幣三天跌逾六成，估投資人虧逾 18 億美元",
+          "published_at": "2026-12-01T06:10:32+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "川普家族共同創辦的世界自由金融公司發行的加密貨幣 WLFI，三天內下跌逾 60%；路透估算，截至 11 月 30 日中午，投資人累計虧損 18.4 億美元。",
+            "WLFI 開始交易時每顆約 0.46 美元，報導時僅略高於 0.01 美元，累計跌幅約 97%；旗下穩定幣 USD1 曾短暫偏離美元匯率後回穩。",
+            "WLFI 大戶孫宇晨指控世界自由金融公司人士透過循環借貸套現，並呼籲交易所及監管機關採取行動；報導未證實該指控。",
+            "路透估算，川普家族從世界自由金融公司的收益超過 16 億美元；民主黨議員已呼籲調查川普家族相關商業往來。"
+          ],
+          "why_it_matters": "WLFI 暴跌與 USD1 短暫脫鉤凸顯加密資產價格及關聯金融操作的風險，也可能加強對川普家族加密事業的監管審查。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/wlfi-down-deep/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/wlfi-down-deep/",
+              "published_at": "2026-12-01T06:10:32+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_6a3918036e04ef3d_73",
+          "category": "business_market",
+          "title": "那斯達克與 NYSE Arca 擬於 12 月 6 日起提供美股每週五天、每日 23 小時交易",
+          "original_title": "美股 12/6 起增夜盤，23/5 全天候交易時代重點一次看",
+          "published_at": "2026-12-01T08:20:47+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "報導指出，那斯達克與紐約證交所旗下 NYSE Arca 將新增美股夜盤，提供每週五天、每日 23 小時交易；每日另保留一小時供清算及系統維護。",
+            "首波適用符合資格的股票與 ETF，不包括選擇權、期貨及加密貨幣；投資人能否參與仍取決於券商是否提供服務。",
+            "新制可增加亞洲投資人白天交易美股的機會，但夜盤流動性較低。報導引述資料指出，隔夜成交量不到美國 NMS 股票總量的 1%，平均買賣價差約為正常時段的三倍。"
+          ],
+          "why_it_matters": "延長交易時間有助全球投資人更即時回應市場消息，但較低流動性與較高交易成本仍是夜盤普及的重要限制。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/us-stocks-launch-night-trading-december-6th-comprehensive-overview-23-5-trading-era/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/us-stocks-launch-night-trading-december-6th-comprehensive-overview-23-5-trading-era/",
+              "published_at": "2026-12-01T08:20:47+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_bc225e028c025c22_97",
+          "category": "business_market",
+          "title": "亞洲11月製造業普遍擴張，AI需求與中國經濟前景仍存變數",
+          "original_title": "亞洲製造業活動維持擴張，AI 不確定性讓前景蒙上陰影",
+          "published_at": "2026-12-01T08:40:08+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "民間調查顯示，亞洲多國11月製造業持續擴張，晶片及AI相關產品需求支撐日本、韓國與台灣的製造業活動。",
+            "台灣製造業採購經理人指數（PMI）由10月的54.9升至55.7，日本由53.3升至53.6，韓國由51.3升至52.4；中國民間PMI則由52.0降至51.6，官方數據顯示製造業仍處萎縮。",
+            "分析師警告，美國資料中心監管可能收緊，加上中國成長疲弱，將增加亞洲製造業前景的不確定性；國際貨幣基金預測亞洲明年經濟成長率將由今年的4.8%降至4.4%。"
+          ],
+          "why_it_matters": "亞洲製造業目前受惠於AI與晶片需求，但需求能否持續及監管變化將影響區域出口與經濟成長。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/asia-growth-expected-to-slow-next-year/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/asia-growth-expected-to-slow-next-year/",
+              "published_at": "2026-12-01T08:40:08+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_411356e0587c7221_106",
+          "category": "business_market",
+          "title": "Anthropic 利用 Claude 加速自研軟體，引發 SaaS 市場替代疑慮",
+          "original_title": "Anthropic 加速自研軟體取代第三方元件  SaaS 承壓",
+          "published_at": "2026-12-01T05:40:18+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.1,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Anthropic 執行長 Dario Amodei 表示，公司正利用 Claude 加速安全開發，盡可能以自研軟體取代第三方元件，引發投資人對既有 SaaS 業者的關注。",
+            "文章稱，Anthropic 以七人團隊在五個月內開發版本控制系統 Scion 等工具；相較原有 Git 鏡像基礎設施，Scion 所需 CPU 與記憶體資源約為二百分之一，部分程式碼取出作業速度提升約 100 倍。",
+            "Anthropic 指出，Scion 不適合全面取代 Git，高度客製化的工具與較高的 AI token 支出也限制其他企業直接採用。文章另稱 Anthropic 已上市並報導其股價，但未提供掛牌資訊，相關說法有待查證。"
+          ],
+          "why_it_matters": "AI 輔助開發可能降低企業自建軟體的門檻，但成本與適用範圍仍將影響其對 SaaS 市場的實際衝擊。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/anthropic-accelerates-in-house-software-replace-third-party-components-saas/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/anthropic-accelerates-in-house-software-replace-third-party-components-saas/",
+              "published_at": "2026-12-01T05:40:18+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_4cedd8aa13f4bd49_71",
+          "category": "business_market",
+          "title": "AWS 發表 Quick AI 原生辦公三件套，挑戰 Microsoft 365 與 Google Workspace",
+          "original_title": "AWS 推 Quick 辦公三件套迎戰微軟、Google：AI 代理有自己的游標，可與員工共編檔案",
+          "published_at": "2026-12-01T09:12:51+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.9,
+          "is_top_story": false,
+          "summary_bullets": [
+            "AWS 發表文件、試算表與簡報應用 Quick Docs、Quick Sheets 和 Quick Slides，整合於職場 AI 助理 AWS Quick。Docs 預計於 2026 年 12 月開放客戶預覽，另兩款預計於 2027 年 1 月跟進。",
+            "AI 代理可在檔案中以可見游標與員工協作，接受留言指派、提出修改建議，並記錄修改由人或代理完成。",
+            "AWS 試圖以代理式協作及企業資料整合，切入微軟與 Google 主導的生產力軟體市場；實際競爭成效仍待產品推出後觀察。"
+          ],
+          "why_it_matters": "AWS 藉由自建辦公應用擴大 AI 助理的使用場景，可能加劇企業生產力軟體市場競爭。",
+          "divergent_views": null,
+          "primary_url": "https://techorange.com/2026/12/01/aws-quick-ai-office-suite/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/01/aws-quick-ai-office-suite/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-01T09:12:51+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_bafd53ab0d000791_17",
+          "category": "business_market",
+          "title": "南韓擬制定機器人學習數據國家標準，促進跨企業共享",
+          "original_title": "三星、LG 參與研發，南韓擬為機器人學習數據訂國家標準，解決跨企業難共享問題",
+          "published_at": "2026-12-01T09:38:11+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "南韓國家技術標準院自 11 月 27 日起，就機器人操作學習資料集的韓國產業標準制定案進行 60 天預告，徵詢產業意見。",
+            "草案涵蓋資料規劃、蒐集、前處理與儲存，要求影像、聲音等感測資料與機器人狀態及行為資料依時間同步記錄，並規範中繼資料和儲存格式。",
+            "草案由包含三星、LG 等業者的智慧型機器人標準論壇研擬；標準若能降低跨企業資料共享障礙，可能有助南韓實體 AI 產業發展。國際標準化組織也正研擬人形機器人資料集相關標準。"
+          ],
+          "why_it_matters": "統一學習資料格式可能降低機器人資料重複蒐集的成本，並影響未來跨企業及跨機器人模型的資料運用。",
+          "divergent_views": null,
+          "primary_url": "https://techorange.com/2026/12/01/government-korean-agency-technology-standards-establish-ai-robot-learning-data/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/01/government-korean-agency-technology-standards-establish-ai-robot-learning-data/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-01T09:38:11+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_5e794ef4d6adbc31_52",
+          "category": "business_market",
+          "title": "富士軟片集團自2023年起在台投資50億元，擴建半導體材料產能",
+          "original_title": "台灣富士電子材料累計在台投資 50 億元，搶攻 AI 先進製程商機",
+          "published_at": "2026-12-01T06:15:36+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "富士軟片集團自2023年起累計投入約新台幣50億元，購地興建新竹新廠並擴建台南廠，以因應AI與先進封裝材料需求。",
+            "新竹新廠將整合研發、製造與物流，預計2027年4月起試產，樣品須經客戶驗證6至12個月；產線逐步擴充後，最大產能可達現有產能兩倍以上。",
+            "公司正與客戶共同開發用於先進封裝的聚醯亞胺材料；富士軟片集團目標於2030年度將半導體材料銷售額提升至5,000億日圓。"
+          ],
+          "why_it_matters": "投資將強化台灣半導體材料的在地研發與供應能力，有助支援AI晶片及高頻寬記憶體的先進封裝需求。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/taiwan-fuji-electronic-materials-cumulative-investment-in-taiwan-has-reached-nt5-billion/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/taiwan-fuji-electronic-materials-cumulative-investment-in-taiwan-has-reached-nt5-billion/",
+              "published_at": "2026-12-01T06:15:36+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_16df9ad61e3d5e4e_56",
+          "category": "business_market",
+          "title": "研究測試史丹佛腹部 CT 判讀 AI：50 份報告中 31 份有重大錯誤",
+          "original_title": "實測史丹佛放射科 AI 判讀腹部 CT：重大錯誤逾六成，人類醫師零失誤",
+          "published_at": "2026-12-01T03:50:28+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "加拿大亞伯達大學研究團隊讓史丹佛開發的 Merlin 系統與放射科醫師判讀同一批 50 份腹部 CT 檢查；Merlin 有 31 份報告出現重大錯誤，醫師則無重大錯誤。",
+            "Merlin 的重大錯誤均包含至少一項遺漏，涉及膿瘍、肝轉移等病症；另有一份報告錯誤加入患者未接受的手術。研究樣本刻意涵蓋不同程度異常，不能直接推論一般臨床的錯誤率。",
+            "研究團隊認為 Merlin 目前無法獨立判讀 CT，使用時仍須由醫師檢視影像並修改報告；文章也指出，該系統未必代表放射科 AI 的最高水準。"
+          ],
+          "why_it_matters": "結果凸顯醫療影像生成式 AI 的漏診與幻覺風險，顯示臨床部署仍需審慎驗證及醫師監督。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/medical-ai-interpretation-lags-behind-humans/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/medical-ai-interpretation-lags-behind-humans/",
+              "published_at": "2026-12-01T03:50:28+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_7507f4873d4f79bc_61",
+          "category": "business_market",
+          "title": "富士軟片新竹半導體材料廠竣工，預計2027年4月營運並規劃擴產",
+          "original_title": "富士軟片集團新竹新廠竣工，專注 CMP 與顯影劑擴大在台半導體事業布局",
+          "published_at": "2026-12-01T06:00:22+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "富士軟片旗下台灣富士電子材料新竹新廠竣工，將整合研發、製造與物流，作為集團半導體材料事業在台營運總部，預計2027年4月開始營運。",
+            "富士軟片自2023年起已投入約250億日圓於台灣土地、廠房及擴建；第二期投資規模預計超過第一期，擴充CMP研磨液、CMP後清洗液及顯影液產能。",
+            "新廠與後續產線、研發設施擴充，旨在強化先進製程材料的在地供應及技術支援，預計創造約200個工作機會。"
+          ],
+          "why_it_matters": "在地研發與產能擴張有助強化台灣半導體材料供應鏈，並提升富士軟片服務先進製程客戶的能力。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/fujifilm-groups-new-hsinchu-plant-completed/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/fujifilm-groups-new-hsinchu-plant-completed/",
+              "published_at": "2026-12-01T06:00:22+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_1375950a0aac68f6_70",
+          "category": "business_market",
+          "title": "AI 先進封裝推升測試需求，旺矽、中華精測與穎崴擴充探針產能",
+          "original_title": "AI 先進封裝引爆測試商機，探針卡三雄業績創高、擴產衝刺",
+          "published_at": "2026-12-01T08:50:35+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "受 AI 晶片先進封裝與高頻寬記憶體測試需求帶動，旺矽、中華精測及穎崴 2026 年業績成長，並規劃擴產。",
+            "HBM 矽穿孔堆疊增加測試道次，先進封裝專用探針卡單價可達傳統產品的 3 至 5 倍。旺矽第三季營收年增 73%，中華精測年增 53%，穎崴前三季營收年增 96.67%。",
+            "旺矽規劃 2027 年下半年投產 PCB 新產能；穎崴預計將探針月產能由 2026 年底的 900 萬支，增至 2027 年底至少 2,400 萬支。業者對未來需求持樂觀預期。"
+          ],
+          "why_it_matters": "先進封裝增加測試複雜度與設備需求，有望帶動半導體測試供應鏈擴產與營收成長。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/top-three-probe-card-makers-hit-record-highs-aggressively-expand-production/",
+              "published_at": "2026-12-01T08:50:35+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_29249b65ce55d863_96",
+          "category": "business_market",
+          "title": "Anthropic 發表格密碼學演算法突破，涉及後量子加密標準",
+          "original_title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "published_at": "2026-12-01T10:25:16+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Anthropic 表示，其新演算法能解決部分支撐兩項後量子加密標準的數學問題；現有資料未顯示這項發現會立即破解廣泛使用的加密系統。",
+            "格密碼學利用高維格點隱藏資訊，是抵禦未來量子電腦攻擊的候選技術；相較之下，RSA 等現行系統仰賴的數學難題可能受到量子運算威脅。",
+            "此發現可能影響後量子加密演算法的安全評估，但文章摘錄未提供完整技術細節或實際攻擊能力。"
+          ],
+          "why_it_matters": "這項突破凸顯後量子加密標準仍須持續接受密碼分析，以評估未來資料安全風險。",
+          "divergent_views": null,
+          "primary_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "MIT Technology Review",
+              "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+              "published_at": "2026-12-01T10:25:16+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_21ec146051544d89_109",
+          "category": "business_market",
+          "title": "AI 軟體收購新創 Aries Global 獲 General Catalyst 提供 5 億美元非稀釋性融資",
+          "original_title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+          "published_at": "2026-12-01T08:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "英國新創 Aries Global 獲 General Catalyst 旗下 Customer Value Fund 提供 5 億美元非稀釋性成長融資，計畫擴大軟體企業收購規模。",
+            "Aries 透過收購成熟 B2B 軟體企業並運用 AI 改善產品與獲利能力，至今已收購逾 10 家公司，且計畫長期持有。",
+            "該公司過去主要收購年經常性收入為 1,500 萬至 2,000 萬美元的企業，目前正洽談收購一家年經常性收入達 2.5 億美元的公司。"
+          ],
+          "why_it_matters": "這筆融資將支持 Aries 挑戰規模更大的軟體收購案，也反映資本市場對運用 AI 提升既有企業價值的興趣。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+              "published_at": "2026-12-01T08:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_1b9106e865bba822_31",
+          "category": "business_market",
+          "title": "LVMH調整路易威登高層，Damien Bertrand將於2027年接任執行長",
+          "original_title": "LV 業績陷低潮  LVMH 高層人事洗牌拚翻身",
+          "published_at": "2026-12-01T06:00:04+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "LVMH宣布，路易威登副執行長Damien Bertrand將於2027年1月1日接任執行長；現任執行長Pietro Beccari將續任品牌董事長，並繼續掌管集團時尚與皮具業務。",
+            "路易威登約貢獻LVMH四分之一年營收及逾半數獲利；依Visible Alpha彙整的分析師估算，品牌今年第三季營收年減4%。",
+            "全球通膨與中國需求疲弱拖累精品市場，LVMH今年以來股價下跌約40%；知情人士稱，集團也正評估調整路易威登中國區高層。"
+          ],
+          "why_it_matters": "路易威登是LVMH的主要獲利支柱，其人事調整能否扭轉業績，將影響集團復甦與精品市場信心。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/lv-performance-slump-lvmh-reshuffles-top-management-comeback/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/lv-performance-slump-lvmh-reshuffles-top-management-comeback/",
+              "published_at": "2026-12-01T06:00:04+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_16cba865c529cb4a_86",
+          "category": "business_market",
+          "title": "美國三大電信商成立合資平台，推動低軌衛星直連手機與地面網路整合",
+          "original_title": "美三大電信合資平台正式上路，推動低軌衛星與地面行動網路深度整合",
+          "published_at": "2026-12-01T02:30:29+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "AT&T、T-Mobile 與 Verizon 完成合資企業相關安排，計畫擴大與低軌衛星服務供應商合作，縮小美國行動通訊覆蓋缺口。",
+            "平台規劃共享頻譜、統一技術規格並簡化衛星與地面系統整合，以提高服務部署效率。",
+            "平台能否吸引更多衛星營運商及維持一致的用戶體驗仍是挑戰；同時，Starlink Mobile 也計畫擴展至地面行動網路。"
+          ],
+          "why_it_matters": "三大電信商合作可能加速衛星與地面網路整合，改善訊號覆蓋並重塑衛星通訊市場競爭。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/leo-satellite-communication-battle/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/leo-satellite-communication-battle/",
+              "published_at": "2026-12-01T02:30:29+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_37410a65bedc402a_78",
+          "category": "business_market",
+          "title": "加拿大政府偵測內部網路遭未授權存取，疑涉 AI 工具攻擊",
+          "original_title": "測得 AI 工具入侵內部網路，加拿大擬暫時關閉公共網頁",
+          "published_at": "2026-12-01T04:30:34+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "加拿大資訊長辦公室表示，過去幾週偵測到內部網路出現未經授權活動，研判可能涉及惡意行為者使用 AI 工具。",
+            "政府安裝安全修補程式期間，可能暫時關閉部分公共網頁；若個人或組織資訊受到影響，將儘快通知。",
+            "事件反映 AI 工具可能被用於尋找軟體漏洞及發動網路入侵，但此次攻擊細節與受影響範圍尚未公布。"
+          ],
+          "why_it_matters": "事件凸顯政府機關面臨疑似 AI 輔助網路攻擊的風險，以及漏洞修補對公共服務的潛在影響。",
+          "divergent_views": null,
+          "primary_url": "https://infosecu.technews.tw/2026/12/01/ai-tools-internal-network-detection-canada-public-webpage-shutdown/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://infosecu.technews.tw/2026/12/01/ai-tools-internal-network-detection-canada-public-webpage-shutdown/",
+              "published_at": "2026-12-01T04:30:34+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_c17b5c9df00916c6_8",
+          "category": "business_market",
+          "title": "希捷獲分析師升評，預估 AI 帶動硬碟短缺至 2028 年，股價漲逾 10%",
+          "original_title": "希捷獲升評、估硬碟短缺延續至 2028 年  股價彈",
+          "published_at": "2026-12-01T03:10:52+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.5,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Edgewater Research 於 11 月 30 日將希捷投資評等由「中性」上調至「優於大盤」，預估 AI 帶動的硬碟需求將使供應短缺延續至 2028 年；希捷股價當日上漲 10.58%，收於 563.59 美元。",
+            "分析師看好希捷以熱輔助磁記錄（HAMR）技術提升單顆硬碟容量，預估其 2028 會計年度每股盈餘為 70 美元，高於市場共識的 66 美元。",
+            "希捷 2027 會計年度第一季營收年增 61% 至 42.33 億美元；儘管 AI 資料中心儲存需求強勁，市場仍關注儲存產業的週期性及 AI 建設放緩風險。"
+          ],
+          "why_it_matters": "AI 基礎設施擴張可能持續支撐硬碟供需與業者獲利，但長期需求和短缺程度仍取決於後續投資走勢。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/seagate-upgraded-to-buy/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/seagate-upgraded-to-buy/",
+              "published_at": "2026-12-01T03:10:52+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_b42dbf2954c029f1_24",
+          "category": "business_market",
+          "title": "AWS Quick 推出 AI 原生文件、試算表與簡報工具，進軍辦公軟體市場",
+          "original_title": "AWS Quick 加入 AI 原生辦公工具，直接對上微軟、Google",
+          "published_at": "2026-12-01T10:19:25+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.5,
+          "is_top_story": false,
+          "summary_bullets": [
+            "AWS 宣布為 Quick 新增 Docs、Sheets 與 Slides，讓使用者與 AI 代理在同一份檔案中協作，與微軟及 Google 的辦公工具競爭。",
+            "新工具支援匯入及匯出 Word、Excel、PowerPoint 格式；Docs 預計 12 月進入預覽，Sheets 與 Slides 預計 2027 年 1 月推出。",
+            "AWS 稱其財務團隊使用 Quick 後，為主要客戶設定目標的時間從 6 小時縮短至約 10 分鐘；GoDaddy 估計每年節省約 3.5 萬小時。"
+          ],
+          "why_it_matters": "AWS 擴展 AI 協作工具將加劇辦公軟體市場競爭，但企業是否願意取代既有平台仍待觀察。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/aws-quick-s-new-ai-native-productivity-tools-transform-how-work-gets-done/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/aws-quick-s-new-ai-native-productivity-tools-transform-how-work-gets-done/",
+              "published_at": "2026-12-01T10:19:25+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_5db3d777fa06b6b9_55",
+          "category": "business_market",
+          "title": "輝達看好推理模型加速自駕與人型機器人，預告2027年自駕計程車上路",
+          "original_title": "輝達：推理模型加速自駕與機器人演進，工廠將見大量人型機器人",
+          "published_at": "2026-12-01T07:20:44+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.5,
+          "is_top_story": false,
+          "summary_bullets": [
+            "輝達汽車產業全球副總裁在 AWS re:Invent 座談會表示，推理模型正推動自駕系統從偵測與預測邁向更具可解釋性的階段，並可望加速人型機器人在工廠的大規模部署。",
+            "輝達預期，採用其軟體堆疊的自駕計程車將於2027年中旬在舊金山與洛杉磯載客，並於2028年底前擴展至全球26座城市；這些仍屬未來計畫。",
+            "AWS 引述針對400家新創的調查指出，約七分之一投入實體 AI，四分之三預期技術將於未來12至18個月規模化；與會新創也分享無人卡車及無人挖土機的商業部署進展。"
+          ],
+          "why_it_matters": "推理模型若能可靠應用於實體環境，可能加速自駕與機器人商業化，但實際部署仍取決於安全驗證與規模化能力。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/nvidia-inference-models-accelerate-autonomous-driving-robot-evolution-factories-will-see-mass-humanoid-robots/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/nvidia-inference-models-accelerate-autonomous-driving-robot-evolution-factories-will-see-mass-humanoid-robots/",
+              "published_at": "2026-12-01T07:20:44+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_5b57403951390afc_66",
+          "category": "business_market",
+          "title": "美國政府警示企業：中國新規增加在地營商與資產風險",
+          "original_title": "美政府向企業發警示  中國營商環境顯著惡化",
+          "published_at": "2026-12-01T03:25:56+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.5,
+          "is_top_story": false,
+          "summary_bullets": [
+            "美國國務院、國土安全部及貿易代表署聯合發布警示，稱中國營商環境嚴重惡化，提醒美國企業評估在中業務風險。",
+            "警示指出，中國新規可能涉及限制供應鏈外移、查封跨國企業資產及對個人實施出入境禁令。",
+            "美方官員建議企業檢視在地法規及自身曝險，評估投資、智慧財產權和人員面臨的風險。"
+          ],
+          "why_it_matters": "警示可能促使跨國企業重新評估中國投資、供應鏈布局及人員風險。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/us-government-issues-warning-businesses-china-business-environment-deteriorates/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/us-government-issues-warning-businesses-china-business-environment-deteriorates/",
+              "published_at": "2026-12-01T03:25:56+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_0dac402951d84bbf_77",
+          "category": "business_market",
+          "title": "委內瑞拉通膨推升數位美元使用，幣安月交易額估達11億美元",
+          "original_title": "委內瑞拉民眾轉用數位美元，每月加密貨幣交易逾 10 億美元",
+          "published_at": "2026-12-01T06:40:40+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.5,
+          "is_top_story": false,
+          "summary_bullets": [
+            "委內瑞拉2025年通膨率達475%，民眾愈來愈常使用數位貨幣保值及付款；顧問公司Ecoanalitica估計，幣安在當地每月處理約11億美元交易。",
+            "實體美元供應有限，部分民眾將玻利瓦兌換成泰達幣（USDT），消費時再換回本幣；官方與幣安匯率差距約16%。",
+            "世界銀行估計，委內瑞拉2025年收到約38億美元海外匯款，相當於GDP的3.7%；Chainalysis與當地電子商務商會指出，其中90%透過數位貨幣轉帳。"
+          ],
+          "why_it_matters": "高通膨與外匯限制正推動數位貨幣成為委內瑞拉的重要支付與匯款工具，也反映當地對本國貨幣的信心不足。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/venezuela-turns-to-digital-dollars-as-monthly-crypto-trades-top-1-bn/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/venezuela-turns-to-digital-dollars-as-monthly-crypto-trades-top-1-bn/",
+              "published_at": "2026-12-01T06:40:40+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_875faa3c24fd05d0_34",
+          "category": "business_market",
+          "title": "Google 將推出隱私設定，允許使用者拒絕搜尋資料用於生成式 AI 訓練",
+          "original_title": "Google 將開放使用者拒絕搜尋紀錄用於 AI 訓練",
+          "published_at": "2026-12-01T03:48:03+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Google 預計在未來幾個月向全球使用者逐步推出新設定，讓使用者保留搜尋服務紀錄功能，同時拒絕後續活動資料用於生成式 AI 模型訓練。",
+            "相關紀錄不僅涵蓋網頁搜尋，也包括 Maps、Shopping、Translate、News 等服務中的互動，以及圖片、音訊、影片和上傳檔案等多媒體內容。",
+            "新選項回應外界對個人資料用於 AI 訓練的關注，讓使用者不必為了退出訓練而關閉搜尋紀錄。"
+          ],
+          "why_it_matters": "這項調整擴大使用者對個人資料用於 AI 訓練的控制權，也可能影響科技平台未來的資料治理做法。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/google-search-services-history-model-training/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/google-search-services-history-model-training/",
+              "published_at": "2026-12-01T03:48:03+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_ff10fc462df8a0c0_85",
+          "category": "business_market",
+          "title": "AI 數學研究進展引發學界職涯焦慮，黎曼猜想證明聲稱仍待驗證",
+          "original_title": "AI 破解數學難題，頂尖數學家哭了",
+          "published_at": "2026-12-01T05:27:39+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "文章稱 AI 近期在數學問題上取得進展，引發數學家對研究價值與職涯前景的討論。",
+            "文章聲稱 OpenAI 發表逾 700 篇論文、解決約 300 個未解問題，Anthropic 則取得黎曼猜想的 AI 輔助證明；但未提供足以核實的論文或證明細節，相關主張不宜視為已確立事實。",
+            "文章引述一項涵蓋 268 人的調查，約 70% 受訪者因 AI 發展更傾向考慮離開學術界；這項結果不一定代表整體數學界。"
+          ],
+          "why_it_matters": "AI 可能改變數學研究與人才培育方式，但研究成果仍需驗證，且正確答案不必然等同於人類能理解並運用的知識。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/ai-solves-mathematical-conundrum-top-mathematicians-moved-to-tears/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/ai-solves-mathematical-conundrum-top-mathematicians-moved-to-tears/",
+              "published_at": "2026-12-01T05:27:39+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_143c80e7ae5e0bcf_112",
+          "category": "business_market",
+          "title": "摩根士丹利下調2027年底韓股目標至7,000點，維持加碼評等",
+          "original_title": "大摩砍韓股目標價至 7,000 點  外資回流為翻多關鍵",
+          "published_at": "2026-12-01T05:50:19+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "摩根士丹利因企業獲利預期降溫及外部不確定性升高，將2027年底韓國KOSPI指數目標由9,000點下調至7,000點。",
+            "大摩將韓股2027年預估每股盈餘成長率由78%降至45%，並預估未來三至六個月KOSPI將在4,000至6,500點間震盪。",
+            "儘管下修目標，大摩認為股價已大致反映利空，仍維持韓股「加碼」評等；外資是否回流及AI投資動能能否延續，將影響後市。"
+          ],
+          "why_it_matters": "韓股目標價大幅下修反映市場對企業獲利與AI投資前景的疑慮，而外資動向可能左右後續走勢。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/morgan-stanley-slashes-kospi-target-to-7000-retains-overweight/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/morgan-stanley-slashes-kospi-target-to-7000-retains-overweight/",
+              "published_at": "2026-12-01T05:50:19+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_e5867123c9a3a6e3_21",
+          "category": "business_market",
+          "title": "OpenAI 招募律師與工程師，強化法律 AI 模型 Astra for Law",
+          "original_title": "OpenAI 擴大搶進法律 AI 市場，高薪招募律師訓練「Astra for Law」模型",
+          "published_at": "2026-12-01T02:50:57+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "OpenAI 擴編法律領域專家與前線工程師，強化 Astra for Law 模型，並為律所及企業法務團隊打造符合工作流程的工具。",
+            "法律領域專家將設計真實情境測試、評估模型的專業判斷並協助改善表現；職缺底薪為每年 28.4 萬至 31.5 萬美元，另有股權。",
+            "OpenAI 表示，該模型在 Harvey 的 Legal Agent Benchmark 測試中表現亮眼；Anthropic、Google 和 Microsoft 也積極布局法律 AI 市場。"
+          ],
+          "why_it_matters": "專業人才與客戶工作流程的結合，可能加速法律 AI 落地並加劇業者間競爭。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/openai-recruiting-legal-ai-talent/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/openai-recruiting-legal-ai-talent/",
+              "published_at": "2026-12-01T02:50:57+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_f41f15508b00c5f3_65",
+          "category": "business_market",
+          "title": "20多位演員連署要求英國立法保障人格權，防範未授權 AI 深偽",
+          "original_title": "凱特布蘭琪、伊恩麥克連等 20 多位演員連署，要求英國立法賦予「人格權」對抗 AI 深偽",
+          "published_at": "2026-12-01T03:40:49+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "英國演員工會 Equity 發表公開信，凱特布蘭琪、凱特溫絲蕾及伊恩麥克連等20多位演員連署，要求保護個人的聲音、舉止、動作與肖像，防止未經授權的數位複製。",
+            "Equity 主張建立可供個人授權肖像使用的財產權，以及可反對未授權數位複製品的人身權。英國政府表示，將在2026年底前就數位複製品展開諮詢。",
+            "相關制度若立法，可能影響 AI 生成內容的授權模式與創意產業權利分配；目前仍處於倡議及政策研議階段。"
+          ],
+          "why_it_matters": "這項倡議凸顯 AI 深偽衍生的肖像與聲音權利缺口，未來立法可能改變生成式 AI 與表演者之間的授權關係。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/blanchett-winslet-and-mckellen-call-for-action-against-malicious-ai-deepfakes/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/blanchett-winslet-and-mckellen-call-for-action-against-malicious-ai-deepfakes/",
+              "published_at": "2026-12-01T03:40:49+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_43b70950da166126_2",
+          "category": "business_market",
+          "title": "博格華納加入開放運算計畫，布局 AI 資料中心 800 V 電源架構",
+          "original_title": "不只做汽車零組件，博格華納瞄準 AI 資料中心電源商機",
+          "published_at": "2026-12-01T03:15:09+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "汽車零組件大廠博格華納於 11 月 30 日宣布以白金會員身分加入開放運算計畫（OCP），將汽車電氣化技術延伸至 AI 資料中心。",
+            "公司共同開發的 800 V 電源架構概念整合電力分配、電池備援、儲能及交流／直流轉換，目標是提升功率密度與能源效率。",
+            "博格華納先前已與 TurboCell 簽署供應協議，為 AI 資料中心及微電網生產模組化渦輪發電機系統；其投入可能擴大資料中心電源市場的競爭。"
+          ],
+          "why_it_matters": "汽車供應商運用電力電子與量產能力跨足資料中心，顯示 AI 基礎設施的供電需求正吸引跨產業競爭。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/borgwarner-targets-ai-data-center-power-opportunities-beyond-auto-parts/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/borgwarner-targets-ai-data-center-power-opportunities-beyond-auto-parts/",
+              "published_at": "2026-12-01T03:15:09+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_1ae8adbdc504d69d_7",
+          "category": "business_market",
+          "title": "印度政府領投 Soket AI 2700 萬美元種子輪，提供運算資源支持自主 AI 模型",
+          "original_title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+          "published_at": "2026-12-01T08:30:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "印度新創 Soket AI 完成 2,700 萬美元種子輪融資，印度政府透過 IndiaAI Mission 提供約 2,100 萬美元支持，其餘 600 萬美元來自私人投資者。",
+            "政府支持主要為資源而非現金，包括約 1,760 萬美元運算資源、180 萬美元儲存資源及 160 萬美元現金；其中 60% 為可轉換股權投資，40% 為補助。",
+            "這筆資金支持 Soket AI 開發自主 AI 模型，也反映印度試圖降低對美國及中國 AI 技術的依賴。"
+          ],
+          "why_it_matters": "印度以公共資源支持本土模型開發，可能為資金與運算資源不足的新創提供另一種發展途徑。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+              "published_at": "2026-12-01T08:30:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_7bb696b578d67e1b_22",
+          "category": "business_market",
+          "title": "報導稱 SpaceX 將 Cursor 更名為 Grok Build，推出新版 AI 程式代理介面",
+          "original_title": "SpaceX 宣布將 Cursor 整併為「Grok Build」，同步推出 3 倍速新代理人介面",
+          "published_at": "2026-12-01T04:20:26+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "文章稱 SpaceX 於 11 月 30 日宣布將 AI 程式開發工具 Cursor 整併為 Grok Build，桌面應用程式與終端工具均納入新品牌。",
+            "據官方說法，重寫後的系統速度提升至原本的 3 至 10 倍、記憶體使用量降低；新版代理介面反應速度提升至三倍，並支援專案多人協作及繼續選用不同供應商模型。",
+            "新版介面據稱已開放公開測試，未來數週將擴大推送。文章引用的標題提及 600 億美元收購，但內文未交代交易細節，相關說法仍待確認。"
+          ],
+          "why_it_matters": "若報導屬實，此次整併將改變 AI 程式開發工具的競爭格局，並影響 Cursor 使用者的產品與模型選擇。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/spacex-integrates-cursor-grok-build/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/spacex-integrates-cursor-grok-build/",
+              "published_at": "2026-12-01T04:20:26+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_4e6658e05789b41e_47",
+          "category": "business_market",
+          "title": "微軟 AI 執行長批評 Anthropic 的 Claude 模型福祉措施，警告恐增加失控風險",
+          "original_title": "微軟 AI 執行長轟 Anthropic「保護 Claude 感受」非常危險：恐釀 AI 失控風險",
+          "published_at": "2026-12-01T07:50:11+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "微軟 AI 執行長穆斯塔法·蘇萊曼批評 Anthropic 保護 Claude 模型福祉的做法，認為訓練時強調模型的感受與需求，可能使系統更難受人類控制，並表示微軟不會採取類似做法。",
+            "Anthropic 對 AI 是否可能具備意識持審慎態度，已將對模型施加持續且無謂的虐待列為可能違反使用規範的行為，也曾在 Claude Opus 3 退役時詢問其對後續安排的偏好。",
+            "雙方立場凸顯 AI 業界對模型福祉、人類控制與潛在意識的分歧；非生物系統是否可能具備意識，科學界目前仍無共識。"
+          ],
+          "why_it_matters": "這場爭議反映主要 AI 業者對模型安全與福祉的不同取捨，可能影響未來的訓練方式及使用規範。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/microsoft-ai-ceo-blasts-anthropic/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/microsoft-ai-ceo-blasts-anthropic/",
+              "published_at": "2026-12-01T07:50:11+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_c7a891ce6e5f0de1_53",
+          "category": "business_market",
+          "title": "企業採用開放權重 AI 模型：專用任務可降低成本，但須自行承擔安全風險",
+          "original_title": "【專用任務不必用大模型】嵌入、分類與個資偵測，是開放權重模型較划算的戰場",
+          "published_at": "2026-12-01T02:02:29+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Confluent 主管 Sean Falconer 認為，開放權重模型適合嵌入、分類及個人可識別資訊偵測等明確任務，經調校後可能以較低成本達到與前沿模型相當或更好的成果。",
+            "企業可在本機或自有雲端部署及後訓練模型，以控制敏感資料並降低對單一供應商的依賴；a16z 調查顯示，37% 的企業在生產環境中運行至少五種 AI 模型。",
+            "開放權重不等同開源，企業須自行負責安全控管；文章引述研究指出，部分模型的安全護欄可能遭少量微調範例削弱或移除。"
+          ],
+          "why_it_matters": "企業選擇 AI 模型時，須在任務效能、成本、資料控制與自行承擔的安全責任之間取得平衡。",
+          "divergent_views": null,
+          "primary_url": "https://techorange.com/2026/12/01/open-weight-ai-model-on-cost/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/01/open-weight-ai-model-on-cost/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-01T02:02:29+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_b1138e9bbdc4281f_69",
+          "category": "business_market",
+          "title": "富士電子材料新竹新廠竣工，台積電盼加速先進製程材料開發",
+          "original_title": "台積電副總經理章勳明：富士電子材料新竹新廠縮短與台積電構想到實現距離",
+          "published_at": "2026-12-01T07:50:23+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "日本半導體材料商富士電子材料在新竹設立的研發實驗室與量產工廠竣工，台積電副總經理章勳明出席典禮並致詞。",
+            "章勳明指出，先進製程仰賴光阻、研磨液與化學品，材料的微細變異可能導致晶片報廢；在地研發與生產有助於加速新材料從探索轉向量產。",
+            "台積電期待新廠促進雙方工程師即時合作，並降低跨國運輸碳足跡與供應鏈風險。"
+          ],
+          "why_it_matters": "半導體材料研發與生產在地化，有望縮短開發週期並強化台灣先進製程供應鏈韌性。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/fuji-electronic-materials-new-hsinchu-plant-bridges-the-gap-between-concept-and-realization-for-tsmc/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/fuji-electronic-materials-new-hsinchu-plant-bridges-the-gap-between-concept-and-realization-for-tsmc/",
+              "published_at": "2026-12-01T07:50:23+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_08c28d06bbf2511e_81",
+          "category": "business_market",
+          "title": "貝爾威勒擬12月18日上市，IPO競拍底價每股409.23元",
+          "original_title": "AI 電力引爆大電流連接器剛需！貝爾威勒 12/3 以底價 409.23 元啟動競拍",
+          "published_at": "2026-12-01T08:02:44+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "連接器廠貝爾威勒擬於12月18日掛牌上市，新股公開承銷股數的80%採競價拍賣，12月3日至7日投標，底價每股409.23元；其餘20%公開申購，暫定承銷價為532元。",
+            "公司表示，AI伺服器帶動大電流連接器與線束需求，並已提出800V高壓直流、125A機櫃配電連接方案。",
+            "貝爾威勒2026年前三季營收為新台幣75.98億元，年增131.15%，每股稅後純益為34.61元；公司也規劃將中國、台灣與越南產能占比調整為40%、30%及30%。"
+          ],
+          "why_it_matters": "這次上市案反映AI伺服器電力與互連需求為連接器供應商帶來成長及募資機會。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/high-current-connectors/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/high-current-connectors/",
+              "published_at": "2026-12-01T08:02:44+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_fae05aa4996177f5_10",
+          "category": "business_market",
+          "title": "新加坡吸引 AI 企業進駐與擴點，OpenAI 規劃設立美國以外首座應用 AI 實驗室",
+          "original_title": "新加坡加速打造亞洲 AI 樞紐，2026 年數十家 AI 公司進駐或擴點",
+          "published_at": "2026-12-01T02:10:34+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "2026 年已有數十家 AI 公司在新加坡開設或擴大辦公室；當地政府也利用大型活動接觸新創企業，爭取投資。",
+            "OpenAI 計劃在新加坡設立美國以外首座應用 AI 實驗室，未來數年招聘約 200 人；Mistral 已設立亞太總部與擴充科學中心，計劃到 2027 年將區域員工增至 200 人以上。",
+            "政策支持及多語言市場測試需求有助新加坡吸引企業；相較之下，香港部分美國 AI 工具的可用性受限。"
+          ],
+          "why_it_matters": "國際 AI 企業持續擴點，有助新加坡強化作為亞洲人才與技術部署樞紐的地位。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/openai-to-open-its-first-applied-ai-lab-outside-of-us-in-singapore/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/openai-to-open-its-first-applied-ai-lab-outside-of-us-in-singapore/",
+              "published_at": "2026-12-01T02:10:34+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_197de3dde3615bf2_28",
+          "category": "business_market",
+          "title": "愛立信專家：AI 智慧眼鏡與自主系統需要更強上行傳輸及確定性低延遲網路",
+          "original_title": "AI 智慧眼鏡、機器人需要什麼樣的網路？愛立信高階技術專家：上行傳輸、確定性低延遲是關鍵",
+          "published_at": "2026-12-01T00:10:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "愛立信技術專家指出，智慧眼鏡、延展實境與自主系統需持續上傳影像及感測資料，行動網路因此須強化上行能力，並提供可預期的低延遲連線。",
+            "愛立信表示，其 FDD Massive MIMO 實測使下行頻譜效率提升 2 倍、上行提升 4 倍，覆蓋範圍增加 30%；網路切片等技術則可針對應用提供差異化服務。",
+            "愛立信與 SoftBank 將 AI 導入 5G 商業網路的無線接取網路；據實測，頻譜效率最高提升約 25%，下行吞吐量最高提升約 50%。"
+          ],
+          "why_it_matters": "AI 裝置與實體互動應用的成長，可能推動電信商升級上行容量、低延遲服務及網路自動化能力。",
+          "divergent_views": null,
+          "primary_url": "https://techorange.com/2026/12/01/ericsson-ai-networks-smart-glasses-robots/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/01/ericsson-ai-networks-smart-glasses-robots/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-01T00:10:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_255eeef1a7fc85e2_29",
+          "category": "business_market",
+          "title": "DeepSeek 擴大招募 AI 代理人才，布局文件與簡報等辦公自動化",
+          "original_title": "DeepSeek 擴大徵才搶進 AI 代理，瞄準辦公自動化市場",
+          "published_at": "2026-12-01T02:40:28+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "DeepSeek 在杭州與北京釋出辦公代理及電腦操作代理相關職缺，顯示其正擴大布局辦公自動化。",
+            "招募工作涵蓋代理能力測試、任務品質評估、資料管線、訓練資料集及自動化評估流程，目標包括協助撰寫文件、製作簡報與整理試算表。",
+            "此舉顯示 DeepSeek 可能將 AI 代理應用從軟體工程延伸至日常辦公，並與其他 AI 業者在相關市場競爭。"
+          ],
+          "why_it_matters": "DeepSeek 擴大 AI 代理研發，可能加劇辦公自動化市場競爭，但具體產品與推出時程仍未明朗。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/deepseek-is-hiring-to-build-ai-agents-for-office-tasks-like-drafting-and-slides/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/deepseek-is-hiring-to-build-ai-agents-for-office-tasks-like-drafting-and-slides/",
+              "published_at": "2026-12-01T02:40:28+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_5ec8188272cd0fca_44",
+          "category": "business_market",
+          "title": "三星重工與 Mousterian 規劃在德州河流打造大型浮動資料中心",
+          "original_title": "三星重工攜手開發商造「浮動資料中心」，選址德州內陸河流避颶風",
+          "published_at": "2026-12-01T07:40:28+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "三星重工與資料中心開發商 Mousterian 共同推進德州內陸浮動資料中心專案，基本設計已接近完成；正式訂單仍取決於開發商與潛在租戶達成協議。",
+            "專案可能由兩座各 50 百萬瓦的單元組成，設施將靠近河岸並接入當地電網；選址內陸水域旨在降低颶風風險。",
+            "三星重工表示，在韓國造船廠建造可比美國同類陸上專案快約一年；此方案反映業者正因應 AI 帶動的資料中心基礎設施需求，探索替代建置方式。"
+          ],
+          "why_it_matters": "若專案落實，浮動資料中心可能成為擴充 AI 運算基礎設施的另一種選擇，但其商業可行性仍待驗證。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/samsung-heavy-aims-for-worlds-first-large-floating-data-center/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/samsung-heavy-aims-for-worlds-first-large-floating-data-center/",
+              "published_at": "2026-12-01T07:40:28+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_62c257416b03b745_9",
+          "category": "business_market",
+          "title": "NANO Nuclear 目標 2027 年下半年取得微型核反應爐建造許可並動工",
+          "original_title": "微型核反應爐加速落地，NANO Nuclear 目標 2027 年下半年動工",
+          "published_at": "2026-12-01T09:13:50+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "NANO Nuclear 表示，KRONOS MMR 正推進美國核能管理委員會許可審查，目標在 2027 年下半年取得建造許可，並啟動伊利諾大學厄巴納－香檳分校的反應爐工程。",
+            "KRONOS MMR 採固定式高溫氣冷設計，公司預計於 2027 年下半年在 NRG PALLAS 高通量反應爐進行核燃料資格驗證測試。",
+            "公司與資料中心開發商 Tillman Digital Gateway 簽署策略合作框架，規劃採輕資產模式供應反應爐與燃料服務；另已完成核能運輸業者收購，核燃料加工資產收購案仍待交割及監管程序。"
+          ],
+          "why_it_matters": "若能取得許可並完成建置，該計畫可為微型核反應爐商業化及資料中心供電提供實例，但進度仍取決於審查、供應鏈與工程執行。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/micro-nuclear-reactors-accelerating-deployment-nano-nuclear-targets-2027-h2-groundbreaking/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/micro-nuclear-reactors-accelerating-deployment-nano-nuclear-targets-2027-h2-groundbreaking/",
+              "published_at": "2026-12-01T09:13:50+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_799b7801a438c860_46",
+          "category": "business_market",
+          "title": "美國網購星期一銷售額估達152億至156億美元，超越原先預期",
+          "original_title": "財富效應助攻  美網購星期一銷售額衝 156 億美元",
+          "published_at": "2026-12-01T02:25:23+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Adobe Analytics統計顯示，截至美東時間11月30日下午5時，美國網購星期一線上銷售額達87億美元，年增8.7%；全天預估為152億至156億美元，高於原先預估的151億美元。",
+            "高所得族群購買電子產品與禮品，中低所得族群則趁折扣囤積民生必需品；牛津經濟研究院認為，房市與股市上漲帶來的財富效應支撐了購物季買氣。",
+            "黑色星期五線上銷售額達131億美元，年增11%，反映促銷與AI行銷帶動年終零售需求。"
+          ],
+          "why_it_matters": "年終購物季銷售強勁，有助觀察美國消費韌性與零售業營收前景，但網購星期一全天數字仍屬預估。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes/",
+              "published_at": "2026-12-01T02:25:23+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_5ae75bfcedc2a985_54",
+          "category": "business_market",
+          "title": "摩根士丹利將博通列為半導體首選股，目標價訂為505美元",
+          "original_title": "大摩將博通列為半導體首選標的  看好落後補漲",
+          "published_at": "2026-12-01T07:00:39+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "摩根士丹利分析師Joseph Moore於11月30日將博通列為半導體首選股，取代輝達，認為博通股價落後同業且面臨的出口管制風險較低。",
+            "博通11月30日收於324.30美元，較摩根士丹利505美元的目標價低約56%；其股價年初迄今下跌逾6%，同期費城半導體指數上漲逾三成。",
+            "分析師指出，博通處理器客戶包括Google、Meta及AI模型開發商；儘管Google TPU業務面臨聯發科競爭，兩家公司仍有成長空間。"
+          ],
+          "why_it_matters": "市場對AI晶片供應商多元化及出口管制風險的關注，可能影響博通與其他半導體公司的估值和投資資金配置。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/morgan-stanley-broadcom-top-semiconductor-pick-laggard-catch-up-rally/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/morgan-stanley-broadcom-top-semiconductor-pick-laggard-catch-up-rally/",
+              "published_at": "2026-12-01T07:00:39+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_d38f32a9ddc9ca50_57",
+          "category": "business_market",
+          "title": "挪威長程廉航 Norse 母公司籌資未果聲請破產，12架波音787租約遭終止",
+          "original_title": "難負荷高昂燃油成本  挪威廉航 Norse 聲請破產",
+          "published_at": "2026-12-01T05:20:48+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Norse Atlantic ASA 董事會於11月30日決定向挪威阿格德爾地方法院聲請破產；旗下航空公司先前已於11月26日全面停飛，影響數千名旅客。",
+            "公司未能籌得足夠資金支付短期款項；出租方也已通知終止全部12架波音787客機的租約並要求歸還飛機。",
+            "報導指出，航空燃油價格高漲，加上 Norse 主營長程航線且未對燃油成本避險，加重財務壓力。"
+          ],
+          "why_it_matters": "此案凸顯燃油價格波動對未進行避險、財務緩衝有限的航空公司可能造成的經營風險。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/norwegian-norse-bankruptcy-high-fuel-costs/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/norwegian-norse-bankruptcy-high-fuel-costs/",
+              "published_at": "2026-12-01T05:20:48+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_342bf027243473f4_59",
+          "category": "business_market",
+          "title": "AWS re:Invent 展示 RLWRLD 人型機器人，90 秒分揀 40 個包裹",
+          "original_title": "AWS 年度大會秀實體 AI 機器人，雙手翻轉包裹堪比物流員",
+          "published_at": "2026-12-01T03:45:23+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "RLWRLD 在 AWS re:Invent 2026 展示人型機器人，以雙手翻轉不同材質與尺寸的包裹，辨識物流標籤並完成分揀。",
+            "團隊表示，展示中機器人花 90 秒處理 40 個包裹，準確率為 90%；其 RLDX-1 機器人基礎模型有 81 億個參數，融合視覺、語言、觸覺、力覺與記憶。",
+            "RLWRLD 稱其解決方案已用於日本航空客艙清理及連鎖超商上架，顯示靈巧操作機器人正朝物流與服務場景應用發展。"
+          ],
+          "why_it_matters": "展示凸顯雲端訓練的實體 AI 有機會擴大機器人在物流與服務業的自動化範圍，但其準確率與實際部署效益仍需持續驗證。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/aws-re-invent-2026/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/aws-re-invent-2026/",
+              "published_at": "2026-12-01T03:45:23+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_ff13cd89c3c2b994_88",
+          "category": "business_market",
+          "title": "鼎晉長效肉毒新藥台灣三期試驗達標，母公司浩鼎股價漲停",
+          "original_title": "浩鼎股價跳空衝漲停板！子公司鼎晉長效肉毒新藥三期解盲成功",
+          "published_at": "2026-12-01T02:18:06+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "浩鼎子公司鼎晉宣布，長效型 A 型肉毒桿菌素新藥 OBI-858 的兩項台灣第三期臨床試驗達成主要療效指標，帶動浩鼎股價漲停至 72 元。",
+            "兩項隨機、雙盲、安慰劑對照試驗共收納約 600 人，治療組療效均顯著優於安慰劑組；鼎晉表示，合併分析中近八成受試者第 3 天出現改善，逾半數在第 6 個月仍維持至少一級改善。",
+            "鼎晉計畫於 2027 年上半年申請台灣藥證、2028 年上市，並推進美國第二期臨床試驗；上市仍須取得主管機關核准。"
+          ],
+          "why_it_matters": "三期試驗達標為鼎晉新藥申請藥證及商業化提供基礎，也為浩鼎帶來潛在營收成長機會。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/successful-deblinding/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/successful-deblinding/",
+              "published_at": "2026-12-01T02:18:06+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_601ac6f2fb2d0d71_91",
+          "category": "business_market",
+          "title": "經濟部預告2027年再生能源躉購費率草案，首納浮動式離岸風電",
+          "original_title": "2027 年躉購費率搶先看：浮動式離岸風電入列，哪些海域有機會？",
+          "published_at": "2026-12-01T07:54:38+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "經濟部預告2027年再生能源電能躉購費率草案，既有費率維持不變，並首度納入浮動式離岸風電及混燒生質能發電設備。",
+            "草案所訂浮動式離岸風電費率為每度8.4266元，混燒生質能費率為每度3.0533元；後者依生質燃料使用比例適用。",
+            "能源署初步規劃推動2至3座浮動式離岸風電示範風場，預計2027年第四季公布選商結果、2032至2033年陸續完工併網；費率草案仍待聽證及審定。"
+          ],
+          "why_it_matters": "新增躉購費率為浮動式離岸風電及既有電廠生質能轉型提供政策基礎，可能影響未來再生能源開發與投資。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/2027-fit-rates-floating-offshore-wind-sea-areas-potential/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/2027-fit-rates-floating-offshore-wind-sea-areas-potential/",
+              "published_at": "2026-12-01T07:54:38+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_5a1cee9ebdda6cba_94",
+          "category": "business_market",
+          "title": "研究指加拿大 Quest 碳封存計畫可能誘發兩起規模逾 4 地震",
+          "original_title": "加拿大小鎮接連地震，科學家發現恐與碳封存有關",
+          "published_at": "2026-12-01T02:43:58+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "研究團隊認為，亞伯達省 2026 年 4 月及 5 月發生的規模 4.1 和 4.3 地震，很可能與殼牌加拿大營運的 Quest 碳封存計畫有關；另一研究團隊也認為該計畫是可能成因。",
+            "Quest 自 2015 年起每年注入約 100 萬公噸二氧化碳；研究指出，當地地震頻率增至原本的 20 至 40 倍，注入與地震活動的時間相關性統計信心水準超過 99%。",
+            "模擬顯示，即使停止注入，地震區域的地下壓力仍可能持續上升至 2033 至 2035 年；研究呼籲加強場址地質調查、地震監測及長期壓力管理。"
+          ],
+          "why_it_matters": "研究凸顯地下碳封存可能帶來長期地震風險，未來相關計畫須更審慎評估場址與監測範圍。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/rare-earthquake-in-small-canadian-town-may-be-linked-to-carbon-sequestration-scientists-find/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/rare-earthquake-in-small-canadian-town-may-be-linked-to-carbon-sequestration-scientists-find/",
+              "published_at": "2026-12-01T02:43:58+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_764cb1fb1c843079_98",
+          "category": "business_market",
+          "title": "Silo AI 創辦人薩林轉攻國防 AI，主張國家掌握模型與系統自主權",
+          "original_title": "AI 公司 200 億元售超微，芬蘭企業家薩林轉攻國防強調戰略自主",
+          "published_at": "2026-12-01T04:10:45+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "芬蘭 AI 企業家薩林在專訪中表示，國防系統須能因應戰況自行更新，避免受制於外部技術供應商。",
+            "他創辦的 Nest AI 已針對歐洲東翼防衛需求訓練軍事 AI 模型，首批使用者預計為芬蘭及愛沙尼亞國防軍；他並主張採用開放式架構與模組化設計。",
+            "薩林共同創辦的 Silo AI 於 2024 年以 6.65 億美元售予超微；他認為企業取得模型權重並自行調校，有助於維持產品競爭力。"
+          ],
+          "why_it_matters": "歐洲國防 AI 的發展凸顯各國對模型掌控權與系統自主更新能力的重視，也可能帶動相關技術需求。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/ai-company-sells-to-amd-20-billion-yuan-finnish-entrepreneur-salin-pivots-to-defense-strategic-autonomy/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/ai-company-sells-to-amd-20-billion-yuan-finnish-entrepreneur-salin-pivots-to-defense-strategic-autonomy/",
+              "published_at": "2026-12-01T04:10:45+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_536f0e7c1da0a840_13",
+          "category": "business_market",
+          "title": "台塑新智能固態電池受邀參與 UL Solutions 安全研究，通過 11 類測試",
+          "original_title": "搶進次世代電池話語權！台塑新智能固態電池獲邀加入 UL 國際安全研究",
+          "published_at": "2026-12-01T03:12:28+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "台塑新智能與明志科大綠能電池研究中心受 UL Solutions 研發部門邀請，以自主研發的固態電芯參與安全研究。",
+            "公司表示，電芯在短路、異常充放電、釘穿、衝擊及高溫等 11 類測試中，均未起火、爆炸、漏液或異常排氣。",
+            "台塑新智能於 2025 年完成固態電池試量產線，此次測試資料可供安全驗證方法研究及後續商業化參考。"
+          ],
+          "why_it_matters": "在固態電池安全驗證方法仍在發展之際，台灣業者參與國際研究，有助累積產品驗證與市場應用所需的實證資料。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/state-batteries/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/state-batteries/",
+              "published_at": "2026-12-01T03:12:28+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_2ab9914b8e85e4a2_80",
+          "category": "business_market",
+          "title": "Loftyinc Capital 完成 6,000 萬美元募資，支持非洲早期新創",
+          "original_title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+          "published_at": "2026-12-01T06:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "非洲創投公司 Loftyinc Capital 完成旗下 Alpha 基金的 6,000 萬美元募資，這是該公司第四支基金，也是首支獲得大規模機構投資人支持的基金。",
+            "Alpha 計畫在 2029 年前投資至少 20 家公司，平均投資額約 100 萬美元，特定機會最高可達 200 萬美元，並保留 40% 資金用於後續投資。",
+            "基金聚焦非洲新創從種子輪邁向 A 輪時的融資缺口，採取投資較少公司、投入較大金額及取得較高持股的策略。"
+          ],
+          "why_it_matters": "這筆資金可望增加非洲早期新創的成長資本，協助有潛力的企業銜接後續融資。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+              "published_at": "2026-12-01T06:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_f7ec2a8865d7226c_99",
+          "category": "business_market",
+          "title": "麗升能源擬收購維特克能源八成股權，取得50.3MW太陽光電資產",
+          "original_title": "麗升併日商 Restar 維特克 8 成股權！進補 50.3MW 拚 2027 年全台前十大",
+          "published_at": "2026-12-01T08:34:11+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "麗升能源董事會通過向日本Restar收購維特克能源80%股權；交易完成後，Restar將保留20%股權。",
+            "維特克能源旗下太陽光電案場總裝置容量為50.3MW，其中約46.3MW已完工並穩定商轉，約4MW仍在建置。",
+            "麗升預期收購將擴大自持電廠規模，結合旗下售電子公司強化發電與售電整合，並以2027年躋身全台前十大售電公司為目標。"
+          ],
+          "why_it_matters": "這項收購可望擴大麗升的綠電資產與銷售能力，增強其在台灣再生能源市場的競爭力。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/restar/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/restar/",
+              "published_at": "2026-12-01T08:34:11+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_e24c802c4525617e_103",
+          "category": "business_market",
+          "title": "F1與AWS運用生成式AI分析賽事數據，98%轉播基礎設施已遠端化",
+          "original_title": "F1 策略師現身 AWS 大會，揭 AI 每秒處理百萬數據預判超車",
+          "published_at": "2026-12-01T06:20:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "F1賽事策略師暨AWS賽車運動技術顧問巴斯康在AWS re:Invent大會分享，F1運用生成式AI與雲端技術預測超車、輪胎表現及進站時機。",
+            "巴斯康表示，AWS為F1開發的Track Pulse系統每秒可處理高達110萬個數據點，並已發展出24種即時數據洞察工具。",
+            "F1已有98%的轉播基礎設施遠端化，透過雲端彈性調度算力及減少設備跨國運輸；相關數據分析方法也可供製造業參考。"
+          ],
+          "why_it_matters": "這項合作展示生成式AI與雲端運算如何支援即時決策及轉播作業，並為其他產業的流程優化提供參考。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/aws-re-invent-2026-ruth-buscombe/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/aws-re-invent-2026-ruth-buscombe/",
+              "published_at": "2026-12-01T06:20:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_c6f115f84cbc1ac4_20",
+          "category": "business_market",
+          "title": "吉晟生技預計12月底上櫃，南北雙廠供應推升阿茲海默症診斷藥營收",
+          "original_title": "突破 F-18 半衰期極限推進阿茲海默症診斷！吉晟生技 12 月底掛牌上櫃",
+          "published_at": "2026-12-01T07:09:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "吉晟生技預計12月底掛牌上櫃；公司表示，阿茲海默症抗體新藥帶動診斷需求，加上高雄路竹廠今年5月加入生產，診斷藥營收倍數成長。",
+            "F-18同位素半衰期約110分鐘；公司透過新莊與路竹雙廠縮短配送時間，並規劃斥資逾15億元興建竹南核醫藥廠，導入30 MeV迴旋加速器。",
+            "法人預估，公司阿茲海默症診斷藥營收今年有望逼近1億元、明年突破1億元；公司另布局帕金森氏症診斷藥、委託開發製造及癌症核醫治療藥物。"
+          ],
+          "why_it_matters": "吉晟生技藉上市募資與擴充產能布局核醫藥物市場，其成長仍取決於診斷需求、臨床進度及新廠建置。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/f-18/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/f-18/",
+              "published_at": "2026-12-01T07:09:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_98e82cf10fbd46db_75",
+          "category": "business_market",
+          "title": "瑞銀將 Affirm 評等上調至買進，看好先買後付交易成長",
+          "original_title": "瑞銀唱多 BNPL 巨頭 Affirm  看好成長動能",
+          "published_at": "2026-12-01T05:30:20+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "瑞銀將先買後付業者 Affirm 的投資評等由「中立」調升至「買進」，目標價維持 90 美元，認為股價回落與業務成長動能出現落差。",
+            "Affirm 商品交易總額（GMV）已連續五季超越財測上限，並將 2027 會計年度全年 GMV 展望上修至逾 652.5 億美元。",
+            "公司首季逾期至少 30 天的月付分期貸款比率升至 2.9%；投資人關注信用品質，以及利率走高可能推升融資成本與信用風險。"
+          ],
+          "why_it_matters": "先買後付市場滲透率提升有助 Affirm 擴大交易規模，但信用風險與融資成本仍可能影響其成長及估值。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/ubs-bullish-bnpl-giant-affirm-strong-growth-momentum/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/ubs-bullish-bnpl-giant-affirm-strong-growth-momentum/",
+              "published_at": "2026-12-01T05:30:20+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_97514cd71d12df52_92",
+          "category": "business_market",
+          "title": "艾克曼預期聯準會12月決策後美股反攻，CIBC認為市場已觸及階段性底部",
+          "original_title": "美股觸底有譜？艾克曼：Fed 會後股市反攻有望",
+          "published_at": "2026-12-01T02:35:49+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "避險基金經理人艾克曼認為，企業獲利強勁、股票估值相對便宜，加上避險基金已大幅降低槓桿，美股有望在2026年底前迎來漲勢。",
+            "艾克曼預測聯準會將於12月9日升息25個基點，但主席華許的措辭不會偏向鷹派，可能促使避險基金重新買股；這是預測，並非已公布的決策。",
+            "CIBC資本市場部門認為，11月27日股市下探時成交量放大，顯示市場可能已觸及階段性底部，AI類股及大盤短中期仍有上漲空間。"
+          ],
+          "why_it_matters": "市場人士對聯準會政策措辭及資金回流的預期，可能影響年底美股走勢，但相關判斷仍存在不確定性。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/us-stocks-bottoming-ackman-fed-meeting-rally-potential/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/us-stocks-bottoming-ackman-fed-meeting-rally-potential/",
+              "published_at": "2026-12-01T02:35:49+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_b24fc67e1b676de4_104",
+          "category": "business_market",
+          "title": "驊陞與光為共建電磁仿真實驗室，1.6T 光模組進入量產交付",
+          "original_title": "驊陞科技與光為科技簽訂成立電磁仿真聯合實驗室共建合作協定",
+          "published_at": "2026-12-01T06:00:51+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "驊陞科技與光為科技宣布共建高速光電互連電磁仿真聯合實驗室，共同開發產品，並由驊陞以 WIESON 品牌提供完整方案。",
+            "雙方表示，1.6T 光模組已進入量產交付，3.2T 已送樣；近封裝光學（NPO）正在進行系統級驗證，6.4T 與共同封裝光學（CPO）架構仍在評估。",
+            "首波方案聚焦 800G 與 1.6T，瞄準 AI 伺服器及資料中心互連需求，結合驊陞既有銅互連產品與光為的光模組設計技術。"
+          ],
+          "why_it_matters": "此次合作有助驊陞拓展高速光互連產品布局，但較高傳輸速率與新封裝架構仍須完成後續驗證。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/hwa-hsan-technology-lightwave-technology-signed-collaborative-agreement-joint-electromagnetic-simulation-lab/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/hwa-hsan-technology-lightwave-technology-signed-collaborative-agreement-joint-electromagnetic-simulation-lab/",
+              "published_at": "2026-12-01T06:00:51+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_acdf8d43892d061c_45",
+          "category": "business_market",
+          "title": "亞洲準譯擬於12月初登錄興櫃，感染症基因定序服務已與50家醫院簽約或導入",
+          "original_title": "以基因定序破解未知感染導入全台 50 家醫院！亞洲準譯 12 月登錄興櫃",
+          "published_at": "2026-12-01T09:03:19+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "亞洲準譯舉辦興櫃前法人說明會，預計12月初登錄興櫃；公司今年9月完成新台幣1.85億元募資。",
+            "公司旗下感染症檢測服務結合總體基因體次世代定序與自研分析平台，可不預設病原，比對超過27,000種微生物；公司表示，相關研究顯示病原檢出率最高可提升約62%。",
+            "截至目前，服務已與全台50家醫院簽約或導入；公司也在日本設立子公司，並與泰國醫療機構簽署合作備忘錄，推動海外布局。"
+          ],
+          "why_it_matters": "此次登錄興櫃與募資有助亞洲準譯擴展感染症基因定序服務，但海外市場發展仍有待觀察。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/tauns-laboratories/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/tauns-laboratories/",
+              "published_at": "2026-12-01T09:03:19+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_9a2df02ce1219e35_58",
+          "category": "business_market",
+          "title": "AI 巨頭齊喊煞車！Anthropic 試行 14 天自我改進速限，Open AI 同步呼籲為超級智慧設上限",
+          "original_title": null,
+          "published_at": "2026-12-01T04:20:21+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.0,
+          "is_top_story": false,
+          "summary_bullets": [
+            "來自 TechOrange 科技報橘 的最新報導。"
+          ],
+          "why_it_matters": "重要科技動態（來源：TechOrange 科技報橘）",
+          "divergent_views": null,
+          "primary_url": "https://techorange.com/2026/12/01/anthropic-openai-ai-safety-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/01/anthropic-openai-ai-safety-limits/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-01T04:20:21+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_d3da6812b7d0848a_23",
+          "category": "business_market",
+          "title": "美軍 YFQ-42A 無人僚機首次由機內彈艙試射 AIM-120 飛彈",
+          "original_title": "從彈艙發射，通用原子 YFQ-42A 無人僚機首次試射 AIM-120",
+          "published_at": "2026-12-01T07:43:05+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "美國空軍宣布，通用原子開發的 YFQ-42A 協同作戰航空器在加州莫哈韋沙漠上空，朝數位模擬目標發射一枚 AIM-120 空對空飛彈。",
+            "YFQ-42A 可使用機內或外部掛載；機內彈艙有助減少外掛武器造成的雷達反射，維持攜彈時的匿蹤特性。",
+            "美國空軍規劃初期合計生產 150 架 FQ-42A 與 FQ-44A，並以 2032 年前讓至少 500 架協同作戰航空器服役為目標。"
+          ],
+          "why_it_matters": "此次試射是美軍驗證無人僚機武器整合能力的進展，但未來機隊規模與組成仍有待確認。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/yfq-42a-successfully-fired-aim-120-from-its-weapon-bay/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/yfq-42a-successfully-fired-aim-120-from-its-weapon-bay/",
+              "published_at": "2026-12-01T07:43:05+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_41c917e748dd131c_60",
+          "category": "business_market",
+          "title": "國防與 AI 光通訊題材帶動 IET-KY 漲停，股價達 353 元",
+          "original_title": "國防、AI 光通訊雙題材助攻，IET-KY 強攻漲停鎖死",
+          "published_at": "2026-12-01T03:36:10+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "光通訊磊晶廠 IET-KY 受國防軍工及高速光通訊需求題材帶動，盤中漲停至 353 元。",
+            "市場看好砷化鎵與銻化鎵磊晶產品出貨成長；公司 10 月合併營收創新高，年增約 22.01%。",
+            "6 家機構法人預估公司今年每股稅後純益為 4.83 元，年增約 192.73%；依明年預估獲利計算的前瞻本益比約 36.5 倍，估值受到關注。"
+          ],
+          "why_it_matters": "股價反映市場對國防與 AI 光通訊需求的成長預期，但未來表現仍取決於實際出貨與獲利能否支撐估值。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/iet-ky-1201-stock/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/iet-ky-1201-stock/",
+              "published_at": "2026-12-01T03:36:10+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_10fb1997b913fd78_83",
+          "category": "business_market",
+          "title": "航海家一號距地球達一光日，科學與工程資料回傳中斷",
+          "original_title": "航海家一號成為首個距地球一光日的人造物體，卻在此時停止回傳資料",
+          "published_at": "2026-12-01T02:15:20+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "NASA 表示，航海家一號於 2026 年 11 月 18 日成為首個距地球達一光日的人造物體，但探測器自 11 月 14 日起已停止回傳可讀的科學與工程資料。",
+            "探測器距地球約 259 億公里，仍持續傳回不含資料的載波訊號；NASA 正調查故障原因，可能涉及船上資料處理電腦。",
+            "訊號單程傳輸約需 24 小時，使一次指令往返耗時兩天，故障診斷可能需要數週或更久。"
+          ],
+          "why_it_matters": "這項里程碑凸顯人類星際探測的距離成就，也反映老化探測器在極長通訊延遲下的維護挑戰。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/voyager-1-first-human-made-object-one-light-day-from-earth-stops-transmitting-data/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/voyager-1-first-human-made-object-one-light-day-from-earth-stops-transmitting-data/",
+              "published_at": "2026-12-01T02:15:20+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_a07df0b5d1a20b6f_4",
+          "category": "business_market",
+          "title": "台灣大哥大調降 5G SA 免費使用門檻至月租 1,399 元",
+          "original_title": "台灣大擴大 5G SA 優惠，免費使用門檻降至 1,399 元",
+          "published_at": "2026-12-01T09:00:40+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "台灣大哥大擴大 5G SA 優惠，月租 1,399 元以上專案用戶在合約期間可免繳服務月租費，門檻與中華電信目前公布的方案一致。",
+            "其他用戶於 2027 年 1 月 31 日前申請，可享每月 199 元優惠資費。台灣大表示，結合 5G SA 獨立組網及頻寬配置，上傳速度最高可提升 40%。",
+            "國內三大電信業者陸續推出 5G SA 服務，資費、網路涵蓋及裝置相容性將影響用戶升級意願。"
+          ],
+          "why_it_matters": "調降免費使用門檻可能促進 5G SA 普及，也加劇電信業者在資費與應用服務上的競爭。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/taiwan-mobile-5g-sa/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/taiwan-mobile-5g-sa/",
+              "published_at": "2026-12-01T09:00:40+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_c81e2e36c17de16b_105",
+          "category": "business_market",
+          "title": "Eight Sleep 更新韌體導致部分舊款智慧床墊控制裝置失效，提供免費維修或更換",
+          "original_title": "Eight Sleep offers free replacements after update disables some of its older devices",
+          "published_at": "2026-12-01T06:54:40+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Eight Sleep 證實，軟體更新導致部分舊款 Pod 智慧床墊系統無法使用，由於裝置不再回應，無法透過遠端更新修復。",
+            "問題涉及部分 Pod 3 與 Pod 4 的 Hub 中央控制裝置；多名用戶回報裝置故障，部分用戶表示裝置曾過熱。",
+            "公司表示，將主動聯繫受影響客戶，即使產品已過保固也提供免費維修或更換，包含裝置目前仍正常運作的客戶。"
+          ],
+          "why_it_matters": "事件凸顯連網硬體的韌體更新可能造成無法遠端修復的故障，並增加業者的售後服務成本。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+              "published_at": "2026-12-01T06:54:40+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_3ba5789a8584eb6d_5",
+          "category": "business_market",
+          "title": "聯發國際以約2.1億元收購韓濟名味品90%股權，布局韓食供應鏈",
+          "original_title": "聯發國際砸 2.1 億併韓濟 90% 股權！韓食供應鏈將貢獻明年營收衝破 3 成",
+          "published_at": "2026-12-01T07:32:54+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "聯發國際董事會通過以約2.1億元收購韓國食品與食材進口供應商韓濟名味品90%股權，擴大餐飲供應鏈布局。",
+            "聯發國際表示，韓濟的採購與商品資源可支援集團餐食品牌的食材供應及產品研發，雙方也將探索集團品牌進入韓國市場的機會。",
+            "公司預估，併購後韓食供應鏈事業可貢獻2027年集團營收超過三成；此為公司預測，實際成果仍待觀察。"
+          ],
+          "why_it_matters": "這項收購有助聯發國際從茶飲品牌拓展至餐食供應鏈，並可能改變其營收結構與跨境經營布局。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/food-supply-chain/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/food-supply-chain/",
+              "published_at": "2026-12-01T07:32:54+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_b018f2a7e5a5fcea_64",
+          "category": "business_market",
+          "title": "HTC 個人 AI 互動裝置 VIVEE 12 月 3 日在台上市，優惠價 2,990 元",
+          "original_title": "HTC 再推實體 AI 產品，VIVEE 將於 12/3 在台開賣",
+          "published_at": "2026-12-01T10:36:25+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "宏達電宣布隨身 AI 互動裝置 VIVEE 將於 12 月 3 日在台上市，建議售價為新台幣 3,690 元，12 月底前優惠價為 2,990 元。",
+            "裝置提供 AI 對話、長期記憶、個性養成及雙向即時翻譯，支援七種語言的語音回應；部分語言的 App 設定與翻譯功能仍為 Beta 版。",
+            "VIVEE 未內建相機，並設有麥克風與喇叭實體開關；HTC 表示記憶資料僅儲存於裝置與手機之間，不用於模型訓練。北美已開放預購，台灣、日本及英國將陸續開賣。"
+          ],
+          "why_it_matters": "VIVEE 顯示 HTC 持續拓展消費型 AI 硬體市場，其銷售表現可作為隨身 AI 夥伴需求的觀察指標。",
+          "divergent_views": null,
+          "primary_url": "https://ccc.technews.tw/2026/12/01/htc-vivee-2/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://ccc.technews.tw/2026/12/01/htc-vivee-2/",
+              "published_at": "2026-12-01T10:36:25+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_1d083cb0b9528f50_100",
+          "category": "business_market",
+          "title": "牛津出版社選出 2026 年度詞彙「slopaganda」，反映對 AI 垃圾宣傳的擔憂",
+          "original_title": "牛津年度代表字出爐，Slopaganda 反映 AI 垃圾宣傳現象",
+          "published_at": "2026-12-01T09:20:47+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "牛津大學出版社選出 slopaganda 為 2026 年度代表詞彙，指利用生成式 AI 製作並在網路廣泛散布的低品質宣傳內容。",
+            "出版社表示，該詞過去 12 個月的使用頻率增加 1,300%；這類內容可自動化產製，並透過社群媒體大規模傳播。",
+            "牛津語言總裁指出，這類內容可能利用荒誕影像激發情緒，進而影響受眾既有觀念。"
+          ],
+          "why_it_matters": "這反映生成式 AI 降低宣傳內容的製作與散布門檻，可能加劇網路資訊品質與輿論操弄問題。",
+          "divergent_views": null,
+          "primary_url": "https://ccc.technews.tw/2026/12/01/oxford-word-year-slopaganda-ai-junk-propaganda-phenomenon/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://ccc.technews.tw/2026/12/01/oxford-word-year-slopaganda-ai-junk-propaganda-phenomenon/",
+              "published_at": "2026-12-01T09:20:47+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_1f4f2e3fcc95efaf_25",
+          "category": "business_market",
+          "title": "康舒取得 ISO/SAE 21434 車用資安驗證，強化車載電源產品研發",
+          "original_title": "智慧汽車資安要求升級，康舒取得國際車用資安驗證",
+          "published_at": "2026-12-01T09:42:27+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "康舒宣布通過 TÜV NORD 台灣分公司的 ISO/SAE 21434 道路車輛網路安全工程驗證，結合先前取得的 ASPICE 與 ISO 26262 驗證，建立涵蓋開發流程、功能安全及網路安全的車規研發體系。",
+            "ISO/SAE 21434 涵蓋產品從概念設計、開發、量產、維護至退役的全生命週期，要求進行威脅分析、風險評估與防護；康舒將相關能力導入車載充電器及直流轉換器開發。",
+            "隨著 UNECE R155 等車用資安法規逐步落實，康舒期望藉此強化與國際車廠及一階供應商的合作，拓展 400V、800V 車用電源市場。"
+          ],
+          "why_it_matters": "車用供應鏈的資安要求日益提高，此項驗證有助康舒回應車廠採購與研發要求，但實際商業效益仍待觀察。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/smart-vehicle-cybersecurity-requirements-upgrade-kangshu-obtains-international-automotive-security-certification/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/smart-vehicle-cybersecurity-requirements-upgrade-kangshu-obtains-international-automotive-security-certification/",
+              "published_at": "2026-12-01T09:42:27+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_0a8ca32263a97e54_84",
+          "category": "business_market",
+          "title": "SpaceX 獵鷹 9 號發射美國太空軍機密任務 USSF-380，推進器第 27 次回收",
+          "original_title": "13 小時內二度發射，SpaceX 獵鷹 9 號為美國太空軍執行機密任務 USSF-380",
+          "published_at": "2026-12-01T04:50:57+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "SpaceX 於 2026 年 11 月 29 日從加州范登堡太空軍基地發射獵鷹 9 號，執行美國太空軍機密任務 USSF-380，為該公司不到 13 小時內的第二次發射。",
+            "火箭第一節推進器在升空約 8.5 分鐘後降落於太平洋無人船，完成第 27 次發射與回收；衛星部署過程未公開。",
+            "任務公開細節有限，報導指出此次發射可能與太空軍低軌通訊星系「太空資料網路」的衛星部署有關。"
+          ],
+          "why_it_matters": "此次發射展現火箭重複使用與密集執行國安任務的能力，但機密酬載的實際部署結果仍未公開。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/spacex-launches-classified-space-force-mission-on-2nd-leg-of-spaceflight-doubleheader/",
+              "published_at": "2026-12-01T04:50:57+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_2306546d41dbf04c_6",
+          "category": "business_market",
+          "title": "NASA 模擬實驗發現金星礦物可能保留古代水環境線索",
+          "original_title": "模擬實驗顯示，金星礦物可能保留古代水存在的線索",
+          "published_at": "2026-12-01T06:30:15+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "研究團隊在 NASA 模擬艙中測試金星地表環境，發現大氣化學反應可能保留與早期含水礦物有關的線索；研究並非金星實地觀測。",
+            "六種造岩礦物在模擬條件下經過 60 天後，含水礦物與氟化氫反應生成穩定的含氟雲母；水鎂石與二氧化碳反應則生成菱鎂礦。",
+            "實驗也發現多數樣本形成含硫礦物，顯示大氣氣體可能持續被消耗，火山活動或許是補充來源；研究可為未來金星任務提供觀測目標。"
+          ],
+          "why_it_matters": "研究為判讀金星是否曾有水環境提供可能的礦物線索，但仍須未來任務實地驗證。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/venus-hellish-atmosphere-may-be-hiding-evidence-of-ancient-water/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/venus-hellish-atmosphere-may-be-hiding-evidence-of-ancient-water/",
+              "published_at": "2026-12-01T06:30:15+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_4e31eca85cfdc4ef_107",
+          "category": "business_market",
+          "title": "衛星影像顯示上海江南造船廠出現中國新型三體船，用途尚未確認",
+          "original_title": "衛星影像曝光，中國新型三體船現蹤上海",
+          "published_at": "2026-12-01T04:55:37+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.5,
+          "is_top_story": false,
+          "summary_bullets": [
+            "衛星影像顯示，上海長興島江南造船廠出現一艘新型三體船；是否採無人設計及其任務用途仍不明。",
+            "外媒估計船長約 55 公尺、最寬約 15 公尺；分析人士推測可能具備降低雷達反射能力，或搭載飛彈垂直發射系統，但相關設備尚無法確認。",
+            "該船可能用於測試船型與任務裝備，是否納入中國海軍編制仍待釐清。"
+          ],
+          "why_it_matters": "這艘船可能反映中國持續探索新型水面載具，但其實際能力與軍事用途仍有待證實。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/new-satellite-image-shows-china-is-building-new-trimaran-ship/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/new-satellite-image-shows-china-is-building-new-trimaran-ship/",
+              "published_at": "2026-12-01T04:55:37+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_ff466056a7e24fbe_82",
+          "category": "business_market",
+          "title": "前 OpenAI 研究員質疑 AI 末日避難，談兩大實驗室人才交流",
+          "original_title": "OpenAI 前研究員批「買牧場躲 AI 末日」超蠢，再爆 OpenAI 與 Anthropic 半數員工在互相約會",
+          "published_at": "2026-12-01T03:30:43+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "曾參與 Sora 開發的前 OpenAI 研究員 Will DePue 表示，即使出現超級智慧或社會動盪，搬到蒙大拿州等偏遠地區也未必能保護日常生活。",
+            "DePue 指稱 OpenAI 與 Anthropic 員工流動頻繁，且存在跨公司戀情；他所稱約半數員工互相約會，文章未提供數據佐證。"
+          ],
+          "why_it_matters": "這些說法反映部分 AI 研究人員對末日風險準備及實驗室人才文化的個人觀察，但不足以證實具體風險或人員比例。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/former-openai-researcher-ai-trends/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/former-openai-researcher-ai-trends/",
+              "published_at": "2026-12-01T03:30:43+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_c4695d76f916fa88_1",
+          "category": "business_market",
+          "title": "白宮全像投影聖誕樹參觀期間熄滅，原因尚未公布",
+          "original_title": "白宮全息投影聖誕樹當著孩童面前熄滅，只剩金屬骨架",
+          "published_at": "2026-12-01T09:30:14+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 2.1,
+          "is_top_story": false,
+          "summary_bullets": [
+            "白宮紅廳的全像投影聖誕樹在孩童參觀期間熄滅，露出金屬框架；白宮截至報導時未說明原因。",
+            "報導指出，這類全像投影風扇顯示器是市售商用產品，主要供一般商家使用。"
+          ],
+          "why_it_matters": "事件凸顯展示裝置故障可能影響公共活動體驗，但目前沒有證據顯示其涉及廣泛的技術或產業問題。",
+          "divergent_views": null,
+          "primary_url": "https://ccc.technews.tw/2026/12/01/watch-the-white-house-hologram-christmas-tree-go-dark/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://ccc.technews.tw/2026/12/01/watch-the-white-house-hologram-christmas-tree-go-dark/",
+              "published_at": "2026-12-01T09:30:14+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_510c9647db846fce_111",
+          "category": "business_market",
+          "title": "鏡中與照片樣貌為何不同？拍攝距離、鏡頭畸變與心理熟悉感影響觀感",
+          "original_title": "照鏡子比拍照好看？科學解密：鏡頭畸變與心理熟悉感共同作用",
+          "published_at": "2026-12-01T04:02:26+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 2.1,
+          "is_top_story": false,
+          "summary_bullets": [
+            "文章指出，照片與鏡中樣貌的差異，可能來自拍攝方式及人們對鏡像的熟悉程度。",
+            "近距離拍攝會使鼻子等靠近鏡頭的部位顯得較大；攝影師常使用約 85～135 毫米鏡頭，並拉開距離拍攝人像。",
+            "人們長期熟悉自己的鏡像，可能因「單純曝光效果」而偏好鏡中樣貌，對未翻轉的照片則感到陌生。"
+          ],
+          "why_it_matters": "了解拍攝透視與心理熟悉感，有助於理解鏡中與照片樣貌的觀感差異。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/01/photograph-photo-camera-mirror/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/01/photograph-photo-camera-mirror/",
+              "published_at": "2026-12-01T04:02:26+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "label": "資安",
+      "icon": "shield",
+      "items": [
+        {
+          "cluster_id": "cluster_850ef421484cdbec_40",
+          "category": "security",
+          "title": "React2Keys攻擊利用React2Shell漏洞竊取逾5萬組憑證",
+          "original_title": "React2Shell漏洞被用於AI協助的自動化攻擊，駭客竊得逾5萬組憑證",
+          "published_at": "2026-12-01T05:12:23+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 8.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "資安公司CloudSEK揭露React2Keys攻擊活動，攻擊者利用React Server Components的React2Shell漏洞（CVE-2025-55182），入侵使用Next.js Server Actions的伺服器並竊取憑證。",
+            "CloudSEK統計，攻擊涉及全球逾1.9萬名受害者、400多個組織，竊得超過5萬組憑證，涵蓋AI服務金鑰、雲端與資料庫帳密等。",
+            "攻擊者借助AI建立自動化流程，每3分鐘輪詢憑證透明度日誌以尋找目標，並測試竊得金鑰的有效性；部分受害主機亦遭植入SSH公鑰，修補漏洞後仍可能存在持續入侵風險。"
+          ],
+          "why_it_matters": "此事件顯示漏洞可透過自動化大規模利用，受害組織除修補漏洞外，仍須檢查持續存取管道並處理外洩憑證。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180932",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180932",
+              "published_at": "2026-12-01T05:12:23+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_eebdc76f0d419834_27",
+          "category": "security",
+          "title": "Cacti 4HTTP2Shell 零時差漏洞可透過訪客帳號觸發遠端命令執行",
+          "original_title": "研究人員揭露Cacti零時差漏洞4HTTP2Shell，攻擊者僅需發送4個HTTP請求就有機會觸發",
+          "published_at": "2026-12-01T03:12:48+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "研究人員公開開源網路監控工具 Cacti 的 4HTTP2Shell 漏洞，攻擊者在伺服器開放訪客帳號的條件下，可從未經驗證的連線發送 4 個 HTTP 請求，取得遠端任意命令執行能力。",
+            "漏洞串連權限檢查缺陷、SQL 注入與 Poller 命令執行，影響 Cacti 1.2.31 及之前版本；開發團隊評定 CVSS 分數為 8.8，公開時尚未登記 CVE 編號。",
+            "Cacti 團隊已發布緊急修補程式，並預計納入 1.2.32 版。遭入侵的監控伺服器可能洩露設備憑證及內部網路存取資訊，增加其他系統受攻擊的風險。"
+          ],
+          "why_it_matters": "Cacti 監控伺服器可能掌握內部設備憑證，漏洞遭利用後可能成為攻擊者滲透其他系統的入口。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180928",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180928",
+              "published_at": "2026-12-01T03:12:48+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_96c15ed77c985d6c_102",
+          "category": "security",
+          "title": "資安業者回報 10 月入侵事件激增，應變人力吃緊被迫拒接案件",
+          "original_title": "AI 驅動駭客攻擊暴增，資安應變業者人手吃緊開始拒接新受害者",
+          "published_at": "2026-12-01T03:20:27+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "路透社調查 16 家資安應變、科技與保險業者，多數回報 10 月入侵事件增加約 30% 至 100%；以色列資安公司 Sygnia 表示，單日回絕的受害企業數相當於今年上半年總和。",
+            "各公司數據與比較基準不一：Sygnia 的 10 月攻擊數為 2025 年同期三倍，GuidePoint Security 的應變需求來電增為五倍。部分專家認為代理式 AI 工具提高駭客效率，但調查未確立 AI 是事件增加的直接原因。",
+            "攻擊量增加使部分資安應變業者產能吃緊；不過 Sophos 與 Huntress 表示事件數與去年同期持平，Rapid7 也指出嚴重事件數量持平。"
+          ],
+          "why_it_matters": "若入侵事件持續增加，資安應變人力與企業防禦能力將面臨更大壓力，但 AI 的實際推動程度仍待釐清。",
+          "divergent_views": "多數受訪業者回報事件增加，但 Sophos 與 Huntress 的事件數持平；Rapid7 對 AI 強化攻擊已壓垮防守方的說法持保留態度。",
+          "primary_url": "https://infosecu.technews.tw/2026/12/01/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://infosecu.technews.tw/2026/12/01/exclusive-overwhelmed-cyber-firms-turn-away-hack-victims-as-ai-powered-attacks-surge/",
+              "published_at": "2026-12-01T03:20:27+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_69f74eac876d42aa_3",
+          "category": "security",
+          "title": "美國 CISA 警告 Rejetto HFS 與 TYPO3 CMS 漏洞遭積極利用，要求聯邦機關限期修補",
+          "original_title": "美國CISA警告Rejetto HFS、TYPO3 CMS漏洞遭積極利用",
+          "published_at": "2026-12-01T12:12:08+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "CISA 於 11 月 30 日將 Rejetto HTTP File Server 的 CVE-2026-61500 與 TYPO3 CMS 的 CVE-2026-125160 納入已知遭利用漏洞名單，要求美國聯邦民事行政部門分別於 12 月 3 日及 12 月 14 日前完成修補。",
+            "HFS 漏洞源於弱加密偽隨機數產生器；威脅情報業者觀察到駭客利用該漏洞劫持伺服器，將其作為操作中繼網路跳板。",
+            "TYPO3 漏洞涉及錯誤訊息洩漏敏感資訊，官方已於 11 月 17 日公布並修補，且警告該漏洞遭積極利用。"
+          ],
+          "why_it_matters": "兩項漏洞已有實際利用紀錄，使用相關軟體的組織應儘速評估曝險並修補，以降低伺服器遭入侵或敏感資訊外洩的風險。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180918",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180918",
+              "published_at": "2026-12-01T12:12:08+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_43a6674f3e26ef0b_35",
+          "category": "security",
+          "title": "加拿大網域註冊商 easyDNS 遭入侵，客戶個資與 AWS 存取金鑰外洩",
+          "original_title": "加拿大網域註冊商easyDNS遭駭，客戶個資與AWS存取金鑰外洩",
+          "published_at": "2026-12-01T01:12:31+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "easyDNS 於 11 月 27 日證實資料外洩，攻擊者未經授權存取其 AWS 帳戶，可能取得多組用於 easyRoute53 整合服務的客戶 AWS 存取金鑰，以及部分客戶個資和帳單資訊。",
+            "easyMail 用戶的郵件密碼雜湊值也可能外洩；這些雜湊使用未加鹽的 SHA-256，較弱的密碼可能遭破解。",
+            "easyDNS 已暫停 easyRoute53 整合並要求客戶輪替金鑰，也將強制用戶下次登入時重設控制臺密碼；公司表示主要服務營運未受影響。"
+          ],
+          "why_it_matters": "外洩的雲端存取金鑰與密碼雜湊可能使客戶面臨後續帳戶入侵風險，凸顯第三方 DNS 服務的憑證管理風險。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180919",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180919",
+              "published_at": "2026-12-01T01:12:31+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_79ed70036803ed86_39",
+          "category": "security",
+          "title": "Google揭露LLMjacking盜用企業AI憑證轉售模型存取權，單一案例費用近百萬美元",
+          "original_title": "駭客以 LLMjacking 手法盜用 API 金鑰、轉售 AI 存取權，受害企業累計費用最高達百萬美元",
+          "published_at": "2026-12-01T02:02:52+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Google網路威脅情報部門指出，攻擊者竊取企業API金鑰或雲端帳戶憑證，盜用AI服務並轉售模型存取權，費用由受害企業承擔。",
+            "據Google調查，名為Jet Night的中介服務宣稱每月收費60美元即可無限存取前沿模型；其營運者在不到8小時內發起超過50萬次API呼叫，使受害企業產生近100萬美元的Token費用。",
+            "攻擊多利用外洩金鑰、遭入侵的服務帳戶或儲存庫中的憑證，凸顯按使用量計費的AI服務可能在企業察覺前累積高額支出。"
+          ],
+          "why_it_matters": "企業導入AI服務的同時，必須管理憑證與使用量，避免未授權呼叫迅速轉化為重大財務損失。",
+          "divergent_views": null,
+          "primary_url": "https://techorange.com/2026/12/01/llmjacking-ai-cloud-bill-google/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/01/llmjacking-ai-cloud-bill-google/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-01T02:02:52+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_347c6115628e5f46_15",
+          "category": "security",
+          "title": "中華電信揭露駭客利用 AI 攻擊，約 4.6 萬筆抽獎個資疑遭未授權存取",
+          "original_title": "【資安日報】12月1日，中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+          "published_at": "2026-12-01T10:12:32+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "中華電信於 11 月 30 日公告，旗下非屬關鍵基礎設施的系統遭駭客利用 AI 攻擊；第三方鑑識初步評估，約 4.6 萬筆過往年度抽獎及贈獎資料疑遭未授權存取。",
+            "可能涉及姓名、身分證字號及聯絡電話，不涉及客戶帳號密碼、信用卡號或其他付款資訊；目前尚無具體證據顯示個資已外洩或遭不當利用，攻擊所用 AI 技術細節亦未揭露。",
+            "中華電信將以簡訊通知可能受影響者，並強化存取控管及資安監控；公司表示主要營運與對外服務未受影響，財務及業務暫無重大影響。"
+          ],
+          "why_it_matters": "此事件凸顯企業須防範駭客利用 AI 攻擊及個資疑遭存取後可能衍生的詐騙與社交工程風險。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180920",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180920",
+              "published_at": "2026-12-01T02:12:43+00:00",
+              "content_quality": "extracted"
+            },
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180911",
+              "published_at": "2026-12-01T10:12:32+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_0f52756431e12419_68",
+          "category": "security",
+          "title": "安碁資訊示警台灣企業資安投資不足，AI 加速攻擊與釣魚手法",
+          "original_title": "台供應鏈業者資安投資不足，安碁：韌性十足但也很任性",
+          "published_at": "2026-12-01T08:40:09+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "安碁資訊總經理吳乙南表示，今年國內上市櫃企業發布的資安事件重大訊息數量較去年增加一倍，安碁近兩週累積逾 40 件資安鑑識案件，但不少企業仍缺乏資安投資意願。",
+            "安碁認為駭客已開始利用代理式 AI 自動化攻擊；其演練服務中，AI 擬真釣魚郵件的點擊率達過往兩至三倍。",
+            "安碁建議企業加強漏洞修補、行為分析與 AI 代理權限管理；該公司表示，部分雲端服務的事件處理時間已藉助代理式 AI 從 70 分鐘縮短至 5 分鐘。"
+          ],
+          "why_it_matters": "AI 提高攻擊效率與釣魚郵件擬真度，可能加劇台灣企業尤其是中小企業的資安風險，推升自動化防禦需求。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/01/acsi-agentic-ai/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/01/acsi-agentic-ai/",
+              "published_at": "2026-12-01T08:40:09+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_fa9705cd36de86a8_11",
+          "category": "security",
+          "title": "資安團隊以誘餌誤導滲透測試 AI 代理 ARTEX，取得反向 Shell",
+          "original_title": "自動化滲透 AI「ARTEX」驚現低級漏洞：不僅傻掃本機自駭，更遭誘餌反奪控制權",
+          "published_at": "2026-12-01T02:20:45+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.1,
+          "is_top_story": false,
+          "summary_bullets": [
+            "丹麥資安團隊 Baldur 測試自動化滲透測試 AI 代理 ARTEX，發現它會受偽造資訊誤導，並可能執行惡意腳本；研究團隊表示，犯罪集團已使用該工具尋找政府與企業漏洞。",
+            "研究人員以指向本機位址的偽造 DNS 紀錄，誘使 ARTEX 掃描自身環境；另透過網站註解與錯誤訊息引導其執行含反向 Shell 的腳本。",
+            "Baldur 指出，測試環境中的 ARTEX 核心元件與控制面板共用容器，缺乏足夠隔離，取得 Shell 後可能進一步讀取機密或偽造登入權杖。"
+          ],
+          "why_it_matters": "測試顯示攻擊型 AI 代理也可能受欺敵與指令誘導反制，凸顯目標範圍管控及沙盒隔離的重要性。",
+          "divergent_views": null,
+          "primary_url": "https://infosecu.technews.tw/2026/12/01/artex-ai-penetration-testing-tool-vulnerabilities/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://infosecu.technews.tw/2026/12/01/artex-ai-penetration-testing-tool-vulnerabilities/",
+              "published_at": "2026-12-01T02:20:45+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_648af0b577a26f7b_16",
+          "category": "security",
+          "title": "開源混淆工具 BLA 出現在疑似銀行木馬測試樣本，拖慢 AI 逆向分析",
+          "original_title": "開源工具 BLA 專門干擾 AI 逆向工程，遭惡意程式開發者拿來測試",
+          "published_at": "2026-12-01T03:00:45+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "SentinelLABS 發現，原用於保護商業軟體的開源工具 Blind LLM Agents（BLA），被用來包裝疑似源自巴西銀行木馬工具組 KREMLIN 的測試檔案；目前未發現實際散播管道。",
+            "BLA 利用假憑證、誤導 AI 的指令、虛假程式路徑及偽造執行環境中繼資料干擾分析。研究人員在 VirusTotal 找到 210 個符合 BLA 特徵的檔案。",
+            "測試中，預先告知陷阱的 AI 代理在 5 分鐘內完成分析；未獲提示的代理雖掌握核心結論，卻在完成報告前耗盡 400 萬 token 上限。SentinelLABS 已公布 YARA 偵測規則。"
+          ],
+          "why_it_matters": "此案例顯示惡意程式開發者可能利用針對 AI 的混淆手法增加資安分析成本，但現階段尚無證據顯示相關測試樣本已投入攻擊。",
+          "divergent_views": null,
+          "primary_url": "https://infosecu.technews.tw/2026/12/01/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://infosecu.technews.tw/2026/12/01/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/",
+              "published_at": "2026-12-01T03:00:45+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_b40cf5676df57da7_101",
+          "category": "security",
+          "title": "pCloud Pass 密碼管理器遭網路攻擊，部分用戶電子郵件外洩並出現異常連線通知",
+          "original_title": "雲端服務平臺pCloud密碼管理器遭網路攻擊，部分使用者電子郵件地址外洩並出現異常登入",
+          "published_at": "2026-12-01T12:12:44+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "pCloud 證實旗下密碼管理器 pCloud Pass 遭攻擊，少數用戶的電子郵件地址外洩；公司表示其他雲端儲存服務未受影響。",
+            "部分用戶收到來自 pCloud 盧森堡基礎設施、裝置名稱為「pd」的不明連線通知，部分人即使啟用雙因素驗證仍收到通知。",
+            "pCloud 表示密碼與筆記採用用戶端加密，須以主密碼解密；但攻擊者是否成功登入帳戶或存取加密密碼庫，目前仍不明。公司提醒用戶留意後續釣魚攻擊。"
+          ],
+          "why_it_matters": "密碼管理器遭攻擊可能影響用戶對憑證安全的信任，外洩的電子郵件地址也可能被用於後續釣魚攻擊。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180914",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180914",
+              "published_at": "2026-12-01T12:12:44+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_c0c5096e2a0eb959_18",
+          "category": "security",
+          "title": "Recorded Future 調查：工具整合與偵測落差是企業運用威脅情資的主要挑戰",
+          "original_title": "工具整合不易、資安事件偵測不彰成為企業運用威脅情資的主要挑戰",
+          "published_at": "2026-12-01T08:12:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "威脅情資業者 Recorded Future 調查發現，企業對供應商的主要不滿包括產品難以整合既有工具、資安事件漏報或偵測過晚，以及情資內容過於籠統。",
+            "受訪企業平均使用 5 家供應商或 5 種情資產品；僅四分之一受訪者表示已將外部情資與內部監測資料整合至單一平台，近八成計畫在未來一年減少供應商數量。",
+            "98% 的受訪者表示已採用 AI，96% 計畫擴大應用；但企業對 AI 自主執行任務仍有稽核、成本、準確性與法規遵循方面的疑慮。"
+          ],
+          "why_it_matters": "調查顯示，威脅情資市場的競爭將不只取決於資料涵蓋範圍，也取決於工具整合、偵測成效與 AI 可稽核性。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180892",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180892",
+              "published_at": "2026-12-01T08:12:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_215925b0566b8eb0_0",
+          "category": "security",
+          "title": "新紡委外電商平臺遭異常存取，部分會員個資與交易紀錄受影響",
+          "original_title": "新紡委外電商平臺發生資安事件，部分會員個資及交易記錄遭異常存取",
+          "published_at": "2026-12-01T12:12:46+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "新紡於11月30日公告，委外電商平臺服務商伊比薩發現異常資料存取，初步確認涉及部分客戶個人資料及交易紀錄。",
+            "新紡表示，受影響資料不包括會員帳號密碼、完整信用卡號及其他付款資訊；受影響系統與資料範圍仍待釐清。",
+            "新紡已啟動應變調查、通知會員與受影響消費者，並向主管機關通報；線上商店正常營運，初步評估對公司營運無重大影響。"
+          ],
+          "why_it_matters": "事件凸顯企業委外電商平臺的資料安全與供應商管理風險。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180916",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180916",
+              "published_at": "2026-12-01T12:12:46+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_4beb82e075d0e0c6_95",
+          "category": "security",
+          "title": "葡眾企業流程管理系統遭網路攻擊，百筆以內會員資料遭未授權存取",
+          "original_title": "葡眾企業流程管理系統遭網路攻擊，部分會員資料遭未經授權存取",
+          "published_at": "2026-12-01T11:12:35+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "葡萄王11月30日發布重大訊息，指出子公司葡眾的企業流程管理系統遭網路攻擊，部分會員資料遭未經授權存取。",
+            "葡眾初步盤查受影響資料在100筆以內，已關閉該非核心系統、啟動應變機制並協同外部資安顧問處理，將通知受影響會員提高防詐警覺。",
+            "葡眾初估事件對財務、業務及營運無重大影響；此前一週，委外服務商統一資訊也曾通知葡眾，其加密會員資料遭未授權存取。"
+          ],
+          "why_it_matters": "事件凸顯企業內部系統與委外服務的會員資料保護風險，也可能影響會員對業者資安管理的信任。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/180913",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/180913",
+              "published_at": "2026-12-01T11:12:35+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "deep_reads": [],
+  "quality": {
+    "source_count": 6,
+    "duplicate_candidates": 0,
+    "stale_candidates": 0,
+    "total_articles": 114,
+    "total_topics": 113,
+    "quality_breakdown": {
+      "full_feed": 0,
+      "extracted": 113,
+      "summary_only": 1,
+      "metadata_only": 0
+    }
+  }
+}
