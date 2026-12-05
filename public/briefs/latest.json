@@ -1,179 +1,199 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "editions": [
     {
-      "label": "2026-12-04",
+      "label": "2026-12-05",
       "publication": "科技日報",
       "url": "./"
     },
     {
-      "label": "2026-12-03 晚報",
+      "label": "2026-12-04 晚報",
       "publication": "科技晚報",
       "url": "./"
     },
     {
-      "label": "12/03 20:10 ～ 12/04 08:10",
+      "label": "12/04 20:10 ～ 12/05 08:10",
       "publication": "台股雷達早報",
-      "url": "https://tw-radar-site.pages.dev/e/2026-12-04-0810.html"
+      "url": "https://tw-radar-site.pages.dev/e/2026-12-05-0810.html"
     }
   ],
-  "generated_at": "2026-12-04T00:50:25.065960+00:00",
-  "lead": "台股強彈後仍須留意量縮與國際資金變化，輝達供應鏈出口審查則是今日科技股的重要風險。",
+  "generated_at": "2026-12-05T00:50:25.953262+00:00",
+  "lead": "台股大跌後，輝達出口管制與財報疑慮、台積電美國擴產及AI投資回收，都是今天關注焦點。",
   "model": "gpt-6.1-terra",
   "notes": [],
   "points": [
     {
       "sources": [
         {
+          "publication": "台股雷達早報",
+          "title": "台股開高走低重挫1079點",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C%E9%A9%9A%E7%88%86-%E8%B7%8C%E5%81%9C-%E6%80%AA%E8%B1%A1-%E6%8A%95%E8%B3%87%E4%BA%BA%E6%9C%80%E6%84%9B2%E6%97%8F%E7%BE%A4%E5%85%A8%E5%80%92-%E5%B0%88%E5%AE%B6%E6%8F%AD%E5%8F%97%E5%AE%B3%E5%90%8D%E5%96%AE-124513370.html"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "外資減碼與避險部位仍大",
+          "url": "https://money.udn.com/money/story/5612/9921241"
+        }
+      ],
+      "text": "台股開高走低重挫１０７９點，台指期夜盤震盪超過８００點，反映短線風險偏好不穩。外資已連十個交易日賣超，台指期淨空單也攀高，反彈仍可能面臨資金壓力。",
+      "title": "台股重挫，外資持續減碼"
+    },
+    {
+      "sources": [
+        {
+          "publication": "台股雷達早報",
+          "title": "輝達確認延交季報、揭內控缺失",
+          "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9C%AC%E5%91%A8%E5%9C%8B%E6%9C%83%E6%87%89%E8%A9%A2%E8%90%BD%E5%B9%95-%E8%BC%9D%E9%81%94%E8%83%BD%E4%B8%8A%E8%BB%8A%E4%BA%86%E5%97%8E-%E6%8A%95%E8%B3%87%E7%B6%93%E7%90%86%E4%BA%BA%E9%80%99%E6%A8%A3%E8%AA%AA-124856498.html"
+        },
+        {
           "publication": "科技日報",
-          "title": "報導：美國擴大對中出口管制，輝達AI伺服器供應鏈暫停出貨並重啟合規審查",
-          "url": "https://technews.tw/2026/12/03/nvidia-ai-supply-chain-shipments-hit-the-brakes-across-the-board/"
+          "title": "報導稱輝達執行長黃仁勳在美國參議院聽證會面臨晶片出口管制質詢",
+          "url": "https://www.tomshardware.com/tech-industry/big-tech/us-senators-grill-jensen-huang-on-chip-smuggling-during-brutal-hearing-your-only-priority-is-nvidias-profits-and-u-s-national-security-be-damned"
         },
         {
           "publication": "科技晚報",
-          "title": "美國擴大對中出口管制 報導稱輝達AI伺服器供應鏈暫停出貨重審",
-          "url": "https://technews.tw/2026/12/03/nvidia-ai-supply-chain-shipments-hit-the-brakes-across-the-board/"
+          "title": "黃仁勳出席美國參院聽證會，遭質詢輝達晶片走私與國安風險",
+          "url": "https://technews.tw/2026/12/04/jensen-huang-hearing-trump-call-chip-smuggling/"
         },
-        {
-          "publication": "台股雷達早報",
-          "title": "黃仁勳赴美聽證，晶片流向中國遭追查",
-          "url": "https://tw.news.yahoo.com/%E9%80%A3%E5%8C%97%E4%BA%AC%E6%9C%89%E5%9C%8B%E5%AE%89%E9%83%A8%E9%83%BD%E6%B2%92%E8%81%BD%E9%81%8E-%E8%BC%9D%E9%81%94%E6%B3%95%E5%8B%99%E9%95%B7-%E5%95%8F%E4%B8%89%E4%B8%8D%E7%9F%A5%E9%81%AD%E7%BE%8E%E8%AD%B0%E5%93%A1%E6%89%B9-%E7%84%A1%E7%9F%A5%E5%88%B0%E4%BB%A4%E4%BA%BA%E9%A9%9A%E6%81%90-121839721.html"
-        }
-      ],
-      "text": "報導指出，美國擴大對中出口管制後，輝達要求伺服器供應商暫停全球出貨，未出貨訂單須重新接受合規審查，預計至少需要八週。出貨延遲可能推遲營收認列並增加庫存與資金壓力；加上美國議員追查晶片流向，台積電與ＡＩ伺服器供應鏈後續值得關注。",
-      "title": "輝達供應鏈傳暫停出貨"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "台股收復4萬2，外資回補但成交縮量",
-          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E7%86%B1%E9%96%80%E8%82%A1%E4%B9%9F%E5%8F%97%E5%BD%B1%E9%9F%BF-%E9%80%99%E9%9B%99%E8%99%8E-%E9%BD%8A%E6%94%B6%E7%B4%85-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E6%8E%83%E8%B2%A8%E8%BF%913-3%E8%90%AC%E5%BC%B5-130000012.html"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "美國就業與服務業數據牽動升息預期",
-          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E4%B8%8A%E5%91%A8%E5%88%9D%E9%A0%98%E5%A4%B1%E6%A5%AD%E9%87%91%E4%BA%BA%E6%95%B8%E9%99%8D%E8%87%B318-1-%E8%90%AC%E4%BA%BA-%E5%89%B51960%E5%B9%B4%E4%BB%A3%E4%BB%A5%E4%BE%86%E6%96%B0%E4%BD%8E-135434901.html"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "日圓貶破161，日美關注匯市波動",
-          "url": "https://ec.ltn.com.tw/article/paper/1780918"
-        }
-      ],
-      "text": "台股大漲７９１點，外資轉買超，但成交量縮且融資增加，反彈能否延續仍待觀察。美國就業數據與美債殖利率，以及日圓急貶後的匯市變化，都可能影響台股資金與科技股評價。",
-      "title": "台股收復４萬２，反彈待驗證"
-    },
-    {
-      "sources": [
         {
           "publication": "科技日報",
-          "title": "傳 Meta 洽租 Crux AI 的 Google TPU 算力，並與 Google Cloud 協商另一項合作",
-          "url": "https://technews.tw/2026/12/03/meta-rents-google-tpus/"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "傳Meta洽租Google TPU，聯發科商機受矚",
-          "url": "https://money.udn.com/money/story/5612/9919004"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "聯發科攜Ayar Labs完成光學引擎設計",
-          "url": "https://money.udn.com/money/story/5612/9919034"
-        }
-      ],
-      "text": "傳出Ｍｅｔａ洽租Ｇｏｏｇｌｅ的ＴＰＵ算力，協議仍在談判，市場關注聯發科特殊應用晶片及台積電代工的潛在商機。另一方面，聯發科與Ａｙａｒ Ｌａｂｓ完成光學引擎設計，有助爭取ＡＩ資料中心高速互連訂單，牽動矽光子族群。",
-      "title": "自研晶片與矽光子商機"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "DRAM需求旺，南亞科營收續創高",
-          "url": "https://money.udn.com/money/story/5710/9918712"
-        }
-      ],
-      "text": "南亞科１１月營收連續１３個月創高，並布局封測新廠，反映ＤＲＡＭ需求旺盛。市場也關注傳出美光桃園工程受勞資爭議影響，供需變化與擴產進度將牽動記憶體股。",
-      "title": "記憶體需求強，留意擴產"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "鴻海證實遭網攻，稱營運無虞",
-          "url": "https://tw.stock.yahoo.com/news/%E9%B4%BB%E6%B5%B7%E8%AD%89%E5%AF%A6%E9%81%AD%E9%A7%AD%E5%AE%A2%E6%94%BB%E6%93%8A-%E4%B8%BB%E6%A9%9F%E6%9C%AA%E5%8F%97%E5%8B%92%E7%B4%A2%E5%8A%A0%E5%AF%86%E4%B8%94%E7%87%9F%E9%81%8B%E7%84%A1%E8%99%9E-234507440.html"
-        }
-      ],
-      "text": "鴻海表示遭駭客攻擊，但主機未受勒索加密，營運維持正常。股東仍宜留意是否有資料外洩，以及後續對營運的影響。",
-      "title": "鴻海證實遭網攻"
-    },
-    {
-      "sources": [
-        {
-          "publication": "科技日報",
-          "title": "美國 NSA 警告敵對勢力蒐集加密資料，敦促加速部署後量子密碼學",
-          "url": "https://www.ithome.com.tw/news/180976"
+          "title": "報導：中國企業訂購逾千萬張輝達 RTX Pro 5500，供貨與出口政策仍存變數",
+          "url": "https://technews.tw/2026/12/04/nvidia-rtx-pro-5500-orders-in-china-surpass-10-million-units/"
         },
         {
           "publication": "科技晚報",
-          "title": "美國國安局警告敵對勢力蒐集加密資料，敦促加速導入後量子密碼學",
-          "url": "https://www.ithome.com.tw/news/180976"
-        },
-        {
-          "publication": "科技日報",
-          "title": "美國政府證實多家 AI 業者發現現行密碼技術潛在弱點",
-          "url": "https://www.ithome.com.tw/news/180987"
-        },
-        {
-          "publication": "科技晚報",
-          "title": "美國政府證實多家 AI 業者揭露現行密碼技術潛在弱點",
-          "url": "https://www.ithome.com.tw/news/180987"
-        },
-        {
-          "publication": "科技晚報",
-          "title": "美國政府攜手科技業加速後量子加密轉型，Anthropic 指出潛在數學風險",
-          "url": "https://infosecu.technews.tw/2026/12/03/trump-plans-to-accelerate-pqc-sending-sealsq-shares-surging/"
-        },
-        {
-          "publication": "科技日報",
-          "title": "Cloudflare 將後量子安全憑證轉換時程提前至 2027 年",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/cloudflare-accelerates-full-shift-to-post-quantum-encryption-amid-ai-driven-cracking-fears-tls-certificates-to-be-replaced-with-quantum-safe-merkle-tree-certificates-in-2027"
+          "title": "報導：中國企業訂購逾千萬張輝達 RTX Pro 5500，出口政策與供應能力成變數",
+          "url": "https://technews.tw/2026/12/04/nvidia-rtx-pro-5500-orders-in-china-surpass-10-million-units/"
         },
         {
           "publication": "台股雷達早報",
-          "title": "加密安全疑慮重挫比特幣，資安股受捧",
-          "url": "https://tw.news.yahoo.com/%E7%82%BA%E4%BD%95%E6%AF%94%E7%89%B9%E5%B9%A3%E7%AA%81%E5%B4%A9%E7%9B%A4-%E7%BE%8E%E5%B0%88%E5%AE%B6%E5%88%86%E6%9E%90%E6%81%90%E6%87%BC%E6%BA%90%E9%A0%AD-124025474.html"
+          "title": "美晶片出口新規拖延亞洲AI基建融資",
+          "url": "https://www.cna.com.tw/news/aopl/202612040322.aspx"
         }
       ],
-      "text": "美國政府證實多家ＡＩ業者揭露現行密碼技術的潛在弱點，但表示尚未構成立即且廣泛的威脅；美國國安局與Ｃｌｏｕｄｆｌａｒｅ也加速推動後量子防護。加密安全疑慮重挫比特幣，資金轉向資安與半導體，台灣相關族群受到關注。",
-      "title": "加密安全疑慮牽動資安股"
+      "text": "輝達確認延交季報並揭露內控缺失，股價收跌近８％；黃仁勳也在美國參院聽證會接受晶片走私與國安風險質詢。另有報導稱中國企業大量訂購輝達專業顯示卡，但供貨及出口政策仍有變數；晶片許可審查也可能拖延亞洲AI基建，牽動台廠伺服器、網通與晶片訂單。",
+      "title": "輝達財報與出口管制添疑慮"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "台積電再增資1,000億美元擴建亞利桑那州晶片廠，投資總額達2,650億美元",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        },
+        {
+          "publication": "科技日報",
+          "title": "台積電亞利桑那州第五座晶圓廠動土，美國投資規模仍為2,650億美元",
+          "url": "https://finance.technews.tw/2026/12/05/tsmc-breaks-ground-on-new-arizona-plant/"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "台積電美廠P5動土，澄清投資仍為2650億美元",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E6%93%B4%E5%BB%BA%E5%85%B8%E7%A6%AE%E5%B0%87%E7%99%BB%E5%A0%B4-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%8F%AF%E8%83%BD%E4%B8%8D%E4%BE%86%E4%BA%86-%E4%BA%94%E5%A4%A7%E8%A7%80%E5%AF%9F%E9%87%8D%E9%BB%9E-%E6%AC%A1%E7%9C%8B-124700285.html"
+        },
+        {
+          "publication": "科技日報",
+          "title": "晶片產業週報：Rapidus延後部分晶片量產，台積電與Entegris規劃擴產",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-166/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "半導體產業週報：Rapidus部分先進晶片量產延後，台積電與Entegris規劃擴產",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-166/"
+        }
+      ],
+      "text": "台積電亞利桑那州第五座晶圓廠動土，對美投資承諾仍為２６５０億美元；提及的１０００億美元屬先前計畫，並非新增投資。台積電表示AI需求帶動產能供不應求，持續擴廠將影響先進製程的產能配置與半導體供應鏈。",
+      "title": "台積電美廠動土，投資額未新增"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "玻纖布漲價與高階CCL帶動南亞",
-          "url": "https://tw.stock.yahoo.com/news/%E7%8E%BB%E7%BA%96%E5%B8%83%E6%BC%B2%E5%83%B9%E6%95%88%E6%87%89%E6%8C%81%E7%BA%8C%E7%99%BC%E9%85%B5-%E4%B8%BB%E5%8A%9B%E9%80%A37%E8%B2%B7%E6%8E%A8%E5%8D%87%E5%8D%97%E4%BA%9E%E8%82%A1%E5%83%B9%E6%BC%B28-%E6%94%B6%E5%BE%A9%E5%AD%A3%E7%B7%9A-121637407.html"
+          "title": "OpenAI營收落後目標，AI變現受考驗",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5663475"
+        },
+        {
+          "publication": "科技日報",
+          "title": "微軟擬自2027年起擴大Azure Maia部署至多GW規模，Maia 300採台積電N2P製程",
+          "url": "https://semiwiki.com/semiconductor-manufacturers/tsmc/376981-microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments-with-tsmc/"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "台光電、聯茂11月營收雙創高",
+          "url": "https://money.udn.com/money/story/5710/9921030"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "信驊11月營收連13個月創高",
+          "url": "https://money.udn.com/money/story/5612/9921214"
         }
       ],
-      "text": "ＡＩ伺服器與高速網通需求帶動玻纖布漲價及高階銅箔基板升級預期。南亞電子材料的量價變化，值得玻纖布與銅箔基板族群投資人追蹤。",
-      "title": "ＡＩ材料漲價預期"
+      "text": "報導指OpenAI年化營收落後內部預期，市場擔心龐大算力支出的回收能力；微軟則計畫擴大自研AI晶片部署，運算晶粒採台積電先進製程。台光電、聯茂及信驊的１１月營收創高，可作為觀察AI伺服器與高速網通需求的實際指標。",
+      "title": "AI支出與供應鏈營收兩面看"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "IDC：記憶體短缺恐使 2027 年全球手機出貨降至 9.53 億支，品牌漲價 10% 至 30%",
+          "url": "https://finance.technews.tw/2026/12/04/memory-shortage-impacts-mobile-market/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "IDC 預估記憶體短缺衝擊手機與 PC，2027 年手機出貨量恐跌至 9.53 億支",
+          "url": "https://finance.technews.tw/2026/12/04/memory-shortage-impacts-mobile-market/"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "SK海力士撤回美國450億美元NAND建廠案",
+          "url": "https://tw.stock.yahoo.com/news/450%E5%84%84%E7%BE%8E%E5%85%83nand%E5%BB%A0%E5%96%8A%E5%81%9C-sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E5%AD%90%E5%85%AC%E5%8F%B8%E6%92%A4%E6%A1%88-%E7%B4%90%E7%B4%84%E5%B7%9E%E5%BA%9C%E9%BB%9E%E5%90%8D%E5%B7%9D%E6%99%AE%E6%94%BF%E5%BA%9C-131611987.html"
+        }
+      ],
+      "text": "IDC預估記憶體短缺將推升價格，並使２０２７年全球手機與PC出貨下滑，供給吃緊可能持續至２０２７年。SK海力士撤回美國NAND建廠案，也可能改變中長期供給預期，值得追蹤記憶體報價及台灣儲存供應鏈。",
+      "title": "記憶體吃緊，手機與PC承壓"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "英特爾9倍光罩尺寸EMIB-T封裝進入初期生產，長期目標超過40倍",
+          "url": "https://www.ithome.com.tw/news/181044"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "英特爾9倍光罩尺寸EMIB-T封裝啟動初期生產，長期規劃超過40倍尺寸",
+          "url": "https://www.ithome.com.tw/news/181044"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "英特爾先進封裝推進，傳Google TPU採用",
+          "url": "https://tw.news.yahoo.com/%E8%8B%B1%E7%89%B9%E7%88%BEemib%E5%A6%82%E4%BD%95%E8%88%87%E5%8F%B0%E7%A9%8D%E9%9B%BBcowos%E7%AB%B6%E7%88%AD-mark-gardner-%E7%B5%84%E8%A3%9D%E7%9C%81-%E9%81%93%E5%B7%A5%E5%BA%8F-143443270.html"
+        }
+      ],
+      "text": "英特爾EMIB-T先進封裝已進入初期批次生產，預計２０２７年擴大生產；報導指Google第九代TPU可能採用。市場關注聯發科、日月光與欣興等供應鏈機會，也留意台積電面臨的封裝競爭。",
+      "title": "英特爾先進封裝初期量產"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "藥華藥日本子公司配合員工搜索調查",
-          "url": "https://tw.stock.yahoo.com/news/%E8%97%A5%E8%8F%AF%E8%97%A5-%E4%BB%A3%E6%97%A5%E6%9C%AC%E5%AD%90%E5%85%AC%E5%8F%B8pharmaessentia-japan-kk%E5%85%AC%E5%91%8A%E9%85%8D%E5%90%88%E6%97%A5%E6%9C%AC%E9%87%91%E8%9E%8D%E4%B8%BB%E7%AE%A1%E6%A9%9F%E9%97%9C%E9%87%9D%E5%B0%8D%E6%9F%90%E7%89%B9%E5%AE%9A%E5%93%A1%E5%B7%A5%E5%9F%B7%E8%A1%8C%E6%90%9C%E7%B4%A2%E8%AA%BF%E6%9F%A5-121400083.html"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "錦明總經理遭裁定延長羈押",
-          "url": "https://mopsov.twse.com.tw/mops/web/t05st01"
+          "title": "美非農意外減少，Fed升息預期添變數",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%9C%87%E7%9B%AA%E4%B9%9F%E9%9B%A3%E6%93%8B%E5%8D%87%E6%81%AF-%E7%B6%93%E6%BF%9F%E5%AD%B8%E5%AE%B6%E4%BC%B0fed12%E6%9C%88%E8%88%87%E6%98%8E%E5%B9%B43%E6%9C%88%E5%86%8D%E5%87%BA%E6%89%8B-121651869.html"
         }
       ],
-      "text": "藥華藥日本子公司配合主管機關針對特定員工的調查，結果與公司後續說明可能影響市場信心。錦明總經理則遭延長羈押，雖由董事長代理職務，經營與司法進展仍是股東關注重點。",
-      "title": "藥華藥、錦明留意調查"
+      "text": "美國非農就業意外減少，帶動美債殖利率回落，但多數分析師仍預估聯準會下週升息一碼。後續利率與美元走向，可能牽動台股資金流向及科技股評價。",
+      "title": "美國就業轉弱，利率仍有變數"
+    },
+    {
+      "sources": [
+        {
+          "publication": "台股雷達早報",
+          "title": "0050、0056等五檔ETF換股出爐",
+          "url": "https://tw.stock.yahoo.com/news/5%E6%AA%94%E9%87%8D%E9%87%8F%E7%B4%9Aetf%E6%8F%9B%E8%82%A1%E5%87%BA%E7%88%90-0050-%E9%80%B2-%E5%87%BA%E5%88%AA%E4%BA%AC%E5%85%83%E9%9B%BB-0052%E4%BA%8C%E9%80%B2-154500312.html"
+        }
+      ],
+      "text": "００５０、００５６等五檔ETF換股結果出爐，成分股調整可能帶來被動買賣需求。京元電、聯茂、日月光及聯發科等個股的短線資金動向受到關注。",
+      "title": "大型ETF換股留意資金動向"
     }
   ],
   "schema_version": 1
