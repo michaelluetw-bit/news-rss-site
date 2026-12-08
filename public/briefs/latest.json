@@ -1,156 +1,204 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "editions": [
     {
-      "label": "2026-12-07",
+      "label": "2026-12-08",
       "publication": "科技日報",
       "url": "./"
     },
     {
-      "label": "12/06 20:10 ～ 12/07 08:10",
+      "label": "2026-12-07 晚報",
+      "publication": "科技晚報",
+      "url": "./"
+    },
+    {
+      "label": "12/07 20:10 ～ 12/08 08:10",
       "publication": "台股雷達早報",
-      "url": "https://tw-radar-site.pages.dev/e/2026-12-07-0810.html"
+      "url": "https://tw-radar-site.pages.dev/e/2026-12-08-0810.html"
     }
   ],
-  "generated_at": "2026-12-07T00:50:26.532256+00:00",
-  "lead": "輝達延交季報與台股大幅震盪是今早焦點，投資人也須留意先進晶片管制、台積電動態及零股交易時間。",
+  "generated_at": "2026-12-08T00:50:22.681559+00:00",
+  "lead": "輝達出口審查衝擊台股與美國科技股，市場接下來將關注利率會議及台灣供應鏈的實際出貨。",
   "model": "gpt-6.1-terra",
-  "notes": [
-    "昨晚沒有科技晚報，這份總結只合併科技日報與台股雷達早報。"
-  ],
+  "notes": [],
   "points": [
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "台積電美國第五座晶圓廠動土；NVIDIA 揭露內控缺失並延交季報",
-          "url": "https://techorange.com/2026/12/07/tsmc-arizona-fab5-nvidia-export-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+          "title": "輝達延後提交季報並審查出口合規，台灣 AI 伺服器供應鏈承壓",
+          "url": "https://technews.tw/2026/12/07/nvidia-steps-up-export-compliance-reviews-taiwans-ai-supply-chain-faces-pressure/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "輝達延後提交季報並加強出口合規審查，台灣 AI 伺服器供應鏈承壓",
+          "url": "https://technews.tw/2026/12/07/nvidia-steps-up-export-compliance-reviews-taiwans-ai-supply-chain-faces-pressure/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "輝達成立國安情報團隊直屬黃仁勳，加強晶片追蹤與出口管制",
+          "url": "https://technews.tw/2026/12/07/nvidia-is-building-an-intelligence-team-to-solve-jensen-huangs-chip-tracking-problem/"
         },
         {
           "publication": "台股雷達早報",
-          "title": "輝達延交季報、重查出貨，台廠澄清",
-          "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E9%A9%9A%E5%82%B3%E6%9A%AB%E5%81%9C%E5%87%BA%E8%B2%A8-%E7%B6%93%E6%BF%9F%E9%83%A8%E5%9B%9E%E6%87%89%E4%BA%86-143708311.html"
+          "title": "台股暴跌2077點，美國科技股續挫",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%9A%B4%E8%B7%8C2077%E9%BB%9E%E5%8F%B2%E4%B8%8A%E7%AC%AC4%E5%A4%A7-%E5%8D%81%E5%A4%A7%E8%B7%8C%E9%BB%9E%E4%BB%8A%E5%B9%B4%E7%8D%A8%E5%8D%A08%E5%B8%AD-%E8%82%A1%E6%B0%91%E5%98%86-%E7%8E%A9-%E5%B9%B4%E6%8A%B5%E5%8D%81%E5%B9%B4%E8%82%A1%E5%B8%82%E7%B6%93%E9%A9%97-121225776.html"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "輝達財報、出口審查與證詞風波待解",
+          "url": "https://tw.news.yahoo.com/%E4%B8%8D%E5%8F%AA%E8%BC%9D%E9%81%94%E6%9F%A5%E5%8F%B0%E7%81%A3-%E9%98%AE%E6%85%95%E9%A9%8A%E5%86%8D%E9%BB%9E-%E5%8F%A6-%E5%8F%B0%E8%82%A1%E5%A4%A7%E8%AE%8A%E6%95%B8-%E6%B3%A2%E5%8B%95%E5%8F%AF%E8%83%BD%E5%8A%A0%E5%8A%87-125300011.html"
         }
       ],
-      "text": "輝達揭露財務報告內控重大缺失，正重新檢視部分受管制產品在台灣的出貨及財務影響，預計於１２月９日前提交季報。仁寶、華碩否認報導所述停出貨，司法部表示目前無犯罪證據，但調查尚未結束，ＡＩ供應鏈仍須留意後續結果。",
-      "title": "輝達延交季報，台廠澄清出貨"
+      "text": "輝達延後提交季報，並重審部分台灣受管制產品出貨；台股昨日下跌２，０７７點，費半續跌，台指期夜盤也走弱。仁寶與華碩否認接獲全面停出貨要求，但若審查延長，AI伺服器組裝與零組件廠的出貨可能受影響。",
+      "title": "輝達風波重挫台股"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "台股千點震盪，4萬點面臨考驗",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%BE%8C%E5%B8%82-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%8B%A5%E8%83%BD%E8%A2%AB%E8%BC%95%E6%94%BE-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E6%9C%89%E8%A1%A8%E7%8F%BE%E7%A9%BA%E9%96%93-140634639.html"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "外資11月大賣台積電、資金匯出",
-          "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%8711%E6%9C%88%E7%8B%82%E6%AE%BA%E5%8F%B0%E7%A9%8D%E9%9B%BB22-3%E8%90%AC%E5%BC%B5-%E5%8D%97%E4%BA%9E-%E5%8A%9B%E7%A9%8D%E9%9B%BB%E5%85%A8%E6%B7%AA%E6%8F%90%E6%AC%BE%E6%A9%9F-%E5%87%BA%E8%B2%A8%E5%90%8D%E5%96%AE-143000272.html"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "日銀傳擬升息至1.5%",
-          "url": "https://www.cna.com.tw/news/aopl/202612060175.aspx"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "Fed決策將至，美國就業轉弱",
-          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E9%8A%80%E7%A4%BA%E8%AD%A6%E5%85%A8%E7%90%83%E5%8D%87%E6%81%AF%E6%BD%AE%E6%81%90%E5%BC%95%E7%88%86%E7%BE%8E%E8%82%A1%E4%BF%AE%E6%AD%A3-%E7%BE%8E%E5%82%B5%E5%AF%A6%E8%B3%AA%E6%AE%96%E5%88%A9%E7%8E%87%E9%80%BC%E8%BF%913-ai%E8%82%A1%E9%9D%A2%E8%87%A8%E8%80%83%E9%A9%97-121006213.html"
+          "title": "Fed利率會議登場，市場預期再升息",
+          "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E8%A8%B1%E8%B6%8A%E5%AE%89%E9%9D%9Cfed%E8%B6%8A%E5%90%B5-%E5%B0%91%E8%AA%AA%E8%A9%B1-%E6%94%B9%E9%9D%A9%E7%82%BA%E4%BD%95%E8%AE%93%E5%AE%98%E5%93%A1%E4%B8%8D%E8%B2%B7%E5%96%AE-133004378.html"
         }
       ],
-      "text": "台股上週五重挫逾千點、失守４萬１千點，但全週仍上漲；外資１１月大量調節台積電並匯出資金，權值股籌碼與匯率值得觀察。美國聯準會決策將至，日本也傳出升息動向，利率變化可能影響外資流向與台股評價。",
-      "title": "台股震盪，關注外資與利率"
-    },
-    {
-      "sources": [
-        {
-          "publication": "科技日報",
-          "title": "台積電亞利桑那州園區第五期工程動土，蘋果預計2026年採購逾億顆當地晶片",
-          "url": "https://finance.technews.tw/2026/12/06/tim-cook-tsmc/"
-        },
-        {
-          "publication": "科技日報",
-          "title": "台積電美國第五座晶圓廠動土；NVIDIA 揭露內控缺失並延交季報",
-          "url": "https://techorange.com/2026/12/07/tsmc-arizona-fab5-nvidia-export-compliance/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "台積電傳與客戶洽談再漲價",
-          "url": "https://www.ctee.com.tw/news/20261207700053-430201"
-        }
-      ],
-      "text": "台積電亞利桑那州第五期工程動土，蘋果表示當地廠２０２６年將為其產品生產逾１億顆先進晶片；對於美國投資承諾，台積電澄清仍為２，６５０億美元，與另一報導所引的３，６５０億美元說法不同。市場另傳台積電洽談２０２７年再漲代工費，目前仍屬法人調查，若成真將牽動獲利預期與客戶成本。",
-      "title": "台積電擴美國產能，漲價仍待確認"
+      "text": "美國就業意外減少，通膨仍受關注，市場預期聯準會升息１碼。後續利率展望與美債殖利率，可能影響台股資金成本及科技股評價。",
+      "title": "美國利率會議牽動資金"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "美國擴大 AI 算力出口管制，境外資料中心對中國提供服務須申請許可",
-          "url": "https://technews.tw/2026/12/06/nvidia-general-counsel-attends-closed-door-congressional-hearing/"
+          "title": "台積電魏哲家在 Fab 21 動土活動上稱設備供應不足，幽默點名供應商高層",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/remember-his-face-tsmc-leader-puts-ceos-of-asml-lam-research-and-applied-materials-on-the-spot-for-global-compute-shortage-points-out-that-fab-chipmaking-tool-shortages-are-root-cause-of-maxed-out-wafer-supply"
         },
         {
           "publication": "台股雷達早報",
-          "title": "台美加強先進晶片出口管制",
-          "url": "https://www.cna.com.tw/news/afe/202612060178.aspx"
+          "title": "CoreWeave募資30億美元，AI雲端支出受檢視",
+          "url": "https://tw.stock.yahoo.com/news/%E6%BA%A2%E5%83%B925-%E5%8B%9F%E8%B3%8730%E5%84%84%E7%BE%8E%E5%85%83-coreweave%E7%A8%B1%E8%A8%82%E5%96%AE%E8%B3%87%E9%87%91%E8%B6%B3%E4%BB%A5%E6%94%AF%E6%87%89%E8%87%B32027%E5%B9%B4-160002834.html"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "AI伺服器、網通與散熱廠11月營收強",
+          "url": "https://www.cna.com.tw/news/afe/202612070274.aspx"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "AI伺服器搶空運艙位，急單運價走高",
+          "url": "https://money.udn.com/money/story/10871/9925870"
         }
       ],
-      "text": "台灣研議擴大先進晶片出口管制，美國則將管制延伸至境外資料中心提供的遠端ＡＩ算力服務。新規可能增加業者查核與合規成本，也值得關注對台灣伺服器、晶圓代工及零組件供應鏈的影響。",
-      "title": "晶片管制延伸至海外算力"
+      "text": "英業達、智邦及散熱業者１１月營收強勁，AI伺服器急單也推升空運需求；台積電則表示設備供應不足限制晶圓產出。另一方面，AI雲端業者CoreWeave募資引發稀釋疑慮，市場仍在觀察伺服器、散熱與晶片訂單能否延續。",
+      "title": "AI供應鏈出貨仍有動能"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "鴻海前11月營收首破10兆元",
-          "url": "https://tw.news.yahoo.com/iphone%E9%99%8D%E6%BA%AB%E6%B2%92%E5%9C%A8%E6%80%95-%E9%B4%BB%E6%B5%B7%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E9%A6%96%E7%A0%B410%E5%85%86%E5%85%83-%E5%89%B5%E5%8F%B0%E7%81%A3%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E7%B4%80%E9%8C%84-223000783.html"
+          "title": "威剛看好明年DRAM仍供不應求",
+          "url": "https://money.udn.com/money/story/11074/9925642"
         },
         {
           "publication": "台股雷達早報",
-          "title": "輝達高階AI算力租金傳下跌",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5665057"
+          "title": "三星調漲DDR5封裝基板採購價",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BD%95%E8%A6%8B-%E4%B8%89%E6%98%9F-sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E4%BB%8A%E5%B9%B4%E4%BA%8C%E5%BA%A6%E4%B8%8A%E8%AA%BF%E8%A8%98%E6%86%B6%E9%AB%94ic%E8%BC%89%E6%9D%BF%E6%8E%A1%E8%B3%BC%E5%83%B9-%E6%9C%AC%E8%BC%AA%E5%86%8D%E6%BC%B215-%E5%B7%A6%E5%8F%B3-130006746.html"
+        }
+      ],
+      "text": "威剛看好明年DRAM仍供不應求，三星也調漲DDR5封裝基板採購價，SK海力士正在協商。記憶體價格及載板報價走勢，將影響台灣記憶體與IC載板廠的獲利預期。",
+      "title": "記憶體與載板供需偏緊"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "台灣人壽行動投保系統遭未授權查詢，初估54萬筆客戶資料受異常存取",
+          "url": "https://www.ithome.com.tw/news/181080"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "台灣人壽傳54萬筆資料遭竊",
+          "url": "https://tw.news.yahoo.com/%E8%B3%87%E5%AE%89%E5%8D%B1%E6%A9%9F%E7%87%92%E5%88%B0%E4%BF%9D%E9%9A%AA%E6%A5%AD-%E5%8F%B0%E5%A3%BD54%E8%90%AC%E7%AD%86%E8%B3%87%E6%96%99%E8%A2%AB%E7%9B%9C-184952051.html"
+        }
+      ],
+      "text": "中信金控公告，台灣人壽行動投保系統遭未授權查詢，初估約５４萬筆客戶資料受到異常存取。公司已暫停受影響系統並啟動資安鑑識，後續客戶信任及監管風險值得留意。",
+      "title": "台灣人壽個資異常存取"
+    },
+    {
+      "sources": [
+        {
+          "publication": "台股雷達早報",
+          "title": "金居、台燿前主管涉竊銅箔機密遭起訴",
+          "url": "https://ec.ltn.com.tw/article/paper/1781416"
+        }
+      ],
+      "text": "檢方指控金居、台燿前主管將大量製程機密帶往中國業者，並求刑９年。市場關注技術外流可能對銅箔供應商競爭力帶來的影響。",
+      "title": "銅箔製程機密遭竊案起訴"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "Anthropic與OpenAI稱未發布AI模型發現現行密碼學數學弱點，加速遷移後量子加密",
+          "url": "https://www.ithome.com.tw/news/181051"
         },
         {
           "publication": "科技日報",
-          "title": "AI 發債增加引發信用風險疑慮，甲骨文與 CoreWeave 債券承壓",
-          "url": "https://finance.technews.tw/2026/12/07/will-the-ai-bubble-burst-in-the-bond-market-first/"
+          "title": "AI 測試發現密碼學弱點，Anthropic 與 OpenAI 提前至 2027 年上半年完成後量子遷移",
+          "url": "https://techorange.com/2026/12/07/ai-cryptography-weakness-anthropic-openai-pqc-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        },
+        {
+          "publication": "科技日報",
+          "title": "Anthropic 與 OpenAI 發現密碼學弱點，提前至 2027 年上半年導入後量子加密",
+          "url": "https://infosecu.technews.tw/2026/12/07/anthropic-and-openai-issue-joint-statement-on-recent-cryptographic-advances/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "Anthropic與OpenAI稱未發布AI模型發現現行密碼學數學弱點，加速導入後量子加密",
+          "url": "https://www.ithome.com.tw/news/181051"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "Anthropic 與 OpenAI 發現密碼學弱點，將後量子加密轉換時程提前至 2027 年上半年",
+          "url": "https://infosecu.technews.tw/2026/12/07/anthropic-and-openai-issue-joint-statement-on-recent-cryptographic-advances/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "Anthropic、OpenAI 測試未發布模型發現加密弱點，提前至 2027 年上半年完成後量子遷移",
+          "url": "https://techorange.com/2026/12/07/ai-cryptography-weakness-anthropic-openai-pqc-2027/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+        },
+        {
+          "publication": "科技日報",
+          "title": "Chrome、Edge 將於 2027 年 3 月停止信任使用 P-256 金鑰的 CA 憑證",
+          "url": "https://www.ithome.com.tw/news/181054"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "Chrome與Edge將於2027年3月15日停止信任使用P-256金鑰的CA憑證",
+          "url": "https://www.ithome.com.tw/news/181054"
+        },
+        {
+          "publication": "科技日報",
+          "title": "Cloudflare將後量子密碼學全面轉型期限從2029年提前至2027年",
+          "url": "https://www.ithome.com.tw/news/181063"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "Cloudflare將全面後量子密碼學轉型提前至2027年，涵蓋產品與內部基礎設施",
+          "url": "https://www.ithome.com.tw/news/181063"
         }
       ],
-      "text": "鴻海前１１月營收首破１０兆元，ＡＩ伺服器出貨支撐單月營收達歷史次高；另一方面，輝達高階ＡＩ算力租金傳出下跌。甲骨文與ＣｏｒｅＷｅａｖｅ等企業融資壓力也引發關注，目前債市仍屬局部定價修正，後續可觀察是否影響資料中心投資與台灣供應鏈。",
-      "title": "ＡＩ伺服器需求與融資風險並看"
+      "text": "Anthropic與OpenAI稱，未發布的AI模型發現部分現行密碼學的數學弱點，但目前不構成立即威脅，後量子密碼標準也不受相同弱點影響。兩家公司與Cloudflare均提前推進後量子轉型，Chrome及Edge也將於２０２７年３月停止信任部分舊式憑證，顯示企業資安系統更新的急迫性提高。",
+      "title": "AI發現加密弱點，加速技術轉型"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "MLCC傳大幅漲價，通用型也缺貨",
-          "url": "https://money.udn.com/money/story/5612/9923983"
+          "title": "盤中零股新制首日交易熱絡",
+          "url": "https://tw.news.yahoo.com/%E7%9B%A4%E4%B8%AD%E9%9B%B6%E8%82%A1%E4%BA%A4%E6%98%93%E6%96%B0%E5%88%B6%E9%A6%96%E6%97%A5-0050%E6%88%90%E4%BA%A4%E8%82%A1%E6%95%B8%E6%8E%92%E7%AC%AC-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%91%E9%A1%8D%E5%B1%85%E5%86%A0-154644627.html"
         }
       ],
-      "text": "ＡＩ需求擠壓產能，市場傳出通用型ＭＬＣＣ缺貨，國巨、華新科報價調漲逾九成。若漲價成真，可能改善被動元件廠獲利，但也會增加下游客戶成本。",
-      "title": "ＭＬＣＣ傳漲價，留意成本轉嫁"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "台股零股與整股同步開盤",
-          "url": "https://money.udn.com/money/story/5607/9923693"
-        }
-      ],
-      "text": "台股零股委託提前至８時３０分，並於９時與整股同步開盤。有零股交易需求的投資人，可依新時間安排下單。",
-      "title": "零股與整股同步開盤"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "Solidigm傳放棄美國NAND廠計畫",
-          "url": "https://tw.stock.yahoo.com/news/450%E5%84%84%E7%BE%8E%E5%85%83nand%E5%BB%A0%E8%A8%88%E7%95%AB%E5%8F%AB%E5%81%9C-sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E7%BE%8E%E5%9C%8B%E5%AD%90%E5%85%AC%E5%8F%B8%E6%94%BE%E6%A3%84%E5%9C%A8%E7%B4%90%E7%B4%84%E5%B7%9E%E5%BB%BA%E8%A8%AD-234937477.html"
-        }
-      ],
-      "text": "Ｓｏｌｉｄｉｇｍ傳出放棄美國ＮＡＮＤ廠計畫，涉及４５０億美元建廠規模。若計畫確定喊停，可能改變長期供給預期，進而牽動記憶體族群評價。",
-      "title": "ＮＡＮＤ建廠計畫傳喊停"
+      "text": "盤中零股交易更貼近整股時段，新制首日台積電成交金額逾７２億元。對自行投資的讀者而言，交易時段變化與權值股短線籌碼值得留意。",
+      "title": "盤中零股新制首日熱絡"
     }
   ],
   "schema_version": 1
