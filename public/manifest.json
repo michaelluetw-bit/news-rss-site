@@ -1,7 +1,8 @@
 {
   "schema_version": 1,
-  "latest_date": "2026-12-14",
+  "latest_date": "2026-12-15",
   "available_dates": [
+    "2026-12-15",
     "2026-12-14",
     "2026-12-13",
     "2026-12-12",
@@ -107,8 +108,13 @@
     "2026-09-01",
     "2026-08-31"
   ],
-  "latest_key": "2026-12-14-evening",
+  "latest_key": "2026-12-15",
   "available_editions": [
+    {
+      "key": "2026-12-15",
+      "date": "2026-12-15",
+      "edition": "morning"
+    },
     {
       "key": "2026-12-14-evening",
       "date": "2026-12-14",
@@ -870,6 +876,6 @@
       "edition": "morning"
     }
   ],
-  "last_updated_at": "2026-12-14T11:48:59.014349+00:00",
+  "last_updated_at": "2026-12-15T00:20:45.219983+00:00",
   "source": "news-rss production package"
 }
