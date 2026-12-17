@@ -110,8 +110,13 @@
     "2026-09-01",
     "2026-08-31"
   ],
-  "latest_key": "2026-12-17",
+  "latest_key": "2026-12-17-evening",
   "available_editions": [
+    {
+      "key": "2026-12-17-evening",
+      "date": "2026-12-17",
+      "edition": "evening"
+    },
     {
       "key": "2026-12-17",
       "date": "2026-12-17",
@@ -898,6 +903,6 @@
       "edition": "morning"
     }
   ],
-  "last_updated_at": "2026-12-17T00:39:25.160953+00:00",
+  "last_updated_at": "2026-12-17T11:55:20.043681+00:00",
   "source": "news-rss production package"
 }
