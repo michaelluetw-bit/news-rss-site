@@ -1,171 +1,184 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "editions": [
     {
-      "label": "2026-12-21",
+      "label": "2026-12-22",
       "publication": "科技日報",
       "url": "./"
     },
     {
-      "label": "12/20 20:10 ～ 12/21 08:10",
+      "label": "2026-12-21 晚報",
+      "publication": "科技晚報",
+      "url": "./"
+    },
+    {
+      "label": "12/21 20:10 ～ 12/22 08:10",
       "publication": "台股雷達早報",
-      "url": "https://tw-radar-site.pages.dev/e/2026-12-21-0810.html"
+      "url": "https://tw-radar-site.pages.dev/e/2026-12-22-0810.html"
     }
   ],
-  "generated_at": "2026-12-21T00:50:23.300131+00:00",
-  "lead": "台股反彈後能否續強，將取決於 AI 出口管制、記憶體價格與資金環境的變化。",
+  "generated_at": "2026-12-22T00:50:26.194278+00:00",
+  "lead": "台股雖隨美股科技股反彈，但晶片出口管制進度、AI供應鏈資金壓力與利率風險仍是焦點。",
   "model": "gpt-6.1-terra",
-  "notes": [
-    "昨晚沒有科技晚報，這份總結只合併科技日報與台股雷達早報。"
-  ],
+  "notes": [],
   "points": [
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "美國參議院通過新晶片出口管制法案，擬限制對中國與伊朗銷售先進 AI 晶片",
-          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+          "title": "美國參議院通過晶片出口管制法案組合，鎖定中國等受關注國家",
+          "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking"
         },
         {
           "publication": "科技日報",
-          "title": "輝達傳研議 GPU 租賃分潤方案；美國出口管制名單新增台灣企業與個人",
-          "url": "https://techorange.com/2026/12/21/nvidia-gpu-rental-us-export-controls/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
+          "title": "美國擴大先進晶片出口管制，台灣企業面臨合規與供應鏈風險",
+          "url": "https://finance.technews.tw/2026/12/22/us-commerce-secretary-testimony-taiwan-export-controls-urgency/"
         },
         {
           "publication": "科技日報",
-          "title": "美國將三家日本 AI 企業列入實體清單，指涉嫌轉移 AI 晶片",
-          "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling"
+          "title": "中國警告若美國將晶片出口管制法案簽署成法，將採取反制",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions"
+        },
+        {
+          "publication": "科技日報",
+          "title": "美參議院通過科技出口管制法案，擬強化對中晶片與設備限制",
+          "url": "https://technews.tw/2026/12/21/us-senate-passes-tech-export-control-bill-tightening-china-chips-equipment/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "美國參議院通過科技出口管制法案，擬強化對中晶片與設備限制",
+          "url": "https://technews.tw/2026/12/21/us-senate-passes-tech-export-control-bill-tightening-china-chips-equipment/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "美國參議院通過晶片出口管制法案組合，瞄準對中國輸出先進技術",
+          "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking"
         },
         {
           "publication": "台股雷達早報",
-          "title": "美國加嚴AI晶片管制，台灣企業入黑名單",
-          "url": "https://tw.news.yahoo.com/%E6%B6%892%E5%84%84%E7%BE%8E%E5%85%83%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E8%B5%B0%E7%A7%81-%E5%8F%B0%E4%BC%81%E9%95%B7%E9%A0%B4%E9%81%AD%E5%88%97%E7%BE%8E%E5%9C%8B%E9%BB%91%E5%90%8D%E5%96%AE-121447235.html"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "華碩AI伺服器轉往歐美，維持高成長目標",
-          "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A9ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E8%BD%89%E6%94%BB%E6%AD%90%E7%BE%8E-%E6%98%8E%E5%B9%B4%E7%B6%AD%E6%8C%813%E4%BD%8D%E6%95%B8%E6%88%90%E9%95%B7-%E6%96%BD%E5%B4%87%E6%A3%A0%E6%9B%BF%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8A%B1%E5%B1%88-122355469.html"
+          "title": "美國會通過晶片管制法案，待總統簽署",
+          "url": "https://tw.stock.yahoo.com/news/%E9%98%BF%E9%87%8C-%E9%A8%B0%E8%A8%8A%E6%B5%B7%E5%A4%96%E7%A7%9F%E7%AE%97%E5%8A%9B%E4%B9%9F%E6%81%90%E5%8F%97%E9%99%90-%E7%BE%8E%E5%8F%83%E9%99%A2%E9%80%9A%E9%81%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E6%B6%B5%E8%93%8B%E8%BC%9D%E9%81%94b200-b300-123005650.html"
         }
       ],
-      "text": "美國參議院通過晶片出口管制法案，仍須送眾議院審議；美方另將台灣企業、個人及日本 AI 業者列入出口管制名單，輝達也傳出加強客戶審查。華碩表示，東南亞暫停出貨後，AI 伺服器需求將轉向歐美，台廠訂單與合規成本值得留意。",
-      "title": "美國晶片管制再收緊"
+      "text": "美國擬加強管制先進晶片、設備與海外算力，可能增加台灣伺服器廠審查成本，並牽動晶圓代工訂單。刊物對立法進度說法不一：科技日報與晚報指法案已過參議院、尚待眾議院審議；台股雷達則稱待總統簽署，實際進度須再確認。",
+      "title": "晶片管制進度說法不一"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "台股急跌後反彈，AI股與量能是焦點",
-          "url": "https://money.udn.com/money/story/5607/9951958"
+          "title": "台股大漲千點收復月線，外資回補",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%80%A3%E5%9B%9B%E6%BC%B2%E5%8F%B0%E8%82%A1%E5%BF%AB%E7%AB%99%E5%9B%9E4%E8%90%AC%E9%BB%9E-%E4%B8%AD%E4%BF%A1%E9%87%91%E9%A0%98%E9%A0%AD%E9%87%91%E8%9E%8D%E8%82%A1%E6%97%8F%E7%BE%A4%E6%88%90%E4%BA%A4%E7%88%86%E9%87%8F-122606634.html"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "美國十年期公債殖利率回到5%",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=5b6d7c1c-4a49-4fdc-ab30-3fd55a394e67&utm_source=6668571816185716571816&utm_medium=RSS"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "中東航運與能源設施遇襲，油價走高",
+          "url": "https://tw.stock.yahoo.com/news/%E8%83%BD%E6%BA%90%E7%9B%A4%E5%BE%8C-%E8%8D%B7%E5%A7%86%E8%8C%B2%E5%86%8D%E5%82%B3%E8%88%B9%E9%9A%BB%E9%81%87%E8%A5%B2-%E5%8E%9F%E6%B2%B9%E6%BC%B2%E9%9C%87%E7%9B%AA%E6%94%B6%E9%AB%98-%E5%B8%83%E6%B2%B9%E5%AE%88%E4%BD%8F90%E7%BE%8E%E5%85%83-212003118.html"
         }
       ],
-      "text": "台股上週急跌後反彈，全週上漲逾１６００點，週五成交逾１兆元；AI 伺服器與電源股回穩，記憶體股則偏弱。美股反彈與台指期夜盤上漲能否帶動現貨續強，仍須觀察。",
-      "title": "台股反彈看 AI 股與成交量"
+      "text": "美股科技股反彈帶動台股大漲，台積電與金融族群走強，但後續量能、外資期貨部位與美國通膨數據仍是觀察重點。美國十年期公債殖利率回到５％，加上中東遇襲推升油價，可能增加資金成本與通膨壓力，牽動科技、航空、航運及石化族群。",
+      "title": "台股反彈仍面臨利率與油價考驗"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "記憶體與 SSD 漲價壓抑 PC 需求 宏碁示警筆電短期難降價、庫存偏高",
-          "url": "https://finance.technews.tw/2026/12/20/memory-price-hikes-hurt-pc-demand-acer-jason-chen-laptop-price-drops/"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "NAND現貨報價跳水",
-          "url": "https://money.udn.com/money/story/5612/9952114"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "南亞科明年資本支出達3028億元",
-          "url": "https://money.udn.com/money/story/11162/9952155"
-        }
-      ],
-      "text": "部分 NAND 現貨價格下跌，市場關注是否擴及合約價、影響旺宏與群聯獲利；南亞科的大規模投資，也使未來 DRAM 供給與價格成為焦點。另一方面，宏碁指出記憶體與 SSD 漲價已壓抑 PC 需求，若零組件價格反轉，高價庫存可能加重獲利壓力。",
-      "title": "記憶體價格與庫存受關注"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "美國PCE通膨數據登場",
-          "url": "https://tw.stock.yahoo.com/news/%E6%9C%AC%E9%80%B1%E6%93%8D%E7%9B%A4%E7%AD%86%E8%A8%98-%E8%81%96%E8%AA%95%E8%A1%8C%E6%83%85%E9%82%84%E6%9C%83%E4%BE%86%E5%97%8E-%E5%85%A8%E7%90%83%E8%82%A1%E5%B8%8212%E6%9C%88%E8%B7%8C%E9%80%BE2-%E7%BE%8E%E6%97%A5%E9%80%9A%E8%86%A8%E6%95%B8%E6%93%9A%E7%89%BD%E5%8B%95%E5%A4%AE%E8%A1%8C%E6%B1%BA%E7%AD%96-133005334.html"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "台灣升息半碼，同步鬆綁部分房市管制",
-          "url": "https://tw.news.yahoo.com/%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF%E5%8D%8A%E7%A2%BC%E5%8F%88%E9%AC%86%E7%B6%81%E6%88%BF%E5%B8%82%E7%AE%A1%E5%88%B6-%E5%AD%B8%E8%80%85%E8%BD%9F-%E6%94%BE%E7%81%AB%E5%8F%88%E6%95%91%E7%81%AB-%E6%94%BF%E7%AD%96%E8%8E%AB%E5%90%8D%E5%85%B6%E5%A6%99-131702928.html"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "中東油輪再遇襲，油價風險升高",
-          "url": "https://tw.stock.yahoo.com/news/%E8%8D%B7%E5%A7%86%E8%8C%B2%E5%86%8D%E5%82%B3%E6%B2%B9%E8%BC%AA%E7%88%86%E7%82%B8-%E4%BC%8A%E6%8B%89%E5%85%8B%E5%85%A9%E6%B2%B9%E8%BC%AA%E9%81%87%E8%A5%B2-%E6%B2%99%E5%9C%8B%E8%83%BD%E6%BA%90%E8%A8%AD%E6%96%BD%E6%88%90%E6%94%BB%E6%93%8A%E7%9B%AE%E6%A8%99-233143275.html"
-        }
-      ],
-      "text": "美國 PCE 通膨數據即將公布，中東油輪遇襲也使油價及通膨風險升高，可能影響市場對利率的預期。台灣升息半碼、同時鬆綁部分房市管制，則值得觀察對金融與營建股的影響。",
-      "title": "利率與油價牽動市場"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "傳英特爾擴大委託台積電2奈米代工",
-          "url": "https://money.udn.com/money/story/5612/9952089"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "外資下修CoWoS需求預測",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%82%84%E5%A5%BD%E5%97%8E-%E5%B0%8F%E6%91%A92%E5%B9%B4%E9%A6%96%E7%A0%8Dcowos%E9%9C%80%E6%B1%82%E9%A0%90%E6%B8%AC-%E8%BC%9D%E9%81%942028%E5%B9%B4%E9%99%8D%E5%B9%85%E6%9C%80%E5%A4%A7-135100890.html"
-        }
-      ],
-      "text": "市場傳出英特爾擴大委託台積電２奈米代工，若訂單成真，有助先進製程產能利用率。另一方面，外資因輝達 Rubin 放量不如預期等因素下修 CoWoS 需求預測，台積電及封裝設備供應鏈的成長速度仍待觀察。",
-      "title": "先進製程與封裝展望分歧"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "OpenAI融資條件傳收緊",
-          "url": "https://www.cna.com.tw/news/aopl/202612200154.aspx"
+          "title": "央行示警 AI 融資與競爭風險：中國拓展非美市場恐排擠台廠訂單",
+          "url": "https://technews.tw/2026/12/21/china-global-expansion-threatens-taiwan-ai-orders/"
         },
         {
           "publication": "科技日報",
-          "title": "報告：美國資料中心擬建130座天然氣發電設施，總容量達191吉瓦",
-          "url": "https://www.tomshardware.com/tech-industry/data-centers/grist-report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions-56-added-in-eight-months-highlighting-calls-for-geothermal-and-small-modular-reactors"
+          "title": "央行：12 家 AI 供應鏈台廠前三季營收年增 51%，自由現金流負 9,869 億元",
+          "url": "https://techorange.com/2026/12/22/ai-supply-chain-cash-flow/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss"
         },
         {
           "publication": "台股雷達早報",
-          "title": "高力傳獲燃料電池大追單",
-          "url": "https://money.udn.com/money/story/5710/9951864"
+          "title": "OpenAI融資受阻疑慮升高",
+          "url": "https://money.udn.com/money/story/5612/9954167"
         }
       ],
-      "text": "傳出放款機構對 OpenAI 提出更嚴格融資條件，若算力建設因此放緩，可能影響台灣 AI 伺服器、晶片與電力供應鏈訂單預期。另一方面，美國資料中心規劃自建天然氣發電設施，顯示用電壓力；高力也傳出取得燃料電池追加訂單，市場關注相關需求能否帶動營收。",
-      "title": "AI 建設看融資與電力"
+      "text": "央行指出，１２家台灣AI伺服器組裝與客製化晶片設計業者前三季營收年增５１％，但因備料與擴產等需求，自由現金流負值擴大。另有OpenAI融資受阻疑慮，若影響算力擴張，可能牽動鴻海、廣達等供應鏈的出貨預期。",
+      "title": "AI供應鏈營收成長，資金壓力也增"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "國泰世華網路服務遭攻擊",
-          "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E6%B3%B0%E4%B8%96%E8%8F%AF%E7%B6%B2%E9%8A%80-%E6%99%BA%E8%83%BD%E5%8A%A9%E7%90%86%E9%81%AD%E9%A7%AD-%E6%9C%80%E6%96%B0%E8%81%B2%E6%98%8E-%E5%AE%A2%E6%88%B6%E5%B8%B3%E6%88%B6%E8%B3%87%E6%96%99%E5%AE%89%E5%85%A8%E7%84%A1%E8%99%9E-130840299.html"
+          "title": "小摩下修CoWoS需求預測",
+          "url": "https://money.udn.com/money/story/5607/9954083"
         }
       ],
-      "text": "國泰金公告，國泰世華部分網路服務遭攻擊後暫停，並已委外調查。銀行表示已阻擋攻擊、客戶帳戶資料安全，後續須留意調查結果與服務恢復。",
-      "title": "國泰世華網路服務遭攻擊"
+      "text": "小摩下修CoWoS需求預測，主要變數包括輝達產品轉換與AWS專案放緩。這是法人預測而非確定結果，市場將觀察先進封裝供需，以及台積電相關設備鏈的成長預期。",
+      "title": "先進封裝需求預測下修"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "泰鼎-KY泰國一廠火警",
-          "url": "https://money.udn.com/money/story/5612/9951954"
+          "title": "環球晶：明年產能近乎售罄、報價上調",
+          "url": "https://money.udn.com/money/story/5612/9954149"
+        }
+      ],
+      "text": "環球晶表示明年產能近乎售罄，報價也將上調。量價變化可能改變市場對環球晶及矽晶圓族群獲利復甦的預期。",
+      "title": "環球晶看好明年量價"
+    },
+    {
+      "sources": [
+        {
+          "publication": "台股雷達早報",
+          "title": "DRAM合約價漲勢放緩、現貨價下跌",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=fac88946-b75e-4ff8-a7d3-28c82beae7fb&utm_source=6668571816185716571816&utm_medium=RSS"
+        }
+      ],
+      "text": "DRAM合約價漲勢放緩，現貨價則下跌。市場將觀察現貨疲弱是否擴及後續合約價，進而影響南亞科等廠商的獲利預期。",
+      "title": "記憶體價格出現轉折訊號"
+    },
+    {
+      "sources": [
+        {
+          "publication": "台股雷達早報",
+          "title": "國巨部分雲端資料庫疑遭入侵",
+          "url": "https://mopsov.twse.com.tw/mops/web/t05st01"
         },
         {
           "publication": "台股雷達早報",
-          "title": "聚隆芳苑廠遭鄰廠火勢波及",
-          "url": "https://www.cna.com.tw/news/afe/202612200162.aspx"
+          "title": "國泰世華網銀遭境外攻擊",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5679723"
         }
       ],
-      "text": "泰鼎-KY 泰國一廠火勢已撲滅，公司預期不影響整體生產及出貨，損失仍待評估。聚隆芳苑廠則遭鄰廠火勢波及，損失金額與產線受損程度仍待清查。",
-      "title": "兩家上市公司工廠受火警影響"
+      "text": "國巨部分雲端資料庫疑遭入侵，公司表示目前未發現個資外洩或營運重大受影響跡象。國泰世華網銀則遭境外攻擊，金管會已要求全面清查，後續調查及對國泰金的影響值得留意。",
+      "title": "國巨與國泰世華資安事件"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "微軟將關鍵產品後量子密碼學部署目標由2029年提前至2027年底",
+          "url": "https://www.ithome.com.tw/news/181491"
+        },
+        {
+          "publication": "科技日報",
+          "title": "W3C推動Web標準後量子轉型，提議將ML-KEM與ML-DSA納入Web Crypto",
+          "url": "https://www.ithome.com.tw/news/181536"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "微軟將關鍵產品後量子密碼部署目標由2029年提前至2027年底",
+          "url": "https://www.ithome.com.tw/news/181491"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "後量子資安升級帶動網通與晶片題材",
+          "url": "https://money.udn.com/money/story/5612/9954061"
+        }
+      ],
+      "text": "微軟將關鍵產品與服務的後量子密碼部署目標提前至２０２７年底，相關網頁標準也正研議納入新演算法。台股市場關注力旺、群聯及啟碁等廠商能否把資安升級與換機題材轉為實際訂單。",
+      "title": "後量子資安升級帶動題材"
     }
   ],
   "schema_version": 1
