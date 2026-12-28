@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "editions": [
     {
-      "label": "2026-12-27",
+      "label": "2026-12-28",
       "publication": "科技日報",
       "url": "./"
     },
     {
-      "label": "12/26 20:10 ～ 12/27 08:10",
+      "label": "12/27 20:10 ～ 12/28 08:10",
       "publication": "台股雷達早報",
-      "url": "https://tw-radar-site.pages.dev/e/2026-12-27-0810.html"
+      "url": "https://tw-radar-site.pages.dev/e/2026-12-28-0810.html"
     }
   ],
-  "generated_at": "2026-12-27T00:50:16.060615+00:00",
-  "lead": "台股封關前，上週逆勢走強的生技與網通能否延續買盤值得留意，而美國擬收緊晶片出口、部分台灣 AI 供應商現金流吃緊，是科技股的兩大焦點。",
+  "generated_at": "2026-12-28T00:50:23.009631+00:00",
+  "lead": "台股量縮收復三萬八千點，但期指夜盤回吐；封關週除了看電子權值股能否帶量續攻，也要留意美國對中晶片管制的執行細節。",
   "model": "gpt-6.2-sol",
   "notes": [
     "昨晚沒有科技晚報，這份總結只合併科技日報與台股雷達早報。"
@@ -23,109 +23,124 @@
       "sources": [
         {
           "publication": "科技日報",
-          "title": "報導稱美國國會通過晶片出口管制法案，台灣伺服器廠合規成本可能上升",
-          "url": "https://technews.tw/2026/12/26/strictest-chip-export-controls-approved-what-they-mean-for-taiwanese-suppliers/"
+          "title": "美國國會通過對中晶片出口管制法案，川普據報私下警告台海衝突風險",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
         },
         {
           "publication": "台股雷達早報",
-          "title": "美國擬收緊AI晶片出口，北京反制成焦點",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5684674"
+          "title": "川普改口不簽，AI晶片管制仍將自動成法",
+          "url": "https://tw.news.yahoo.com/%E7%BE%8E%E9%80%9A%E9%81%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E8%BC%9D%E9%81%94%E8%B7%8C%E9%80%BE4-5-%E5%88%86%E6%9E%90%E5%B8%AB%E9%BB%9E2%E5%84%AA%E5%8B%A2-%E7%9C%8B%E5%A5%BD%E6%98%8E%E5%B9%B4%E6%BC%B265-130917048.html"
         }
       ],
-      "text": "美國國會已通過法案，擬對先進 AI 晶片實施分級出口管制，並限制部分微影設備輸中，但仍待總統簽署，尚未成為法律。管制消息已拖累費半與台指期夜盤，台灣伺服器廠的合規成本可能上升；若北京反制涉及磷化銦出口，壓力也可能波及台灣光通訊供應鏈。",
-      "title": "美國晶片管制待簽，光通訊也須留意"
+      "text": "美國國會已通過涵蓋先進晶片與半導體設備的對中出口管制法案；川普即使不簽，只要未在年底前否決，法案仍會成為法律。後續管制如何執行、北京如何反制，將牽動台積電、ＡＩ伺服器與半導體設備鏈的訂單預期。川普據報私下提出的台海警告，是他的說法，並非經證實的風險評估。",
+      "title": "美國對中晶片管制，不簽仍可能成法"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "台股封關倒數：大盤週跌，生技與網通逆勢走強",
-          "url": "https://money.udn.com/money/story/5607/9963969"
+          "title": "台股量縮收復3萬8，夜盤回吐299點",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%8F%E9%81%8E%E5%B9%B3%E5%AE%89%E5%A4%9C%E4%BD%86%E9%87%8F%E8%90%8E%E7%B8%AE-%E6%98%8E%E9%96%8B%E7%9B%A4%E5%89%8D3%E9%A2%A8%E9%9A%AA-140500271.html"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "外資連兩週回補，買盤聚焦金控",
+          "url": "https://tw.news.yahoo.com/%E9%80%B1-%E5%8F%B0%E8%82%A1%E9%99%B7%E9%A2%A8%E9%9A%AA-%E5%9C%8B%E5%AE%B6%E9%9A%8A%E8%B3%87%E9%87%91%E8%AD%B7%E8%88%AA10%E6%AA%94-160500169.html"
         }
       ],
-      "text": "加權指數上週跌約 1％，今年仍累漲逾 9，000 點；上市生技指數上週逆勢漲 7.5％，網通也有題材買盤。封關前可觀察這兩個族群能否延續買盤，不宜把局部走強視為大盤全面回升。",
-      "title": "台股封關倒數，生技與網通逆勢走強"
+      "text": "美中貿易休兵延長半年，帶動權值電子與橡膠股走強，加權指數上漲７６９點，但成交量縮至５，７３２億元，台指期夜盤回吐２９９點。外資連兩週回補，上週買超約７０５億元，買盤集中在部分大型金控，但期貨仍有淨空單，不能據此認定外資全面轉多。",
+      "title": "台股站回三萬八，夜盤回吐"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "台灣央行升息半碼至 2.125%，取消自然人第二戶房貸成數上限",
-          "url": "https://finance.technews.tw/2026/12/26/real-estate-agents-estimate-first-time-homebuyer-rates-could-exceed-2-85-percent/"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "央行示警：AI訂單旺，部分台廠現金流卻吃緊",
-          "url": "https://tw.news.yahoo.com/ai%E9%8C%A2%E8%8D%92-%E5%B8%B3%E4%B8%8A%E7%8F%BE%E9%87%91%E9%80%BE3-6%E5%85%86-%E6%AC%8A%E7%8E%8B%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%B9%9F%E6%98%AF%E5%8F%B0%E8%82%A1%E7%8F%BE%E9%87%91%E7%8E%8B-213000632.html"
+          "title": "美光單季營收達636億美元、股價盤後一度跌近8%，市場關注AI長約能否緩和記憶體景氣循環",
+          "url": "https://finance.technews.tw/2026/12/28/memory-profitability-micron-gross-margin-business-cycle-risk/"
         },
         {
           "publication": "科技日報",
-          "title": "2026 年 AI 融資突破 1 兆美元，PIMCO 預期 2027 年信用市場分化加劇",
-          "url": "https://finance.technews.tw/2026/12/26/pimco-ccc/"
-        }
-      ],
-      "text": "央行升息半碼至 2.125％，同時取消自然人第二戶購屋貸款成數上限，實際房貸利率與成數仍由銀行依授信條件決定。央行也點出 12 家主要 AI 伺服器組裝與 ASIC 設計服務廠有資金缺口，部分供應商因墊款備料而出現負現金流。PIMCO 指出，今年全球 AI 相關融資已突破 1 兆美元；看台廠接單成長，也要看資金周轉與借款成本。",
-      "title": "央行升息，AI 供應鏈更要看現金流"
-    },
-    {
-      "sources": [
+          "title": "SK 海力士提前量產 8 層 32GB HBM4E，大規模出貨最快估在 2027 年下半年",
+          "url": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e/"
+        },
         {
           "publication": "台股雷達早報",
-          "title": "台積電傳產能逼近滿載，先進製程醞釀漲價",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%94%A2%E8%83%BD%E5%88%A9%E7%94%A8%E7%8E%87%E9%80%BC%E8%BF%9197-%E5%A4%96%E5%AA%92%E7%88%86%E6%98%8E%E5%B9%B4q1%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E6%BC%B2%E5%83%B95%E8%87%B310-124100183.html"
+          "title": "SK海力士率先量產HBM4E",
+          "url": "https://tw.stock.yahoo.com/news/sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E9%87%8F%E7%94%A232gb%E6%AC%A1%E4%B8%96%E4%BB%A3hbm4e-%E6%90%B6%E6%94%BB%E9%AB%98%E9%9A%8Eai%E6%99%B6%E7%89%87%E5%B8%82%E5%A0%B4-232852352.html"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "AI推升記憶體價格，消費電子成本承壓",
+          "url": "https://tw.stock.yahoo.com/news/ai%E6%90%B6%E8%B3%BC%E8%A8%98%E6%86%B6%E9%AB%94%E7%94%A2%E8%83%BD-%E6%B6%88%E8%B2%BB%E9%9B%BB%E5%AD%90%E6%BC%B2%E5%8B%A2%E9%9B%A3%E9%80%86%E8%BD%89-%E5%B9%B3%E6%9D%BF%E5%9B%9B%E5%B9%B4%E6%BC%B228-%E9%81%8A%E6%88%B2%E6%A9%9F%E4%B9%9F%E5%B0%87%E7%94%B1%E9%99%8D%E8%BD%89%E6%BC%B2-220006160.html"
         }
       ],
-      "text": "外媒傳出台積電產能逼近滿載，先進製程可能調價 5％ 至 10％，漲幅尚未確認。若調價成真，市場可能上修台積電獲利預期，也會重新估算 AI 晶片客戶的代工成本。",
-      "title": "台積電傳先進製程擬漲價"
+      "text": "ＳＫ海力士提前啟動ＨＢＭ４Ｅ量產，但大規模出貨最快估在２０２７年下半年；客戶採用速度將牽動台積電先進封裝與台系測試鏈需求。美光次年高頻寬記憶體產能已全數售出，但主要記憶體廠同步擴產，仍可能壓抑後續報價。眼下漲價有利部分記憶體供應商，台系ＰＣ品牌與代工廠則要看能否轉嫁成本。",
+      "title": "ＡＩ推升記憶體需求，供應鏈有利有弊"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "環球晶通過最高 5 億美元私募可轉債，由美光獨家認購並搭配 10 年供貨長約",
-          "url": "https://finance.technews.tw/2026/12/26/micron-subscribes-to-500-million-in-globalwafers-convertible-bonds/"
+          "title": "AI 相關債務的違約保障成本升至歷史新高",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
         },
         {
           "publication": "台股雷達早報",
-          "title": "AI大廠尋求記憶體長約，市場關注供給排擠",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5684710"
+          "title": "華爾街轉看雲端巨頭，AI擴建仍卡電力與融資",
+          "url": "https://tw.stock.yahoo.com/news/bernstein-50%E5%A0%B4%E8%B7%AF%E6%BC%94%E6%8F%ADai%E7%94%A2%E6%A5%AD%E5%88%86%E6%AD%A7-%E4%BA%9E%E6%B4%B2%E6%8A%95%E8%B3%87%E4%BA%BA%E5%81%8F%E6%82%B2%E8%A7%80-%E9%9B%BB%E5%8A%9B%E8%88%87%E8%9E%8D%E8%B3%87%E6%88%90%E6%96%B0%E7%93%B6%E9%A0%B8-131002865.html"
         }
       ],
-      "text": "環球晶股東通過最高 5 億美元的私募可轉債，由美光獨家認購，並搭配十年矽晶圓供貨長約。環球晶表示，2027 年的 12 吋及 8 吋以下矽晶圓產能已全數售罄，合約價格將自第一季起調漲。另一方面，AI 大廠也在尋求記憶體長約；若鎖定多年供貨，台灣記憶體與模組廠仍須留意一般規格的供給、報價與採購成本。",
-      "title": "環球晶與美光簽十年供貨長約"
+      "text": "市場看好雲端大廠維持高支出，但軟銀旗下能源公司傳出暫緩上市，ＡＩ相關債務的違約保障成本也據報升至歷史新高，目前仍不清楚漲勢是否遍及整個產業。對台灣伺服器、散熱與電源廠而言，資料中心能否如期取得資金與電力，仍會左右出貨節奏。",
+      "title": "ＡＩ資料中心擴建仍看電力與融資"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "AI算力部署協議中，客製化晶片方案合計逾半",
-          "url": "https://tw.stock.yahoo.com/news/ai%E7%AE%97%E5%8A%9B%E7%89%88%E5%9C%96%E6%B4%97%E7%89%8C-%E5%B0%8F%E6%91%A9-%E8%BC%9D%E9%81%94%E5%90%88%E4%BD%9C%E5%8D%A0%E6%AF%94%E5%83%8528-asic%E6%96%B9%E6%A1%88%E5%90%88%E8%A8%88%E9%80%BE5%E6%88%90-231004857.html"
+          "title": "台積電德州2奈米大案，帆宣籌組第二支美國團隊",
+          "url": "https://money.udn.com/money/story/5710/9965026"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "台積電CoPoS封裝傳進入供應商測試",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5685304"
         }
       ],
-      "text": "小摩統計主要 AI 實驗室的算力部署協議，客製化晶片方案合計逾半，但這並非實際出貨市占。若後續如期放量，台股 ASIC 設計服務、先進製程與封裝業者的訂單來源可望更分散。",
-      "title": "客製化 AI 晶片部署協議占比逾半"
+      "text": "台積電德州２奈米廠投資約２２６億美元，帆宣正籌組第二支美國團隊，後續可追蹤擴編何時轉為接單。台積電也傳出與供應商測試新封裝製程並洽談設備，能否由驗證轉為訂單，是先進封裝設備、材料與載板廠的觀察重點。",
+      "title": "台積電德州擴建與新封裝，後續看接單"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "半導體擴產帶動無塵室工程，在手訂單破兆元",
-          "url": "https://money.udn.com/money/story/5612/9963989"
+          "title": "Fed紀要將公布，市場押注1月再升息",
+          "url": "https://tw.stock.yahoo.com/news/%E6%9C%AC%E9%80%B1%E6%93%8D%E7%9B%A4%E7%AD%86%E8%A8%98-%E7%BE%8E%E5%9C%8B%E8%81%AF%E6%BA%96%E6%9C%83%E5%85%AC%E5%B8%83%E7%B4%80%E8%A6%81%E8%88%87%E4%BA%9E%E6%B4%B2%E7%B6%93%E6%BF%9F%E6%95%B8%E6%93%9A-135002445.html"
         }
       ],
-      "text": "半導體擴產帶動無塵室工程需求，亞翔、漢唐等廠務工程商合計在手訂單突破兆元。訂單讓未來營收較有跡可循，但何時轉成獲利，仍要看施工進度與驗收時點。",
-      "title": "半導體廠務在手訂單破兆元"
+      "text": "市場押注聯準會１月再升息，接下來要看會議紀要是否顯示更多官員支持續升息。若美債殖利率與美元因此走高，可能壓抑台股高估值ＡＩ股，也可能影響外資配置。",
+      "title": "聯準會紀要將公布，高估值ＡＩ股留意利率"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "台灣綠電供應吃緊，蘋果與微軟提高供應商用電要求，出口商面臨接單風險",
+          "url": "https://technews.tw/2026/12/28/taiwan-green-energy-shortage-exporters-order-risks/"
+        }
+      ],
+      "text": "蘋果要求直接製造供應商在２０３０年前以百分之百再生電力生產其產品，微軟則要求部分高用量供應商在同一年前使用百分之百無碳電力。台灣企業可自由採購的綠電有限，目前沒有台廠因此遭撤單的公開案例，但若用電標準納入採購合約或評選，未達標可能影響訂單配額。",
+      "title": "台灣綠電吃緊，出口商留意採購門檻"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "精誠提前改選董事，台灣大可望掌握過半席次",
-          "url": "https://money.udn.com/money/story/5607/9963891"
+          "title": "國安基金上限擬翻倍至1兆元，立院初審通過",
+          "url": "https://money.udn.com/money/story/5607/9965181"
         }
       ],
-      "text": "精誠將提前改選董事，這是台灣大取得精誠逾六成股權後首次改選。台灣大可望掌握過半席次，結果將影響精誠的經營主導權，以及雙方整合企業資服業務的速度。",
-      "title": "精誠改選董事，台灣大可望掌握過半"
+      "text": "國安基金上限擬翻倍至１兆元，已通過立院初審。修法若完成，可擴大市場劇烈波動時的護盤空間，但目前可用資金尚未因此增加，也不代表基金已進場買股。",
+      "title": "國安基金擬提高上限，仍待修法"
     }
   ],
   "schema_version": 1
