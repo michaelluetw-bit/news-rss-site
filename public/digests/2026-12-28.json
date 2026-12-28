@@ -1,0 +1,1885 @@
+{
+  "schema_version": 1,
+  "meta": {
+    "date": "2026-12-28",
+    "edition": "morning",
+    "generated_at": "2026-12-28T00:06:21.818534+00:00",
+    "provider": "AI Engine",
+    "model": "gpt-6.2-sol",
+    "scanned_articles": 112
+  },
+  "highlights": [
+    {
+      "cluster_id": "cluster_ee0fb6486e37da03_32",
+      "category": "business_market",
+      "title": "美國國會通過對中晶片出口管制法案，川普據報私下警告台海衝突風險",
+      "original_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "published_at": "2026-12-27T23:20:28+00:00",
+      "freshness_status": "fresh",
+      "importance_score": 8.4,
+      "is_top_story": true,
+      "summary_bullets": [
+        "據 TechCrunch 報導，美國參眾兩院一致通過新的對中出口管制法案，涵蓋先進晶片與半導體製造設備；若川普未在年底前否決，法案將成為法律。",
+        "兩篇報導均引述 Axios 指出，川普在聖誕假期透過幕僚向共和黨國會議員傳訊，聲稱法案將使中國攻台變得「不可避免」。這是川普的說法，並非經證實的風險評估。",
+        "TechCrunch 指出，川普私下的警告與他先前公開表示將在讀完法案後簽署的說法形成對比；北京則表示將採取反制措施。"
+      ],
+      "why_it_matters": "法案若生效，將進一步限制中國取得美國先進晶片與半導體設備，而白宮的最終決定及北京的反制措施，將影響供應商的對中業務。",
+      "divergent_views": null,
+      "primary_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "primary_content_quality": "extracted",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+          "published_at": "2026-12-27T23:20:28+00:00",
+          "content_quality": "extracted"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "published_at": "2026-12-27T22:15:00+00:00",
+          "content_quality": "extracted"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster_bc525663f95b3472_39",
+      "category": "business_market",
+      "title": "資安新創 Cyera 完成 10 億美元 H 輪募資，估值達 200 億美元，擴大布局 AI 代理防護",
+      "original_title": "資安新創 Cyera 完成 10 億美元 H 輪融資，估值躍升 200 億美元強攻 AI 代理人防護",
+      "published_at": "2026-12-27T23:20:53+00:00",
+      "freshness_status": "fresh",
+      "importance_score": 8.4,
+      "is_top_story": true,
+      "summary_bullets": [
+        "Cyera 宣布完成 10 億美元 H 輪募資，由 Cyberstarts 領投，黑石、高盛另類投資、紅杉資本及淡馬錫等機構參投；公司估值達 200 億美元，累計募資達 37 億美元。",
+        "新資金將用於技術研發、國際擴張與策略性併購。旗下 Cyera Omni 平台整合資料、身分與業務情境，讓企業即時判斷員工與 AI 代理可存取哪些資料，以及可執行哪些操作。",
+        "Cyera 表示，全球客戶已超過 1,000 家，並與《財星》50 強企業中的 40% 展開合作；公司也任命 Tom Schmit 為總裁，負責銷售、客戶成功、營運及合作夥伴關係。"
+      ],
+      "why_it_matters": "這筆大型募資反映投資人看好企業 AI 代理的資安需求，也讓 Cyera 有更多資源透過研發與併購擴大資料與身分安全布局。",
+      "divergent_views": null,
+      "primary_url": "https://infosecu.technews.tw/2026/12/28/cyera-secures-1b-funding-20b-valuation-ai-agent-security/",
+      "primary_content_quality": "extracted",
+      "sources": [
+        {
+          "name": "科技新報 TechNews",
+          "url": "https://infosecu.technews.tw/2026/12/28/cyera-secures-1b-funding-20b-valuation-ai-agent-security/",
+          "published_at": "2026-12-27T23:20:53+00:00",
+          "content_quality": "extracted"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster_9a3e46ade247bc7c_26",
+      "category": "ai_research",
+      "title": "分析估計：輝達 AI 晶片占全球 EUV 微影產能 6% 至 9%，高於 2023 年的 1%",
+      "original_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "published_at": "2026-12-27T13:29:24+00:00",
+      "freshness_status": "fresh",
+      "importance_score": 7.8,
+      "is_top_story": true,
+      "summary_bullets": [
+        "文章估計，輝達 AI 晶片所需的極紫外光（EUV）曝光量占全球 EUV 微影產能的 6% 至 9%，高於 2023 年的 1%；這是模型推估，並非實測產能占比。",
+        "分析透過 2 萬次蒙地卡羅模擬，納入邏輯晶粒與高頻寬記憶體（HBM）的製程曝光需求、製造與封裝良率，以及重複曝光。良率改善後，H100 與 B200 的每顆估計曝光量分別為 0.31 次與 1.20 次，Rubin 則估計為 2.64 次。",
+        "模型顯示，多款較新世代的加速器每顆需要更多 EUV 曝光；若出貨量同步成長，將進一步推升先進製程與 HBM 製造的微影需求。"
+      ],
+      "why_it_matters": "輝達 AI 晶片占全球 EUV 產能的估計比重上升，有助於判斷 AI 硬體擴產將對先進邏輯晶片與記憶體供應鏈帶來多少產能壓力。",
+      "divergent_views": null,
+      "primary_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "primary_content_quality": "extracted",
+      "sources": [
+        {
+          "name": "HN: AI",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "published_at": "2026-12-27T13:29:24+00:00",
+          "content_quality": "extracted"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster_c7874d804759647c_14",
+      "category": "semiconductor_hardware",
+      "title": "黃仁勳稱輝達將競逐前沿 AI 模型，並擬在硬體用途有疑慮時保留所有權、改採租賃",
+      "original_title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+      "published_at": "2026-12-27T14:00:00+00:00",
+      "freshness_status": "fresh",
+      "importance_score": 7.6,
+      "is_top_story": true,
+      "summary_bullets": [
+        "輝達執行長黃仁勳在《No Priors》Podcast 表示，輝達將加強開發前沿 AI 模型，並在 AI 硬體的最終用途有疑慮時，保留設備所有權、以租賃方式提供給客戶。",
+        "黃仁勳點名用於實體 AI 的 Cosmos、人形機器人的 GR00T，以及自動駕駛的 Alpamayo，並表示輝達在大型語言模型領域仍落後於競爭對手。",
+        "報導指出，這兩項布局可能讓輝達與部分大型客戶直接競爭，而硬體租賃有望為輝達帶來經常性收入。"
+      ],
+      "why_it_matters": "若這兩項計畫落地，輝達將不只供應 AI 晶片，也會更直接參與模型競爭，並透過租賃保留對部分設備用途的管理權。",
+      "divergent_views": null,
+      "primary_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "primary_content_quality": "extracted",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+          "published_at": "2026-12-27T14:00:00+00:00",
+          "content_quality": "extracted"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster_13e230460809a873_8",
+      "category": "ai_research",
+      "title": "Google 為新版 Gemini 導入防護，將明文禁止利用模型削弱廣泛使用的密碼技術",
+      "original_title": "Dedicated cryptanalysis safeguards for Gemini",
+      "published_at": "2026-12-27T19:32:22+00:00",
+      "freshness_status": "fresh",
+      "importance_score": 7.4,
+      "is_top_story": true,
+      "summary_bullets": [
+        "Google 已開始在最新一批 Gemini 模型部署防護措施，並將更新生成式 AI 禁止使用政策，更明確禁止利用模型削弱廣泛使用的密碼技術。",
+        "Google 表示，這項決定是在與資安防禦方及美國政府磋商後作出；此前，美國多個資安機關呼籲加速遷移至後量子密碼技術。",
+        "Google 與多家科技企業承諾協助加速後量子轉型。TechCrunch 引述 Anthropic 與 OpenAI 的說法指出，兩家公司發現的部分密碼技術弱點尚未對公眾構成立即威脅。"
+      ],
+      "why_it_matters": "這項更新將限制密碼分析濫用納入 Gemini 的模型防護與使用政策，而保護既有基礎設施仍須推進後量子密碼遷移。",
+      "divergent_views": null,
+      "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "primary_content_quality": "extracted",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "published_at": "2026-12-27T19:32:22+00:00",
+          "content_quality": "extracted"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "published_at": "2026-12-27T14:50:31+00:00",
+          "content_quality": "extracted"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "ai_research",
+      "label": "AI / 模型",
+      "icon": "brain",
+      "items": [
+        {
+          "cluster_id": "cluster_9a3e46ade247bc7c_26",
+          "category": "ai_research",
+          "title": "分析估計：輝達 AI 晶片占全球 EUV 微影產能 6% 至 9%，高於 2023 年的 1%",
+          "original_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "published_at": "2026-12-27T13:29:24+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.8,
+          "is_top_story": true,
+          "summary_bullets": [
+            "文章估計，輝達 AI 晶片所需的極紫外光（EUV）曝光量占全球 EUV 微影產能的 6% 至 9%，高於 2023 年的 1%；這是模型推估，並非實測產能占比。",
+            "分析透過 2 萬次蒙地卡羅模擬，納入邏輯晶粒與高頻寬記憶體（HBM）的製程曝光需求、製造與封裝良率，以及重複曝光。良率改善後，H100 與 B200 的每顆估計曝光量分別為 0.31 次與 1.20 次，Rubin 則估計為 2.64 次。",
+            "模型顯示，多款較新世代的加速器每顆需要更多 EUV 曝光；若出貨量同步成長，將進一步推升先進製程與 HBM 製造的微影需求。"
+          ],
+          "why_it_matters": "輝達 AI 晶片占全球 EUV 產能的估計比重上升，有助於判斷 AI 硬體擴產將對先進邏輯晶片與記憶體供應鏈帶來多少產能壓力。",
+          "divergent_views": null,
+          "primary_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "HN: AI",
+              "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+              "published_at": "2026-12-27T13:29:24+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_13e230460809a873_8",
+          "category": "ai_research",
+          "title": "Google 為新版 Gemini 導入防護，將明文禁止利用模型削弱廣泛使用的密碼技術",
+          "original_title": "Dedicated cryptanalysis safeguards for Gemini",
+          "published_at": "2026-12-27T19:32:22+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": true,
+          "summary_bullets": [
+            "Google 已開始在最新一批 Gemini 模型部署防護措施，並將更新生成式 AI 禁止使用政策，更明確禁止利用模型削弱廣泛使用的密碼技術。",
+            "Google 表示，這項決定是在與資安防禦方及美國政府磋商後作出；此前，美國多個資安機關呼籲加速遷移至後量子密碼技術。",
+            "Google 與多家科技企業承諾協助加速後量子轉型。TechCrunch 引述 Anthropic 與 OpenAI 的說法指出，兩家公司發現的部分密碼技術弱點尚未對公眾構成立即威脅。"
+          ],
+          "why_it_matters": "這項更新將限制密碼分析濫用納入 Gemini 的模型防護與使用政策，而保護既有基礎設施仍須推進後量子密碼遷移。",
+          "divergent_views": null,
+          "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+              "published_at": "2026-12-27T19:32:22+00:00",
+              "content_quality": "extracted"
+            },
+            {
+              "name": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+              "published_at": "2026-12-27T14:50:31+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_edaebd7c89e3e99c_36",
+          "category": "ai_research",
+          "title": "美國跨黨派眾議員提出 TRACE 法案，擬要求特定 AI 模型上傳與下載者驗證身分",
+          "original_title": "US bill would require identity checks to download certain AI models",
+          "published_at": "2026-12-26T23:38:35+00:00",
+          "freshness_status": "recent",
+          "importance_score": 7.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "美國民主黨眾議員 Josh Gottheimer 與共和黨眾議員 John Moolenaar 於 12 月 9 日提出 TRACE 法案，目前仍是立法提案。",
+            "法案擬要求 Hugging Face、GitHub 等散布平台，在開放使用者上傳或下載源自受關切外國實體的特定 AI 模型、自主代理與相關工具前，先驗證使用者身分並留存可識別個人的資料。",
+            "兩項倡議活動已表態反對；數位權利倡議者認為，集中留存個資將帶來隱私風險、妨礙匿名研究，並可能使商業 AI 供應商相較於公開模型取得競爭優勢。"
+          ],
+          "why_it_matters": "若法案通過，身分驗證將成為取得或散布部分公開 AI 模型的門檻，增加平台的合規責任，也可能改變研究人員取得模型的方式。",
+          "divergent_views": null,
+          "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "HN: AI",
+              "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+              "published_at": "2026-12-26T23:38:35+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_50aac65e60dd83f5_51",
+          "category": "ai_research",
+          "title": "AI 相關債務的違約保障成本升至歷史新高",
+          "original_title": "AI debt insurance cost surges to record level",
+          "published_at": "2026-12-27T19:28:49+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "《金融時報》報導指出，為 AI 相關債務取得違約保障的成本升至歷史新高。",
+            "候選資料僅提供標題與連結，未揭露所涉發債機構、成本水準或上升幅度，尚無法判斷漲勢是否廣及整個 AI 產業。"
+          ],
+          "why_it_matters": "若違約保障成本持續攀升，可能反映市場對 AI 相關債務要求更高的風險溢酬，並推升相關企業的融資成本。",
+          "divergent_views": null,
+          "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "primary_content_quality": "summary_only",
+          "sources": [
+            {
+              "name": "HN: AI",
+              "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+              "published_at": "2026-12-27T19:28:49+00:00",
+              "content_quality": "summary_only"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_a41106dfd552be4b_46",
+          "category": "ai_research",
+          "title": "Intel 以單張 D270 GPU 測試 Qwen4 推論，驗證 vLLM 與 SGLang 支援",
+          "original_title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "published_at": "2026-12-27T04:46:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.1,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Intel 使用單張尚未量產的 D270 GPU，在支援 Intel XPU 的 vLLM 與 SGLang 開發版本上測試 Qwen4-35B-A3B 模型推論。",
+            "測試採用 MXFP4 精度並啟用 MTP 推測式解碼，輸入與輸出長度分別為 8,192 與 1,024 個 token，涵蓋 1、8、16、32 個並行請求；單卡配備 160 GiB LPDDR5X 記憶體，測試功耗上限設為 350 瓦。",
+            "資料僅列出早期工程測試的配置與衡量方式，未提供實際吞吐量或競品對照，無法據此判斷效能優勢。"
+          ],
+          "why_it_matters": "兩套常用推論框架已能在 D270 上進行模型測試，顯示 Intel 的推論軟體支援有所進展，但仍需實測效能與成本資料才能評估部署價值。",
+          "divergent_views": null,
+          "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "HN: AI",
+              "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+              "published_at": "2026-12-27T04:46:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_b940be87730e6dc1_22",
+          "category": "ai_research",
+          "title": "日本三省堂選出 2026 年度詞彙「ギュられる」，意指被 AI 超越或取代",
+          "original_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "published_at": "2026-12-27T16:05:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 2.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "日本辭典出版社三省堂從 10 個入圍詞彙中選出網路用語「ギュられる」（gyurareru），作為該社的 2026 年度詞彙。",
+            "這個動詞取自「技術奇異點」日語音譯中的「ギュ」，再接上被動語尾「られる」。詞義涵蓋被 AI 超越、取代或淘汰，不限於因 AI 失業。"
+          ],
+          "why_it_matters": "這個詞的流行反映日本網路對 AI 取代人力的焦慮，但不能據此判斷實際失業規模。",
+          "divergent_views": null,
+          "primary_url": "https://www.nippon.com/en/articles/-/58275",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+              "published_at": "2026-12-27T16:05:00+00:00",
+              "content_quality": "extracted"
+            },
+            {
+              "name": "HN: AI",
+              "url": "https://www.nippon.com/en/articles/-/58275",
+              "published_at": "2026-12-27T09:16:39+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "semiconductor_hardware",
+      "label": "半導體 / 硬體",
+      "icon": "cpu",
+      "items": [
+        {
+          "cluster_id": "cluster_c7874d804759647c_14",
+          "category": "semiconductor_hardware",
+          "title": "黃仁勳稱輝達將競逐前沿 AI 模型，並擬在硬體用途有疑慮時保留所有權、改採租賃",
+          "original_title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+          "published_at": "2026-12-27T14:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.6,
+          "is_top_story": true,
+          "summary_bullets": [
+            "輝達執行長黃仁勳在《No Priors》Podcast 表示，輝達將加強開發前沿 AI 模型，並在 AI 硬體的最終用途有疑慮時，保留設備所有權、以租賃方式提供給客戶。",
+            "黃仁勳點名用於實體 AI 的 Cosmos、人形機器人的 GR00T，以及自動駕駛的 Alpamayo，並表示輝達在大型語言模型領域仍落後於競爭對手。",
+            "報導指出，這兩項布局可能讓輝達與部分大型客戶直接競爭，而硬體租賃有望為輝達帶來經常性收入。"
+          ],
+          "why_it_matters": "若這兩項計畫落地，輝達將不只供應 AI 晶片，也會更直接參與模型競爭，並透過租賃保留對部分設備用途的管理權。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+              "published_at": "2026-12-27T14:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_da9a761823a91db2_29",
+          "category": "semiconductor_hardware",
+          "title": "華碩雙插槽 2U 伺服器取消主機板 PCIe 插槽，以內部銅纜直連 32 顆 SSD",
+          "original_title": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables",
+          "published_at": "2026-12-27T15:20:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "華碩 RS720A-E14B-R32U 採用 AMD EPYC 9006 系列處理器，符合開放運算計畫（OCP）的資料中心模組化硬體系統（DC-MHS）規格。",
+            "主機板不設傳統 PCIe 插槽，改用 MCIO 與 MXIO 連接器及內部銅纜分配 PCIe 6.0 通道，讓 32 顆 SSD 直接連接處理器，並保留足夠通道支援四張 800GbE 網路介面卡。",
+            "這項設計展示了高密度伺服器如何在有限的 2U 空間內，同時配置大量儲存裝置與高速網路介面。"
+          ],
+          "why_it_matters": "以內部銅纜取代主機板上的 PCIe 插槽，為需要同時部署大量 SSD 與高速網路的資料中心伺服器提供另一種 I/O 配置方式。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+              "published_at": "2026-12-27T15:20:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_418557384224bfb4_59",
+          "category": "semiconductor_hardware",
+          "title": "MiniMax 稱 M4 用七款中國製設計工具完成 55 奈米 AI 加速器版圖，尚未驗證實體晶片",
+          "original_title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software",
+          "published_at": "2026-12-27T12:40:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "中國科學院計算技術研究所的 ChipGPT 團隊先制定硬體架構，MiniMax 的 M4 模型再依規格撰寫暫存器轉移層（RTL）程式與測試，並使用七款中國製晶片設計工具完成 55 奈米晶片版圖。",
+            "這款加速器專門處理 MiniMax 的稀疏注意力運算，只計算選定的資料區塊，以減少長上下文推論所需的運算量。",
+            "設計已在現場可程式化閘陣列（FPGA）上測試，但尚未驗證實體晶片。MiniMax 稱在單一工作負載下，設計的能源效率最高可達 NVIDIA RTX PRO 6000 的 7.86 倍；這並非實體晶片的量測結果。"
+          ],
+          "why_it_matters": "此案例展示了 AI 模型可依人工制定的架構，搭配中國製工具完成成熟製程晶片的版圖設計，但能效優勢與量產可行性仍待實體晶片驗證。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+              "published_at": "2026-12-27T12:40:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_79672db356fa43c2_23",
+          "category": "semiconductor_hardware",
+          "title": "芬蘭接獲海底電纜疑遭破壞的通報，與北約盟國跟監俄籍油輪",
+          "original_title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables",
+          "published_at": "2026-12-27T12:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "據《外交政策》報導，一名海員向芬蘭當局通報，稱一艘懸掛俄羅斯國旗的油輪船員疑似計畫破壞芬蘭灣的海底電纜。",
+            "芬蘭與數個北約盟國自芬蘭灣一路監控該船至大西洋，期間未發生電纜受損事件；通報內容是否屬實仍未獲證實。",
+            "波羅的海近年多次發生海底電纜受損事件，促使周邊國家加強關鍵通訊基礎設施的防護。"
+          ],
+          "why_it_matters": "海底電纜支撐跨境網路連線，即使這次通報尚未證實，如何及早查證警訊並協調跨國應變，仍攸關區域通訊的可靠性。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
+              "published_at": "2026-12-27T12:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_bdee0844d4aa0d87_18",
+          "category": "semiconductor_hardware",
+          "title": "烏克蘭平安夜出動兩輛無人地面載具，救出前線附近四名平民",
+          "original_title": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
+          "published_at": "2026-12-27T13:12:08+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "據 Tom’s Hardware 引述美聯社報導，烏克蘭在平安夜以兩輛無人地面載具撤離受困於前線附近的四名平民，四人均平安脫險。",
+            "這類遙控載具平時多用於運送補給；此次一輛搭載平民，另一輛運送他們的隨身物品。",
+            "救援發生在為期兩天的節日停火期間，但報導指出，當地仍有安全威脅。"
+          ],
+          "why_it_matters": "這起救援展示了原本用於運送補給的無人地面載具，也能在高風險環境中協助撤離平民。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
+              "published_at": "2026-12-27T13:12:08+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_b9fd29f963caf8d3_9",
+          "category": "semiconductor_hardware",
+          "title": "改機版 PS5、PS5 Pro 原生執行 Windows 11，PS5 的 Vulkan 跑分接近 RTX 4060",
+          "original_title": "Jailbroken PS5 and PS5 Pro run Windows 11 natively in Geekbench 7",
+          "published_at": "2026-12-27T14:20:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Geekbench 7 資料庫出現兩筆使用 Windows 11 Pro 的測試結果，處理器分別標示為 PS5 與 PS5 Pro 的客製化 AMD Zen 2 晶片。Tom’s Hardware 指出，兩筆結果可能與社群專案 PSWloader 有關，並非 Sony 官方支援。",
+            "PS5 的 CPU 單核心與多核心分數分別為 1,133 與 7,969；PS5 Pro 則為 1,134 與 8,472。兩者單核心分數幾乎相同，PS5 Pro 的多核心分數約高 6.3%。",
+            "PS5 的 Vulkan 分數為 101,048，在這項測試中接近桌上型 RTX 4060；但測試條目將 GPU 標示為 AMD BC-250，該名稱也用於硬體配置不同的挖礦板，因此不宜將單筆跑分視為零售版主機的遊戲效能。"
+          ],
+          "why_it_matters": "這些跑分為觀察遊戲主機的客製化 AMD 晶片在 Windows 環境下的表現提供初步資料，但不足以判定遊戲相容性或實際效能。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/video-games/playstation/jailbroken-ps5-and-ps5-pro-run-windows-11-natively-in-geekbench-7-vulkan-score-of-101-048-rivals-desktop-rtx-4060",
+              "published_at": "2026-12-27T14:20:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_4afeb275e8ef87c2_25",
+          "category": "semiconductor_hardware",
+          "title": "豪華遊艇面臨資安威脅：船上監視器畫面遭用於勒索，通訊與照明曾遭遠端操控",
+          "original_title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail",
+          "published_at": "2026-12-27T17:10:13+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Tom’s Hardware 引述《金融時報》報導，豪華遊艇面臨船上系統遭入侵、導航訊號受干擾或遭偽造等風險，也有船上監視器畫面遭用於勒索的案例；所提供的報導摘錄未列出攻擊件數或增幅。",
+            "一名前租客在離船後仍能遠端操控遊艇的通訊與照明系統。報導指出，當事人無意造成傷害，但船員當下並不知道是誰在操作。",
+            "賓客、員工與船員頻繁更替，使遊艇營運方更難管理系統存取權限，尤其是確保人員離船後不再保有遠端存取權。"
+          ],
+          "why_it_matters": "船上連網系統的資安問題不只涉及隱私，也可能影響通訊與航行安全，因此人員離船後及時撤銷存取權限是營運方的重要防護措施。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
+              "published_at": "2026-12-27T17:10:13+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_919ff83f33f62fed_34",
+          "category": "semiconductor_hardware",
+          "title": "獨立開發者展示神經網路加速路徑追蹤，宣稱 RTX 4070 可達 60 FPS",
+          "original_title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070",
+          "published_at": "2026-12-27T11:20:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "獨立遊戲開發團隊 FrostPunchGames 展示自家遊戲引擎的 Neushade 渲染器，宣稱搭載 GeForce RTX 4070 的系統能以每秒 60 幀呈現採用完整路徑追蹤光照的場景。",
+            "展示採用 Amazon Lumberyard 的 Bistro 場景，涵蓋室內外照明、反射與玻璃折射，並以神經網路輻射亮度快取（Radiance Cache）降低光照運算負擔。",
+            "開發團隊未公布原生渲染與輸出解析度、是否使用升頻或影格生成，以及剩餘的 GPU 效能餘裕，因此目前難以和其他方案直接比較。"
+          ],
+          "why_it_matters": "這項展示顯示神經網路快取有望讓即時路徑追蹤在主流顯示卡上更可行，但能否在完整遊戲中維持相同效能，仍待公開測試條件與驗證。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+              "published_at": "2026-12-27T11:20:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_370b769b8236fdbb_28",
+          "category": "semiconductor_hardware",
+          "title": "實驗性工具 WinPOPBit 1.1 讓 Core 2 Duo 等舊款處理器啟動 Windows 11",
+          "original_title": "Modders break Windows 11’s ‘unbreakable’ CPU requirement",
+          "published_at": "2026-12-27T12:20:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "據 Tom's Hardware 報導，開源修補工具 WinPOPBit 1.1 可讓 Windows 11 在 Core 2 Duo、Athlon 64 及部分支援 64 位元的 Pentium 4 處理器上執行。",
+            "Windows 11 自 24H2 起在開機過程中使用 POPCNT 指令（用於計算二進位數值中有多少個位元為 1），並檢查處理器是否支援 SSE4.2；這些要求限制了舊款處理器的相容性。",
+            "這是社群的實驗性成果，不代表微軟擴大官方支援範圍；報導未提供長期穩定性或後續更新相容性的驗證結果。"
+          ],
+          "why_it_matters": "這項成果顯示部分不受官方支援的舊電腦仍有執行 Windows 11 的可能，但能開機不等於適合日常使用。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus",
+              "published_at": "2026-12-27T12:20:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_d658cf17281ab9f1_58",
+          "category": "semiconductor_hardware",
+          "title": "宏碁 Nitro XZ340CKR 電競螢幕評測：34 吋曲面面板支援 5K2K 180 Hz 與 360 Hz 雙模式",
+          "original_title": "Acer Nitro XZ340CKR 34-inch WUHD dual-mode gaming monitor review: Extra-fine pixel density with speedy performance",
+          "published_at": "2026-12-27T16:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Tom’s Hardware 評測宏碁 Nitro XZ340CKR。這款 34 吋、21:9 曲面 VA 電競螢幕的像素密度約為 163 ppi，與 27 吋 4K 螢幕相當，顯示面積則約大 33%。",
+            "螢幕可在 5120 × 2160、180 Hz 與 2560 × 1080、360 Hz 之間切換，並支援 HDR10、FreeSync 與 G-Sync Compatible。",
+            "評測肯定其畫面銳利度、對比與色彩表現；相較常見的 3440 × 1440 超寬螢幕，這款產品提供更高像素密度，也保留了高更新率選項。"
+          ],
+          "why_it_matters": "在高像素密度的 34 吋超寬電競螢幕選擇仍有限的情況下，雙模式讓玩家能依遊戲需求在畫面細節與更新率之間切換。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
+              "published_at": "2026-12-27T16:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_7197cd04ce1213b9_17",
+          "category": "semiconductor_hardware",
+          "title": "PS5 自製程式讓前置 USB-C 可透過 DisplayPort 連接外接螢幕",
+          "original_title": "PS5 homebrew unlocks DisplayPort output on the front USB-C port",
+          "published_at": "2026-12-27T15:40:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "據 Tom’s Hardware 報導，開發者 coldreactor64 發布自製程式，讓 PS5 可透過前置 USB-C 連接外接螢幕，不必使用背面的 HDMI 連接埠。",
+            "此專案利用連接埠既有的 DisplayPort 替代模式（DP Alt Mode），改變主機允許進行視訊協商的裝置範圍；原本這項功能僅開放給主機認可的裝置，包括受支援的 VR 硬體。"
+          ],
+          "why_it_matters": "這項成果顯示 PS5 的前置 USB-C 硬體可支援更多顯示用途，但不代表索尼已正式支援一般外接螢幕。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
+              "published_at": "2026-12-27T15:40:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_6b44e6ab433f26a0_40",
+          "category": "semiconductor_hardware",
+          "title": "Dope OS 將 Linux 與《Doom》裝進 4.1 MB PNG，改副檔名即可在瀏覽器啟動",
+          "original_title": "Developer packs entire bootable Linux and Doom into a 4.1MB PNG image",
+          "published_at": "2026-12-27T11:40:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "開發者釋出 Dope OS，提供 4.1 MB PNG 與 6.4 MB 動態 GIF 兩種版本。檔案可正常顯示為圖片，將副檔名改為 .html 後，即可在瀏覽器中啟動 Linux，無須安裝。",
+            "據開發者表示，專案採用自行打造的虛擬機器，在瀏覽器分頁內模擬單核心 64 位元 Arm 處理器，提供約 97 MB 記憶體，並可執行《Doom》與文字編輯器等程式。",
+            "同一份檔案可被不同程式辨識為圖片、網頁、ZIP 壓縮檔或 macOS 磁碟映像檔，展示多格式檔案與瀏覽器模擬技術的結合。"
+          ],
+          "why_it_matters": "這項概念展示說明，完整的可互動軟體環境可以透過小型檔案散布，並直接在瀏覽器中執行。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/software/linux/developer-packs-entire-bootable-linux-and-doom-into-a-4-1mb-png-image-just-rename-it-to-html-to-run-it-in-your-browser",
+              "published_at": "2026-12-27T11:40:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_092bde24bad89d62_41",
+          "category": "semiconductor_hardware",
+          "title": "Windows 3.1 問世 34 年後原始碼外流，據報疑似來自 IBM OS/2 開發光碟",
+          "original_title": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell",
+          "published_at": "2026-12-27T14:35:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Tom’s Hardware 報導，Windows 3.1 的原始碼已在網路上流傳，疑似出自一張舊版 IBM OS/2 開發光碟。",
+            "外流資料包含 C 語言與組合語言檔案；GitHub 上也已出現社群撰寫的編譯與開機指南。",
+            "報導未指出此次外流對現行 Windows 版本或微軟業務有直接影響。"
+          ],
+          "why_it_matters": "這批原始碼為研究早期 Windows 的架構與開發歷史提供了第一手資料，但目前未見對現行產品有直接影響。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+              "published_at": "2026-12-27T14:35:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_75e3d05fbe80cf37_42",
+          "category": "semiconductor_hardware",
+          "title": "開源網頁閱讀器 Bookworm 將 PDF、EPUB 變成可翻頁的 3D 書籍",
+          "original_title": "Open-source web app turns PDFs and EPUBs into 3D books you can leaf through in a browser",
+          "published_at": "2026-12-27T17:58:07+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Bookworm 可在瀏覽器中匯入 PDF、EPUB 與其他文字檔案，以 3D 翻頁動畫呈現，並支援註記、縮放和觸控操作。",
+            "書籍預設儲存在瀏覽器的網站資料中，離線時也能閱讀並保留進度與筆記。",
+            "專案提供線上展示並支援自行架設，也可選用 Firestore 進行雲端儲存與跨裝置同步。"
+          ],
+          "why_it_matters": "Bookworm 把 3D 翻頁效果與離線閱讀、筆記等實用功能整合在瀏覽器中，提供可自行部署的電子書閱讀選項。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/software/applications/open-source-web-app-turns-pdfs-and-epubs-into-3d-books-you-can-leaf-through-in-a-browser-bookworm-supports-annotations-bookmarks-and-encrypted-multi-device-sync",
+              "published_at": "2026-12-27T17:58:07+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_04454779c0d87417_56",
+          "category": "semiconductor_hardware",
+          "title": "Roughly Here 以逾 50 台伺服器的網路延遲估算訪客所在區域",
+          "original_title": "'Roughly Here' website estimates your location using network latency and the speed of light in fiber-optic cables",
+          "published_at": "2026-12-27T17:35:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Gage Berghoff 開發的 Roughly Here 讓瀏覽器量測與全球逾 50 台公開伺服器之間的網路延遲，不依賴 GPS 或 IP 位址地理資料庫，即可用熱圖顯示訪客可能所在的區域。",
+            "工具以光在光纖中的傳播速度約為真空光速的 60% 至 68% 為估算依據；網路壅塞、路由差異及 VPN 都可能影響結果，因此無法精確定位。"
+          ],
+          "why_it_matters": "這項工具顯示，即使不提供 GPS 定位，網路延遲本身仍可能透露粗略的地理資訊，值得納入瀏覽器隱私評估。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/software/maps/roughly-here-website-estimates-your-location-using-network-latency-and-the-speed-of-light-in-fiber-optic-cables-latency-between-browser-and-public-servers-provides-an-approximate-area-helps-with-vpn-location-testing",
+              "published_at": "2026-12-27T17:35:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_6a64be95c847ef64_49",
+          "category": "semiconductor_hardware",
+          "title": "改裝玩家將 Xbox Series S 縮小成掌機，據報可用電池遊玩《GTA VI》約一小時",
+          "original_title": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI",
+          "published_at": "2026-12-27T15:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "據 Tom’s Hardware 報導，一名 Reddit 使用者將 Xbox Series S 主機板改裝並縮小，裝入據稱可放進外套口袋的掌機外殼。",
+            "原型搭載 7 吋 1080p AMOLED 螢幕、兩顆 NVMe SSD、自製散熱系統與內建電池，據報可遊玩《GTA VI》約一小時。",
+            "裝置使用 ESP32-S3 觸控介面調整顯示設定、監控電量與溫度，並支援安全關機；兩側內建的遊戲操控元件仍待調校。"
+          ],
+          "why_it_matters": "這項個人原型展示家用主機硬體縮小成掌機的可行性，也凸顯散熱、續航與操控整合的限制。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
+              "published_at": "2026-12-27T15:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_17548677e1a20394_54",
+          "category": "semiconductor_hardware",
+          "title": "DOS95 以 32 MB 記憶體支援新舊 PC 執行 DOS、Windows 3.1 與經典 Mac 應用程式",
+          "original_title": "DOS95 operating system runs vintage DOS, Windows 3.1, and classic Mac applications natively on both old and modern PCs",
+          "published_at": "2026-12-27T11:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.2,
+          "is_top_story": false,
+          "summary_bullets": [
+            "開發者 Joel Lagage 的 DOS95 採用自製 32 位元核心，可透過 BIOS 或 UEFI 在新舊 PC 上開機，最低記憶體需求為 32 MB。",
+            "依專案說明，DOS 與 Windows 3.1 程式可直接在處理器上執行，Mac 的 PowerPC 程式則需即時轉譯為 x86 指令；系統也整合 Wine、Executor 2000 Pro 與多種 API 模擬元件。",
+            "DOS95 將不同平台的相容層整合到單一作業系統，讓復古運算玩家與軟體保存工作者有機會在同一台 PC 上執行舊版軟體。"
+          ],
+          "why_it_matters": "這項專案提供一種不必為每個平台分別維護老舊硬體的方式，有助於延續經典軟體的可用性。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/video-games/retro-gaming/dos95-operating-system-runs-vintage-dos-windows-and-mac-applications-natively-on-both-old-and-modern-pcs-custom-kernel-and-operating-system-comes-with-built-in-wine-and-executer-2000-needs-only-a-486dx2-and-32-mb-of-ram",
+              "published_at": "2026-12-27T11:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_1e8c5e160d145219_0",
+          "category": "semiconductor_hardware",
+          "title": "Best Buy 將搭載 RTX 5070 的微星 Cyborg A15 AI 電競筆電降價 900 美元至 1,199 美元",
+          "original_title": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+          "published_at": "2026-12-27T18:25:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 2.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "據 Tom’s Hardware 報導，Best Buy 將微星 Cyborg A15 AI 的售價從 2,099 美元降至 1,199 美元，降幅約 43%。",
+            "這款筆電搭載 AMD Ryzen 7 260、16 GB DDR5 記憶體及 1 TB SSD；其 RTX 5070 筆電版 GPU 配備 8 GB 顯示記憶體，功耗上限為 60 瓦，低於報導所列的 115 瓦上限。"
+          ],
+          "why_it_matters": "這項促銷降低了 RTX 5070 筆電的入手成本，但比較同級機款時，仍應留意 GPU 功耗設定，而非只看型號。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+              "published_at": "2026-12-27T18:25:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_109cbcf4ad62cc90_31",
+          "category": "semiconductor_hardware",
+          "title": "Tom’s Hardware 彙整 RTX 50 系列電競筆電假期優惠，標題稱最高折抵 1,000 美元",
+          "original_title": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
+          "published_at": "2026-12-27T13:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 1.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Tom’s Hardware 彙整聖誕節前後仍可購買的電競筆電優惠，依 Intel 與 AMD 處理器分組，涵蓋多個品牌與硬體配置。",
+            "標題稱搭載 GeForce RTX 50 系列顯示晶片的電競筆電最高可省 1,000 美元，但文章摘錄未列出對應機型、售價或各機型的折扣。"
+          ],
+          "why_it_matters": "這份促銷整理可供近期選購電競筆電的消費者參考，但不足以判斷整體市場價格走勢。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+              "published_at": "2026-12-27T13:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software_cloud",
+      "label": "軟體 / Cloud / Developer",
+      "icon": "cloud",
+      "items": [
+        {
+          "cluster_id": "cluster_7dab8deceb385bd4_16",
+          "category": "software_cloud",
+          "title": "NetApp揭露2027年企業儲存防護策略，以異常偵測與不可變快照因應AI代理風險",
+          "original_title": "展望2027年企業資料保護挑戰，NetApp揭AI時代的儲存系統安全策略",
+          "published_at": "2026-12-28T12:12:38+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "NetApp技術長Don Foster指出，企業儲存系統正承接更多由AI代理驅動的工作負載；缺乏監督的代理若大量修改或刪除檔案，可能呈現類似勒索軟體的行為。",
+            "NetApp的ARP/AI功能可偵測檔案異常活動、發出警示並自動建立不可變快照，讓企業在資料遭異常修改或刪除後保有復原依據。",
+            "NetApp在儲存系統核心整合角色式存取控制、多因素身分驗證與多管理員驗證，限制可執行破壞性資料操作的權限。"
+          ],
+          "why_it_matters": "隨著AI代理取得更多企業資料的存取權，儲存層的異常偵測、權限控管與復原能力，有助於降低代理誤操作或勒索軟體造成的資料損失。",
+          "divergent_views": null,
+          "primary_url": "https://www.ithome.com.tw/news/181684",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "iThome",
+              "url": "https://www.ithome.com.tw/news/181684",
+              "published_at": "2026-12-28T12:12:38+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business_market",
+      "label": "市場與產業",
+      "icon": "chart-line",
+      "items": [
+        {
+          "cluster_id": "cluster_ee0fb6486e37da03_32",
+          "category": "business_market",
+          "title": "美國國會通過對中晶片出口管制法案，川普據報私下警告台海衝突風險",
+          "original_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "published_at": "2026-12-27T23:20:28+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 8.4,
+          "is_top_story": true,
+          "summary_bullets": [
+            "據 TechCrunch 報導，美國參眾兩院一致通過新的對中出口管制法案，涵蓋先進晶片與半導體製造設備；若川普未在年底前否決，法案將成為法律。",
+            "兩篇報導均引述 Axios 指出，川普在聖誕假期透過幕僚向共和黨國會議員傳訊，聲稱法案將使中國攻台變得「不可避免」。這是川普的說法，並非經證實的風險評估。",
+            "TechCrunch 指出，川普私下的警告與他先前公開表示將在讀完法案後簽署的說法形成對比；北京則表示將採取反制措施。"
+          ],
+          "why_it_matters": "法案若生效，將進一步限制中國取得美國先進晶片與半導體設備，而白宮的最終決定及北京的反制措施，將影響供應商的對中業務。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+              "published_at": "2026-12-27T23:20:28+00:00",
+              "content_quality": "extracted"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+              "published_at": "2026-12-27T22:15:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_bc525663f95b3472_39",
+          "category": "business_market",
+          "title": "資安新創 Cyera 完成 10 億美元 H 輪募資，估值達 200 億美元，擴大布局 AI 代理防護",
+          "original_title": "資安新創 Cyera 完成 10 億美元 H 輪融資，估值躍升 200 億美元強攻 AI 代理人防護",
+          "published_at": "2026-12-27T23:20:53+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 8.4,
+          "is_top_story": true,
+          "summary_bullets": [
+            "Cyera 宣布完成 10 億美元 H 輪募資，由 Cyberstarts 領投，黑石、高盛另類投資、紅杉資本及淡馬錫等機構參投；公司估值達 200 億美元，累計募資達 37 億美元。",
+            "新資金將用於技術研發、國際擴張與策略性併購。旗下 Cyera Omni 平台整合資料、身分與業務情境，讓企業即時判斷員工與 AI 代理可存取哪些資料，以及可執行哪些操作。",
+            "Cyera 表示，全球客戶已超過 1,000 家，並與《財星》50 強企業中的 40% 展開合作；公司也任命 Tom Schmit 為總裁，負責銷售、客戶成功、營運及合作夥伴關係。"
+          ],
+          "why_it_matters": "這筆大型募資反映投資人看好企業 AI 代理的資安需求，也讓 Cyera 有更多資源透過研發與併購擴大資料與身分安全布局。",
+          "divergent_views": null,
+          "primary_url": "https://infosecu.technews.tw/2026/12/28/cyera-secures-1b-funding-20b-valuation-ai-agent-security/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://infosecu.technews.tw/2026/12/28/cyera-secures-1b-funding-20b-valuation-ai-agent-security/",
+              "published_at": "2026-12-27T23:20:53+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_2f503512565f2748_38",
+          "category": "business_market",
+          "title": "美光單季營收達636億美元、股價盤後一度跌近8%，市場關注AI長約能否緩和記憶體景氣循環",
+          "original_title": "單季營收翻 4 倍、預付款破 266 億美元仍遭拋售，美光能靠 AI 長約打破記憶體魔咒嗎？",
+          "published_at": "2026-12-27T23:10:02+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 8.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "據報導，美光單季營收達636億美元，為去年同期的4倍多，調整後毛利率達87%；下季營收財測約680億美元，雖高於分析師平均預估，卻未達部分法人預期，股價盤後一度下跌近8%。",
+            "資料中心貢獻近三分之二營收，次年高頻寬記憶體（HBM）產能已全數售出。客戶為鎖定供貨簽訂長約，長期預付款在3個月內增逾一倍至266億美元。",
+            "美光2027會計年度約八成產量已透過長約或年度合約談定，2028會計年度也已談定約一半；但主要記憶體廠同步擴產，新增供給仍可能對價格造成壓力。"
+          ],
+          "why_it_matters": "AI長約提高了記憶體廠的訂單能見度，但能否減輕下一輪景氣下行，仍取決於資料中心需求能否跟上新增產能。",
+          "divergent_views": "美光認為AI需求與供給限制將持續，且可透過調整資本支出和產品組合因應需求變化；《巴隆周刊》認為長約只能緩和、不能消除景氣循環，伯恩斯坦分析師則預期記憶體價格一年內見頂。",
+          "primary_url": "https://finance.technews.tw/2026/12/28/memory-profitability-micron-gross-margin-business-cycle-risk/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/28/memory-profitability-micron-gross-margin-business-cycle-risk/",
+              "published_at": "2026-12-27T23:10:02+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_0370f2be27fdb1a1_13",
+          "category": "business_market",
+          "title": "SK 海力士提前量產 8 層 32GB HBM4E，大規模出貨最快估在 2027 年下半年",
+          "original_title": "SK 海力士提前量產 HBM4E，韓系記憶體雙雄競爭升溫",
+          "published_at": "2026-12-27T01:21:50+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "SK 海力士宣布完成 HBM4E 開發，因應客戶對 8 層堆疊產品的需求，提前啟動 32GB 版本量產；先前已提供 12 層、48GB 版本樣品。",
+            "8 層版本採用第六代 10 奈米級（1c）DRAM 製程、12 奈米基礎晶片及進階 MR-MUF 封裝，每接腳傳輸速率超過 16 Gbps，能源效率較 HBM4 改善逾 20%。",
+            "Omdia 分析師指出，現階段主要是提供符合量產規格的產品供客戶驗證，大規模出貨仍取決於輝達 Vera Rubin Ultra 平台的推出進度，最快可能落在 2027 年下半年。",
+            "分析師預估，三星與 SK 海力士的 HBM 出貨規模可能在 2027 年接近；SK 海力士也計畫與主要客戶開發客製化 HBM，讓競爭從量產能力延伸至設計與系統整合。"
+          ],
+          "why_it_matters": "提前量產有助於 SK 海力士搶先推進客戶驗證，但何時能擴大出貨仍取決於下一代 AI 運算平台的導入時程。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e/",
+              "published_at": "2026-12-27T01:21:50+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_072fd9b41bd45e50_1",
+          "category": "business_market",
+          "title": "中國逾 50 家第三方支付業者據報遭 AI 輔助網攻，至少一家損失數十萬美元",
+          "original_title": "Asia-Pacific ends 2026 on high cyber alert",
+          "published_at": "2026-12-27T17:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "TechCrunch 引述財新報導，2026 年耶誕節當週，中國有逾 50 家第三方支付業者據報遭到 AI 輔助網攻，至少一家業者損失數十萬美元。",
+            "攻擊者疑似入侵企業內部系統，並透過企業與銀行的直連服務發起未經授權的交易；目前仍不清楚企業資源規劃（ERP）軟體本身是否存在遭利用的漏洞，也未確認攻擊者使用了哪些 AI 工具。",
+            "中國金融主管機關據報已要求強化資安防護；同期亞太多國的政府機關、銀行與醫療機構也陸續揭露資料外洩事件。"
+          ],
+          "why_it_matters": "企業內部系統一旦遭入侵，銀行直連可能讓資安事件迅速演變為資金損失，凸顯企業有必要檢視付款授權與異常交易監控。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+              "published_at": "2026-12-27T17:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_27f789e8f58b18b3_2",
+          "category": "business_market",
+          "title": "台灣綠電供應吃緊，蘋果與微軟提高供應商用電要求，出口商面臨接單風險",
+          "original_title": "綠電供不應求、客戶審查加嚴，出口商如何應對？買不到綠電恐掉單？「綠電荒」成台灣出口的新接單門檻",
+          "published_at": "2026-12-27T23:50:12+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "蘋果要求直接製造供應商在2030年前以100%再生電力生產蘋果產品；微軟則要求部分高用量供應商在2030年前以100%無碳電力供應產品與服務。",
+            "RE100指出，其會員在台灣用電中，符合倡議標準的綠電僅約6%。報導引述綠色和平統計，台灣逾九成綠電由台電依躉購制度收購，可供企業自由採購的電量有限；大型企業又透過長約取得部分風場電量，使中小企業更難取得綠電。",
+            "報導指出，目前尚無台廠因綠電不足遭撤單的公開案例；但若客戶將用電要求納入採購合約或供應商評選，未達標可能影響訂單配額。企業可先評估屋頂光電自用，再以綠電轉供及再生能源憑證補足缺口。"
+          ],
+          "why_it_matters": "隨著國際品牌把用電要求納入採購評估，台灣出口商能否以可負擔的成本取得合規電力，將影響其爭取與維持訂單的能力。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/28/taiwan-green-energy-shortage-exporters-order-risks/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/28/taiwan-green-energy-shortage-exporters-order-risks/",
+              "published_at": "2026-12-27T23:50:12+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_e98e862b24c18e36_7",
+          "category": "business_market",
+          "title": "AI 接手例行工作，企業提高初階職位門檻並要求新人承擔進階任務",
+          "original_title": "AI 抬高職場新人門檻！例行工作被吸收，初階職位加速「資深化」",
+          "published_at": "2026-12-27T23:40:21+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "科技、專業服務與金融業的部分企業已把例行工作交給 AI，轉而要求新人監督 AI 代理，或更早承擔原本由資深員工負責的任務。",
+            "美國東北大學調查顯示，在表示 AI 已改變招募決策的主管中，26% 減少聘用初階員工，7% 增聘，另有 28% 維持相近的招募規模，但要求新人運用 AI 完成更多工作或承擔更高層級的任務。",
+            "PwC 研究指出，2025 年受 AI 影響最深的職業中，初階職缺列出的技能有過半傳統上屬於資深層級；受影響最小的職業中，這項比例僅為 7%。"
+          ],
+          "why_it_matters": "即使初階招募人數未減，例行任務被自動化也會縮減新人累積基本功的機會，企業得重新設計培訓與工作覆核流程。",
+          "divergent_views": "部分企業主管認為，AI 可讓新人更早接觸需要專業判斷的工作，但仍須限制高風險任務；學者則警告，新人若缺乏低風險實作經驗，未必已準備好承擔進階責任。",
+          "primary_url": "https://technews.tw/2026/12/28/ai-routine-tasks-entry-level-jobs-senior-managerial/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/28/ai-routine-tasks-entry-level-jobs-senior-managerial/",
+              "published_at": "2026-12-27T23:40:21+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_ad5105db0f2ebcf6_27",
+          "category": "business_market",
+          "title": "Nike 大中華區營收連十季衰退，最新一季年減 32%，將收回主要經銷商網路銷售權",
+          "original_title": "Nike 中國市占大跌 11%，On、Hoka 卻雙位數成長！昔日運動霸主輸在哪？",
+          "published_at": "2026-12-27T02:00:31+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Nike 最新一季（9 至 11 月）大中華區營收為 10.14 億美元，排除匯率影響後年減 32%，降幅大於前一季的 26%；區域營業利潤率約為 13%。",
+            "伯恩斯坦估計，Nike 在中國的市占率從六年前的 27% 降至去年的 16%，減少 11 個百分點；同期報導指出，主打專業跑鞋的 On 與 Hoka 仍維持雙位數成長。",
+            "Nike 計畫自明年 1 月起停止主要經銷商的網路銷售，線上僅保留五個官方通路，以減少對折扣的依賴；公司預估大中華區營收要到 2029 財年才會止穩。"
+          ],
+          "why_it_matters": "收回線上通路有助於 Nike 管理折扣，但能否穩住中國業務，仍取決於能否推出符合在地需求、讓消費者願意原價購買的產品。",
+          "divergent_views": "各方對衰退成因的側重不同：路透強調長期折扣削弱品牌溢價，法國巴黎銀行分析師著重消費者更重視性價比，《快公司》則指出 Nike 的創新優勢與品牌吸引力下滑。",
+          "primary_url": "https://finance.technews.tw/2026/12/27/how-nike-fell-off-the-pace-in-china/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/27/how-nike-fell-off-the-pace-in-china/",
+              "published_at": "2026-12-27T02:00:31+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_063d7b60b6af4573_6",
+          "category": "business_market",
+          "title": "央行升息半碼並鬆綁房貸管制，業者估2027年預售屋價穩量增",
+          "original_title": "房貸鬆綁仍難貸？專家估 2027 年預售「價盤量增」，買方恐遇資金排擠",
+          "published_at": "2026-12-27T05:00:04+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "央行第四季理監事會宣布升息半碼，同時取消第二戶購屋貸款成數上限，並提高第三戶以上購屋貸款成數上限。",
+            "高價住宅門檻調高1,000萬元，高價住宅與建商餘屋貸款成數上限均由三成提高至四成；若鑑價不變且銀行核貸達上限，建商餘屋融資額度最多可較原上限增加約33.3%。",
+            "信義代銷預估，管制鬆綁有助於帶動遞延買盤回流，2027年預售屋市場可望呈現價格盤整、交易量增加；但若銀行可貸資金未同步增加，一般買方仍可能面臨資金排擠，房價也可能比交易量更早獲得支撐。"
+          ],
+          "why_it_matters": "放寬貸款成數不等於銀行會增加放款，建商與買方取得資金的速度差異，將影響房價與交易量的復甦步調。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/27/experts-forecast-higher-presale-home-prices-and-sales-next-year/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/27/experts-forecast-higher-presale-home-prices-and-sales-next-year/",
+              "published_at": "2026-12-27T05:00:04+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_25a1f441130e7498_45",
+          "category": "business_market",
+          "title": "AI 基礎建設兩則消息：軟銀傳暫緩 SB Energy 上市，SpaceX 晶片採購金額未獲證實",
+          "original_title": "【科技早餐】SpaceX 傳砸 2,500 億美元買 NVIDIA 晶片！荷蘭成全球首個禁售 Meta 智慧眼鏡國家",
+          "published_at": "2026-12-27T21:30:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 7.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "《彭博》引述知情人士報導，軟銀傳暫緩旗下 SB Energy 的上市計畫，為其在美國俄亥俄州的資料中心計畫增添籌資變數；SB Energy 表示，首階段設施仍預計於 2028 年啟用。",
+            "報導指 OpenAI 已簽署總值 4,300 億美元、為期 20 年的租賃合約，NVIDIA 提供最高 1,050 億美元的信用擔保，但計畫仍取決於 SB Energy 能否籌足資金並完成建設。",
+            "《紐約時報》另引述消息人士指出，SpaceX 於 2027 年採購 NVIDIA 晶片的金額可能高達 2,500 億美元；SpaceX 與 NVIDIA 均未證實該金額。"
+          ],
+          "why_it_matters": "資料中心籌資能否到位、潛在晶片採購能否轉為實際訂單，將影響大型 AI 基礎建設的落地速度與晶片需求預期。",
+          "divergent_views": null,
+          "primary_url": "https://techorange.com/2026/12/28/spacex-nvidia-chip-purchases-meta-smart-glasses-ban/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "summary_only",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/28/spacex-nvidia-chip-purchases-meta-smart-glasses-ban/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-27T21:30:00+00:00",
+              "content_quality": "summary_only"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_6fd091ea62f062e5_43",
+          "category": "business_market",
+          "title": "中印勞工以頭戴攝影機採集機器人訓練資料，京東擬動員逾10萬名員工",
+          "original_title": "「被蒸餾」有錢拿！成千上萬人頭戴攝影機，訓練機器人幹活",
+          "published_at": "2026-12-27T06:00:05+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.8,
+          "is_top_story": false,
+          "summary_bullets": [
+            "中國與印度已有勞工在商品上架、廢塑膠分揀等工作中，使用頭戴式攝影機或穿戴式感測器，將第一人稱影像和手部動作轉為機器人訓練資料。",
+            "據中國信通院等機構的不完全統計，截至2026年6月底，中國已啟用逾70家資料採集中心；中國人社部同年9月將具身智慧機器人資料採集員列為新工種。",
+            "京東宣布計畫動員逾10萬名員工，並招募最多50萬名外部人員參與採集；報導也指出，若在家中錄製，可能一併拍到家人活動或錄下私人談話。"
+          ],
+          "why_it_matters": "付費採集真實工作場景的資料，可為機器人提供更多訓練示範，但規模擴大後，如何取得被錄者同意並保護隱私也將更重要。",
+          "divergent_views": null,
+          "primary_url": "https://infosecu.technews.tw/2026/12/27/thousands-of-india-workers-are-helping-ai-firms-train-robots-to-replace-them/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://infosecu.technews.tw/2026/12/27/thousands-of-india-workers-are-helping-ai-firms-train-robots-to-replace-them/",
+              "published_at": "2026-12-27T06:00:05+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_ddf5e00a93e72e02_5",
+          "category": "business_market",
+          "title": "和泰車擬於2027年首季調漲國產熱銷車款約2%，台灣進口車市占領先差距擴大",
+          "original_title": "2027 台灣車市迎疫後最大漲價潮，進口車市占過半、國產車廠面臨生存淘汰賽",
+          "published_at": "2026-12-27T01:00:11+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "豐田總代理和泰汽車表示，計畫於2027年第一季調漲國產車售價，熱銷車款平均漲幅約2%；其他國產車廠也表達跟進意願，但尚未公布具體方案。",
+            "2026年前11個月，台灣新車掛牌約37.65萬輛，年增2.5%，但國產車銷量下滑，進口車市占領先幅度由前一年的不到1個百分點擴大至4.2個百分點。",
+            "報導引述研究指出，台灣超過三分之二的國產乘用車車型，銷量低於業界評估導入在地生產的經濟規模門檻。"
+          ],
+          "why_it_matters": "在進口車市占已過半、許多國產車款銷量不足的情況下，漲價能否轉嫁成本而不進一步壓低銷量，將影響車廠是否繼續在台生產新車款。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/27/two-major-warning-signs-for-taiwan-auto-market/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/27/two-major-warning-signs-for-taiwan-auto-market/",
+              "published_at": "2026-12-27T01:00:11+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_84ed5ae7a3a8e1c3_20",
+          "category": "business_market",
+          "title": "皮尤調查：美國民眾對 AI 的疑慮升高，72% 認為發展太快",
+          "original_title": "美國民眾對 AI 態度轉冷，調查：30 歲以下成反彈主力，逾七成批發展過快",
+          "published_at": "2026-12-27T05:30:54+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "皮尤研究中心於 2026 年 10 月訪問 5,273 名美國成年人。45% 預期 AI 未來 20 年將對社會造成負面影響，36% 預期個人生活會受到負面影響，兩項比例均較同年 2 月增加 5 個百分點。",
+            "18 至 29 歲受訪者中，74% 認為 AI 會對環境造成負面影響，高於 2024 年的 27%；同年 8 月的另一項調查顯示，73% 的 30 歲以下成年人預期 AI 將減少美國的工作機會。",
+            "72% 的受訪者認為 AI 發展太快，高於同年 2 月的 63%；62% 擔心政府監管不足，19% 擔心監管過度。",
+            "使用率與疑慮同步上升：皮尤同年 6 月的調查顯示，49% 的美國成年人用過 AI 聊天機器人，高於 2024 年的 33%。"
+          ],
+          "why_it_matters": "AI 使用率上升並未消除民眾疑慮，科技業若要擴大部署，仍須回應公眾對環境影響、就業與監管的關切。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/us-ai-perception-negative-youth-environment-jobs/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/us-ai-perception-negative-youth-environment-jobs/",
+              "published_at": "2026-12-27T05:30:54+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_382784c33e0d28bf_24",
+          "category": "business_market",
+          "title": "Fermion Research 將 264 億參數 AI 模型壓縮至 4.8 GB，可在 16 GB M5 MacBook Air 本機執行",
+          "original_title": "264 億參數 AI 模型壓縮到 4.8GB，MacBook Air 也能跑",
+          "published_at": "2026-12-27T05:00:45+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Fermion Research 以 Thinking Machines Lab 的 Inkling-2-Mini 為基礎推出 Neutrino-2，將模型權重從原始 16 位元版本的 52.14 GB 縮減至約 4.8 GB，降幅逾 90%。",
+            "據開發商測試，搭載 16 GB 記憶體的 M5 MacBook Air 每秒可生成 44.4 個詞元；加入約 131 MB 的輔助模型進行投機解碼後，最高達每秒 102.1 個詞元。",
+            "開發商公布的九項基準測試顯示，Neutrino-2 平均保留官方版本 98.8% 的準確度，但在 GPQA-Diamond 科學知識測試的準確率由 85.6% 降至 78.8%。",
+            "開發商在逾 1.1 萬項測試中未觀察到重複生成內容，但部分早期使用者回報，模型執行 AI 代理任務時可能反覆執行相同指令。"
+          ],
+          "why_it_matters": "模型壓縮與推論最佳化有望讓更多既有消費裝置在不升級記憶體的情況下執行較大型的 AI 模型，但專業任務的準確度與代理工作流程的穩定性仍待驗證。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/llm-zip/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/llm-zip/",
+              "published_at": "2026-12-27T05:00:45+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_f368a171e961c2c7_19",
+          "category": "business_market",
+          "title": "OpenAI 招募硬體零售人才，規劃首款 AI 裝置的自有體驗空間與第三方通路",
+          "original_title": "AI 硬體尚未亮相，OpenAI 已著手布局實體零售",
+          "published_at": "2026-12-27T02:51:17+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "OpenAI 在舊金山招募硬體通路主管與硬體視覺陳列專員，職責涵蓋自有產品體驗空間、第三方零售合作、產品展示及售後支援。",
+            "OpenAI 與蘋果前設計長 Jony Ive 合作開發的首款 AI 裝置尚未公布外觀、功能或售價；據報導引述的法院文件，裝置預計不早於 2027 年 2 月底出貨。",
+            "徵才資訊顯示 OpenAI 正評估自有體驗空間與第三方通路並行的做法，但尚未宣布是否開設直營門市。"
+          ],
+          "why_it_matters": "自有裝置有望讓 OpenAI 建立不依賴既有手機與電腦平台的 AI 服務入口，但也將考驗其管理供應鏈、庫存與售後服務的能力。",
+          "divergent_views": null,
+          "primary_url": "https://ccc.technews.tw/2026/12/27/openai-retail-store/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://ccc.technews.tw/2026/12/27/openai-retail-store/",
+              "published_at": "2026-12-27T02:51:17+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_b8a6cfb784a7f2e1_35",
+          "category": "business_market",
+          "title": "IEEE GLOBECOM 2026 聚焦 AI 原生 6G 與雲端核心網路，探討低功耗全像天線",
+          "original_title": "揭曉下世代通訊藍圖！IEEE GLOBECOM 2026 鎖定 AI 原生 6G 與雲端核心服務",
+          "published_at": "2026-12-27T23:00:42+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "IEEE 通訊學會於 2026 年 12 月 7 至 11 日在澳門舉辦 GLOBECOM，討論 AI 原生 6G 無線介面、雲端核心網路與語意通訊；電信營運商關注互通性、能源效率與可靠度。",
+            "會議探討以可重構全像表面（RHS）取代傳統相位陣列，透過整合式饋源與超材料輻射單元減少移相器與饋線，有望降低 6 至 8 GHz 超大規模天線陣列的功耗與成本，但寬頻波束偏移仍是工程挑戰。",
+            "報導指出，6G 標準預計於 2029 年 3 月凍結；在此之前，光傳輸網路架構與通訊、運算資源的節能調度仍有待規格制定與驗證。"
+          ],
+          "why_it_matters": "6G 能否大規模商用，不只取決於 AI 帶來的效能提升，也取決於天線與網路架構能否在符合互通性與可靠度要求的同時控制耗電和部署成本。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/28/ieee-globecom-2026-ai-native-6g-cloud-services/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/28/ieee-globecom-2026-ai-native-6g-cloud-services/",
+              "published_at": "2026-12-27T23:00:42+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_3b0a18b36dd871fb_57",
+          "category": "business_market",
+          "title": "復旦大學研發可吞服「麵條電池」，利用胃腸液為植入式裝置供電",
+          "original_title": "像吃麵一樣幫體內裝置充電，復旦大學研發可吞服「麵條電池」",
+          "published_at": "2026-12-27T02:30:18+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "復旦大學團隊在《科學》發表可吞服的柔性電池 B-noodle。電池以鋅與金構成，利用胃腸液作為電解質，並透過磁力與目標裝置對接供電。",
+            "研究團隊指出，單條約 5 公分長的電池可提供約 11 毫瓦時電量，相當於部分心律調節器及胃部、神經刺激器單日用電量的約 18 倍。",
+            "團隊已在大鼠與豬隻進行供電測試，未觀察到明顯不良反應；但現階段測試僅約 30 天，且鋅用量接近人體每日安全攝取上限，長期反覆吞服的安全性仍待驗證。"
+          ],
+          "why_it_matters": "若能證實長期供電的可靠性與安全性，這項技術有望降低部分植入式醫療裝置因更換電池而需再次手術的頻率。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/edible-battery-noodles-used-to-power-implants/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/edible-battery-noodles-used-to-power-implants/",
+              "published_at": "2026-12-27T02:30:18+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_90de2e43b3f686bf_55",
+          "category": "business_market",
+          "title": "Nike 發表新版 Tuned Air 氣墊製造平台，原型開發最快從三週縮至三天",
+          "original_title": "開發時間從三週到三天，Nike 如何用數位列印加快氣墊鞋的研發速度？",
+          "published_at": "2026-12-27T22:01:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Nike 發表以數位列印與選擇性貼合打造的新版 Tuned Air 氣墊製造平台。Tuned Air 名稱曾用於 1998 年推出的 Air Max Plus，此次更新的重點是製程。",
+            "專利油墨會阻止噴印區域貼合，讓工程師能調整氣墊內部結構，針對不同鞋底區域調校緩震與回彈。",
+            "據 Nike 公布，其先進產品創造中心的新款 Air 氣墊平均開發時間縮短 70%，原本需三週製作的原型最快可在三天內完成。Nike 計畫於 2027 年底率先將新平台導入跑鞋，再擴及其他運動及休閒鞋款。"
+          ],
+          "why_it_matters": "縮短原型製作時間可讓 Nike 在同一開發週期內測試更多設計，並為不同運動需求更快調校鞋底性能。",
+          "divergent_views": null,
+          "primary_url": "https://techorange.com/2026/12/28/nike-digital-print/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+          "primary_content_quality": "summary_only",
+          "sources": [
+            {
+              "name": "TechOrange 科技報橘",
+              "url": "https://techorange.com/2026/12/28/nike-digital-print/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+              "published_at": "2026-12-27T22:01:00+00:00",
+              "content_quality": "summary_only"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_734656ed109c082e_4",
+          "category": "business_market",
+          "title": "巨大加速新品上市應對庫存壓力，自有品牌電動自行車營收前三季年增約12%",
+          "original_title": "「一定要站在直升機的視角」：劉素娟掌舵巨大兩年，如何挺過庫存與暫扣令雙重危機",
+          "published_at": "2026-12-27T23:30:44+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "巨大執行長劉素娟回顧上任近兩年面對的庫存壓力與美國暫扣令，並說明公司如何以旺季前集中推出新品刺激需求，避免過度依賴折扣清庫存而傷害品牌與毛利。",
+            "巨大讓傳統與電動自行車研發團隊共享技術與人才，並將零組件與車架改為同步開發，使開發週期從一年半至兩年縮短到一年半內；2026年上半年推出53項新品，創歷史新高。",
+            "2026年前三季，巨大自有品牌電動自行車營收年增約12%，是同期每股稅後純益達新台幣1.96元、超越2025年全年水準的重要動能。"
+          ],
+          "why_it_matters": "巨大的新品策略能否持續改善庫存與獲利，取決於縮短開發週期後，能否在旺季前推出符合需求的產品，並維持高毛利電動自行車的成長。",
+          "divergent_views": null,
+          "primary_url": "https://finance.technews.tw/2026/12/28/giant-inventory-us-detention-crisis-liu-su-juan-exclusive-interview/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://finance.technews.tw/2026/12/28/giant-inventory-us-detention-crisis-liu-su-juan-exclusive-interview/",
+              "published_at": "2026-12-27T23:30:44+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_9dc984a2f9cc3d75_53",
+          "category": "business_market",
+          "title": "人型機器人如何學走路？UCLA 教授比較物理模型與資料驅動方法的取捨",
+          "original_title": "教人型機器人走路該靠物理還是資料？UCLA 教授：兩派各有價值",
+          "published_at": "2026-12-27T06:30:31+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "加州大學洛杉磯分校教授 Dennis Hong 指出，人型機器人步態控制主要有兩條研究路線：由工程師建立物理模型，或利用大量資料訓練神經網路。",
+            "物理模型較容易追查跌倒原因並因應硬體變更，但開發進展可能較慢；資料驅動方法可透過模擬反覆訓練，卻較難解釋失敗原因，變更腿長等硬體設計也可能需要重新訓練。",
+            "Hong 觀察到，投資與市場關注目前偏向資料驅動路線，但他認為兩種方法各有價值，物理模型累積的工程知識也可用於義肢設計。"
+          ],
+          "why_it_matters": "步態控制方法的選擇不只影響開發速度，也會左右硬體改版成本與故障排查能力，而後者對人型機器人部署於安全攸關場景尤其重要。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/the-fight-over-how-to-teach-a-robot-to-walk/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/the-fight-over-how-to-teach-a-robot-to-walk/",
+              "published_at": "2026-12-27T06:30:31+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_e76b144b84e7cab7_10",
+          "category": "business_market",
+          "title": "新創加速器 HF0 從台灣試辦起步，在舊金山推行 12 週小班住宿計畫",
+          "original_title": "從台灣實驗起步的矽谷傳奇！給 100 萬美元、包辦食宿，加速器 HF0 只要你做一件事：保護心流",
+          "published_at": "2026-12-27T03:00:31+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "疫情期間美國實體活動受限，HF0 先在台灣試辦，後在舊金山推行全職住宿計畫，每年招收三梯次、每梯次約 10 組團隊。",
+            "HF0 提供食宿，減少密集課程與社交活動，讓創辦人把時間集中在產品開發與銷售；相較於 Y Combinator 的大規模招募，HF0 採取小班制。",
+            "據 HF0 共同創辦人透露，2025 年冬季梯次有 4 組團隊在成果發表日前達到逾 300 萬美元的年度經常性收入；報導未提供獨立驗證，也無法據此判定成長是由加速器帶動。"
+          ],
+          "why_it_matters": "HF0 提供大型加速器之外的小班住宿選項，但這種模式能否持續帶動新創成長，仍需更多跨梯次的可比較資料。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/hf0-silicon-valley-accelerator-mansion-flow-retreat/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/hf0-silicon-valley-accelerator-mansion-flow-retreat/",
+              "published_at": "2026-12-27T03:00:31+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_bc0d724a47ea4878_12",
+          "category": "business_market",
+          "title": "Juno 發表慢性病穿戴裝置 Juno Band，可用語音記錄症狀",
+          "original_title": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
+          "published_at": "2026-12-27T08:30:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "AI 健康助理 Juno 於 2026 年 12 月 22 日發表腕戴裝置 Juno Band 並開放預購，主打讓慢性病患者直接對著手腕口述症狀，而非追蹤步數或運動表現。",
+            "Juno 表示，系統會將症狀紀錄與心率、心率變異度、睡眠及氣壓等資料比對，找出可與醫師討論的變化規律；報導未提供臨床驗證結果。",
+            "Juno 既有手機應用程式支援語音與文字記錄，可串接 Apple Health、Fitbit 等 20 多個健康平台；共同創辦人稱 Juno 已服務 50 萬名使用者。"
+          ],
+          "why_it_matters": "Juno Band 將腕戴裝置的用途從健身追蹤擴展到慢性病日常紀錄，能否改善照護仍有待臨床驗證。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/an-oxford-genomic-medicine-grad-couldnt-figure-out-his-own-disabling-illness-so-he-built-the-wearable-he-needed/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/an-oxford-genomic-medicine-grad-couldnt-figure-out-his-own-disabling-illness-so-he-built-the-wearable-he-needed/",
+              "published_at": "2026-12-27T08:30:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_df4ec89c8b79c0c6_11",
+          "category": "business_market",
+          "title": "滑鐵盧大學研究：AI 寫作助手的語氣會延伸至使用者自行撰寫的段落",
+          "original_title": "AI 寫作助手悄悄改變措辭，也牽動使用者心中的社交距離",
+          "published_at": "2026-12-27T01:30:47+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "研究讓 52 名參與者在模擬情境下各撰寫三封職場請求信：一封不使用 AI，另外兩封分別搭配正式與友善風格的 AI 助手。",
+            "參與者在未受 AI 協助的段落也延續了助手的語氣：搭配正式助手時較常使用職稱，搭配友善助手時則較常直呼名字或加入寒暄。",
+            "使用正式助手時，參與者感受到的社交距離比使用友善助手時更遠，差異達統計顯著；但兩種條件相較於各自的初始感受皆無顯著變化，研究也未驗證長期影響。"
+          ],
+          "why_it_matters": "研究顯示，AI 助手的預設語氣不只影響建議文字，也可能改變使用者自行表達的方式，因此語氣控制值得納入職場寫作工具的設計。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/ai-could-be-influencing-our-relationships-one-email-at-a-time/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/ai-could-be-influencing-our-relationships-one-email-at-a-time/",
+              "published_at": "2026-12-27T01:30:47+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_caa602eacb306d84_30",
+          "category": "business_market",
+          "title": "微軟與蘋果日本子公司取得日本氣象預報許可，補正先前未獲許可的情況",
+          "original_title": "iPhone 天氣預報在日本竟涉無照經營？",
+          "published_at": "2026-12-27T03:32:25+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "日本氣象廳指出，微軟與蘋果先前在日本提供的氣象預報服務涉及未經許可的業務。微軟與蘋果旗下日本法人 iTunes 均於 12 月 24 日取得許可，微軟成為首家取得該許可的外國法人。",
+            "依日本《氣象業務法》，自行產出並發布氣象預報須事先取得許可，原樣轉載日本氣象廳或持照業者的預報則不必另行申請。蘋果自 2022 年起推出自有預報服務 Apple Weather，但何時開始在日本提供未獲許可的自有預報仍不清楚。",
+            "日本修法強化對海外預報業者的監管，要求申請業者指定日本境內代表人或代理人，並授權氣象廳公開未獲許可的業者與相關 App 名稱。"
+          ],
+          "why_it_matters": "對在日本提供天氣功能的科技公司而言，原樣轉載與自行產製預報適用不同規定，改用自有預報服務前須確認是否已取得許可。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/iphone-apple-weather-japan/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/iphone-apple-weather-japan/",
+              "published_at": "2026-12-27T03:32:25+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_bb2564c0e040d2cc_52",
+          "category": "business_market",
+          "title": "康乃爾小型實驗：頸部電刺激迷走神經使零食攝取量減少9.6%",
+          "original_title": "康乃爾團隊以頸部電流刺激迷走神經，受試者進食量減少近一成",
+          "published_at": "2026-12-27T00:30:12+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 4.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "康乃爾科技校區在24名受試者邊看影片、邊吃零食的受控情境中，比較頸部非侵入式電刺激與肩部對照刺激。頸部刺激時，零食攝取量減少9.6%，進食速度降低23.6%，飽足感未下降。",
+            "團隊已開發名為 AppetiteCheck 的穿戴式原型，下一步是讓裝置在偵測到進食時自動啟動刺激，定位為藥物與行為療法的輔助手段。",
+            "研究未直接比較這項技術與 GLP-1 藥物的效果，也無法證明刺激在日常用餐時同樣有效，或能帶來長期減重效果。"
+          ],
+          "why_it_matters": "這項研究為非侵入式穿戴裝置輔助管理進食量提供初步證據，但實際用途仍取決於日常情境與長期研究能否驗證效果。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/scientists-discover-a-way-to-eat-less-without-medication-or-conscious-effort/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/scientists-discover-a-way-to-eat-less-without-medication-or-conscious-effort/",
+              "published_at": "2026-12-27T00:30:12+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_2eced333398a0b0c_15",
+          "category": "business_market",
+          "title": "TechCrunch 盤點 Startup Battlefield 200 入選的 38 家生技、製藥與健康新創",
+          "original_title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+          "published_at": "2026-12-27T15:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "TechCrunch 盤點旗下 Startup Battlefield 200 入選名單中的 38 家生技、製藥與健康新創；報導並非競賽得獎公告。",
+            "競賽從數千件申請中選出 200 家新創，其中 20 家登上主舞台角逐 10 萬美元獎金，其餘 180 家參加各自類別的提案競賽。",
+            "文章節錄提到，Apertum Neuroscience 正研發非侵入式中樞神經藥物遞送方法，BioTrillion 則使用手機自拍影片與 AI 估算生命徵象。"
+          ],
+          "why_it_matters": "入選名單提供觀察早期生技與健康科技產品方向的線索，但競賽入選不代表技術已獲臨床驗證或具備商業成效。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+              "published_at": "2026-12-27T15:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_78c6e1b0b91f2207_44",
+          "category": "business_market",
+          "title": "14人腦造影研究：背內側視丘可能協助大腦因應規則變動",
+          "original_title": "大腦深處的視丘，是掌握靈活應變的關鍵？",
+          "published_at": "2026-12-27T07:30:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "研究團隊以高解析度功能性磁振造影觀察 14 名健康成人，記錄他們在提示線索不明確、規則無預警變動時執行臉孔與場景分類任務的腦部活動。",
+            "在研究觀察的腦區中，背內側視丘是唯一同時呈現兩類訊號的區域：一類反映目前採用的規則，另一類反映何時可能需要放棄該規則。計算分析顯示，視丘可能藉由少數關鍵資訊協助前額葉皮質調整活動。",
+            "研究未納入思覺失調症患者，也未測試療法，因此無法確認這些發現是否適用於患者或可用於治療。"
+          ],
+          "why_it_matters": "研究指出視丘可能不只是訊號中繼站，也參與大腦因應規則變動的過程，為後續驗證認知彈性的神經機制提供線索。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/a-tiny-structure-deep-in-the-brain-may-be-key-to-intelligent-flexible-behavior/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/a-tiny-structure-deep-in-the-brain-may-be-key-to-intelligent-flexible-behavior/",
+              "published_at": "2026-12-27T07:30:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_62526119f7fe3a94_47",
+          "category": "business_market",
+          "title": "3D 模擬：陽光直射裸露孕腹時，子宮內亮度可接近月光",
+          "original_title": "人類子宮並非漆黑一片，研究：胎兒所處環境其實亮如「月光」",
+          "published_at": "2026-12-27T07:00:50+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "紐西蘭懷卡托大學團隊建立包含皮膚、脂肪、肌肉、子宮壁與羊水的 3D 模型，以蒙地卡羅法追蹤 10 億個可見光光子，估算陽光穿透母體組織後的亮度。",
+            "模擬顯示，正午陽光直射裸露腹部時，胎兒所在深度的亮度約相當於弦月至滿月照亮的夜晚，且透入的光幾乎都是紅光；隔著約 1 毫米厚的衣物，亮度則下降約 99.87%。",
+            "研究並未直接量測子宮內亮度，模型也未納入胎兒眼瞼狀態與視網膜敏感度，因此無法判定胎兒是否看得見這些光，或微光是否影響發育。"
+          ],
+          "why_it_matters": "這項研究提供了估算胎兒在不同外部光照條件下可能接觸多少光的方法，但尚不足以改變孕期照護建議。",
+          "divergent_views": null,
+          "primary_url": "https://technews.tw/2026/12/27/human-uterus-not-dark-as-we-think/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://technews.tw/2026/12/27/human-uterus-not-dark-as-we-think/",
+              "published_at": "2026-12-27T07:00:50+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_424909a8c4c4ccb3_50",
+          "category": "business_market",
+          "title": "TechCrunch 盤點 Startup Battlefield 200 入選團隊，聚焦消費科技、教育科技與社會影響力",
+          "original_title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+          "published_at": "2026-12-27T16:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "TechCrunch 的 Startup Battlefield 每年吸引數千組團隊申請，選出 200 組入圍，其中 20 組登上主舞台角逐冠軍與 10 萬美元獎金，其餘 180 組參加各類別的簡報競賽。",
+            "文章標題指出共盤點 21 家新創，但提供的節錄僅涵蓋部分團隊，包括用 AI 分析膚況的 Biuty.ai、開發可程式化吉他效果器的 Chaos Audio，以及透過薄型配件讓既有手錶具備健身追蹤功能的 Hiyd AI。"
+          ],
+          "why_it_matters": "這份名單提供觀察早期新創產品方向的窗口，例如用 AI 提供個人化建議，或透過配件為既有裝置增加功能。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+              "published_at": "2026-12-27T16:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_6af2ed1d76fa64ad_33",
+          "category": "business_market",
+          "title": "Theranos 創辦人伊莉莎白・霍姆斯更換律師團，持續尋求撤銷詐欺定罪",
+          "original_title": "Elizabeth Holmes has a new legal team",
+          "published_at": "2026-12-27T20:46:37+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 3.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "長期代理霍姆斯的 Williams & Connolly 律師事務所已提交退出代理的文件，未說明原因；Kasowitz 律師事務所將接手定罪後的法律程序。",
+            "霍姆斯於 2022 年因詐欺投資人遭判有罪，判處約 11 年徒刑，目前正尋求撤銷定罪。",
+            "據報導，檢方先前稱已遺失的資料於 1 月在一個 Box.com 帳戶中被發現。霍姆斯的新任律師指控政府隱匿關鍵證據，但報導未指出法院已就此作出認定。"
+          ],
+          "why_it_matters": "後續焦點在於法院是否認定重新發現的資料足以影響原定罪，而非律師團更換本身。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+              "published_at": "2026-12-27T20:46:37+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_5c0cbbd8c35fdb36_37",
+          "category": "business_market",
+          "title": "TechCrunch 推薦用微學習 App 取代無止境滑社群",
+          "original_title": "Tired of doomscrolling? Try these apps instead",
+          "published_at": "2026-12-27T22:00:00+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 2.3,
+          "is_top_story": false,
+          "summary_bullets": [
+            "TechCrunch 整理可用來取代長時間滑社群的應用程式，並引述一項調查指出，64% 的美國受訪者表示自己會無止境地滑看社群內容。",
+            "文中介紹的 Kinnu 將歷史、科學、科技與文學等主題拆成簡短的互動課程，搭配測驗與遊戲，並可在 iOS 和 Android 免費使用。"
+          ],
+          "why_it_matters": "這份指南為想減少滑社群時間的讀者提供了具體替代選項，但未揭示產品發布或市場變化。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+              "published_at": "2026-12-27T22:00:00+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "label": "資安",
+      "icon": "shield",
+      "items": [
+        {
+          "cluster_id": "cluster_55e8e34014c12ff4_3",
+          "category": "security",
+          "title": "Android 與 iOS／iPadOS 公開漏洞數差距縮小，修補速度成行動資安關鍵",
+          "original_title": "AI 加速挖漏洞，iOS 還比 Android 安全嗎？",
+          "published_at": "2026-12-27T01:45:23+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.7,
+          "is_top_story": false,
+          "summary_bullets": [
+            "據 Stingrai 彙整美國國家漏洞資料庫的統計，截至 2026 年 12 月 4 日，Android 公開漏洞達 755 個，iOS 與 iPadOS 合計 682 個，差距由 2024 年的 418 個縮小至 73 個。",
+            "公開漏洞增加可能反映 AI 等工具提升偵測能力；不同資料庫的統計口徑也有差異，不能僅憑漏洞數量判定哪個平台更安全。",
+            "據《WIRED》報導，蘋果已將部分安全修補與作業系統版本更新分開發布；Android 的修補部署則涉及手機品牌、晶片供應商與電信業者，如何讓不同裝置及時收到更新仍是挑戰。"
+          ],
+          "why_it_matters": "當漏洞發現速度加快，評估行動平台的安全性不能只看公開漏洞數，更應看漏洞嚴重程度、業者修補速度，以及更新能否及時覆蓋使用者裝置。",
+          "divergent_views": null,
+          "primary_url": "https://infosecu.technews.tw/2026/12/27/ai-security-vulnerability-ios-android/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "科技新報 TechNews",
+              "url": "https://infosecu.technews.tw/2026/12/27/ai-security-vulnerability-ios-android/",
+              "published_at": "2026-12-27T01:45:23+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_75e3ae8427ecf81c_21",
+          "category": "security",
+          "title": "BT 下載網站 EZTV 遭入侵，抽測 500 個種子有 498 個遭竄改",
+          "original_title": "Popular torrent site EZTV hijacked with Windows malware",
+          "published_at": "2026-12-27T16:21:19+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 6.4,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Tom's Hardware 報導，EZTV 的磁力連結遭大規模竄改，將使用者導向偽裝成影集下載的 ZIP 壓縮檔，內含惡意 Windows 執行檔。",
+            "惡意執行檔啟動後會從遠端伺服器下載並執行另一個檔案，其用途尚未確認。遭竄改的種子後來改用與原本內容相符的劇名和集數，讓使用者更難從名稱辨識異常。",
+            "TorrentFreak 抽測 500 個種子，發現其中 498 個遭竄改，部分鏡像站也受影響。EZTV 在報導刊出時仍未恢復，是否與近期其他盜版網站遇襲事件有關尚不清楚。"
+          ],
+          "why_it_matters": "遭竄改的連結沿用正確的劇名與集數，且影響範圍延伸至鏡像站，使 Windows 使用者即使換站下載，也可能誤執行惡意程式。",
+          "divergent_views": null,
+          "primary_url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+              "published_at": "2026-12-27T16:21:19+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        },
+        {
+          "cluster_id": "cluster_5e9a2500c721a848_48",
+          "category": "security",
+          "title": "Vodafone 證實遭網路攻擊，未經授權者存取部分資料，影響不到 2.5 萬名客戶",
+          "original_title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+          "published_at": "2026-12-27T17:18:49+00:00",
+          "freshness_status": "fresh",
+          "importance_score": 5.6,
+          "is_top_story": false,
+          "summary_bullets": [
+            "Vodafone 表示，12 月 22 日發生的網路攻擊使未經授權的第三方存取部分客戶的有限資料，受影響客戶不到 2.5 萬名。",
+            "Vodafone 已直接通知受影響客戶，說明可能遭存取的資料及可採取的自我防護措施，並通報執法及監管機關。",
+            "Vodafone 表示，事發後未再偵測到可疑活動；報導未交代遭存取的具體資料類型。"
+          ],
+          "why_it_matters": "Vodafone 是英國主要電信業者，後續揭露的資料類型將影響客戶對個資風險的判斷。",
+          "divergent_views": null,
+          "primary_url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+          "primary_content_quality": "extracted",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+              "published_at": "2026-12-27T17:18:49+00:00",
+              "content_quality": "extracted"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "deep_reads": [
+    {
+      "id": "8e368d1b2be30f73",
+      "title": "Morpho UV desktop 3D printer review: Bigger, vibrant prints with less odor",
+      "source_name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
+      "published_at": "2026-12-26T16:00:00+00:00",
+      "char_count": 15427,
+      "content_quality": "extracted",
+      "why_read": "聚焦於 semiconductor_hardware 領域長篇深析，Morpho enters the UV texture printing arena with a champion.。"
+    },
+    {
+      "id": "2fcb514787470ca1",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "source_name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "published_at": "2026-12-27T15:00:00+00:00",
+      "char_count": 12084,
+      "content_quality": "extracted",
+      "why_read": "聚焦於 business_market 領域長篇深析，Every year, TechCrunch's Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the b。"
+    },
+    {
+      "id": "2a5515a902b86c9f",
+      "title": "Acer Nitro XZ340CKR 34-inch WUHD dual-mode gaming monitor review: Extra-fine pixel density with speedy performance",
+      "source_name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/acer-nitro-xz340ckr-34-inch-wuhd-dual-mode-gaming-monitor-review",
+      "published_at": "2026-12-27T16:00:00+00:00",
+      "char_count": 12397,
+      "content_quality": "extracted",
+      "why_read": "聚焦於 semiconductor_hardware 領域長篇深析，Acer's 34-inch Ultra-wide Nitro XZ340CKR is a 5120 x 2160 pixel VA panel that runs at 180 Hz. It can also do 360 Hz at 2。"
+    },
+    {
+      "id": "efdd5b455868ebf7",
+      "title": "US bill would require identity checks to download certain AI models",
+      "source_name": "HN: AI",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "published_at": "2026-12-26T23:38:35+00:00",
+      "char_count": 11570,
+      "content_quality": "extracted",
+      "why_read": "聚焦於 ai_research 領域長篇深析，Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models。"
+    }
+  ],
+  "quality": {
+    "source_count": 7,
+    "duplicate_candidates": 0,
+    "stale_candidates": 0,
+    "total_articles": 112,
+    "total_topics": 60,
+    "quality_breakdown": {
+      "full_feed": 0,
+      "extracted": 60,
+      "summary_only": 3,
+      "metadata_only": 0
+    }
+  }
+}
