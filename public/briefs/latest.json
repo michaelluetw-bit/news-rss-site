@@ -1,146 +1,179 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "editions": [
     {
-      "label": "2026-12-28",
+      "label": "2026-12-29",
       "publication": "科技日報",
       "url": "./"
     },
     {
-      "label": "12/27 20:10 ～ 12/28 08:10",
+      "label": "2026-12-28 晚報",
+      "publication": "科技晚報",
+      "url": "./"
+    },
+    {
+      "label": "12/28 20:10 ～ 12/29 08:10",
       "publication": "台股雷達早報",
-      "url": "https://tw-radar-site.pages.dev/e/2026-12-28-0810.html"
+      "url": "https://tw-radar-site.pages.dev/e/2026-12-29-0810.html"
     }
   ],
-  "generated_at": "2026-12-28T00:50:23.009631+00:00",
-  "lead": "台股量縮收復三萬八千點，但期指夜盤回吐；封關週除了看電子權值股能否帶量續攻，也要留意美國對中晶片管制的執行細節。",
+  "generated_at": "2026-12-29T00:50:22.689869+00:00",
+  "lead": "美國對中晶片出口新規預計元旦前後成法，台股跌破３萬８後，費半與台指期夜盤雙雙翻紅，今早先看半導體與ＡＩ權值股能否延續回穩。",
   "model": "gpt-6.2-sol",
-  "notes": [
-    "昨晚沒有科技晚報，這份總結只合併科技日報與台股雷達早報。"
-  ],
+  "notes": [],
   "points": [
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "美國國會通過對中晶片出口管制法案，川普據報私下警告台海衝突風險",
-          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+          "title": "川普稱不簽署也不否決對中晶片出口管制法案，報導指法案將於元旦成法",
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
+        },
+        {
+          "publication": "科技日報",
+          "title": "美國國會通過先進 AI 晶片出口管制法案，紐時估美對中技術領先可能再增逾兩個月",
+          "url": "https://technews.tw/2026/12/28/chip-control-act-nyt-us-china-tech-gap-expand/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "美國國會通過晶片出口管制法案待簽署，紐時估對中 AI 領先優勢或再拉長逾兩個月",
+          "url": "https://technews.tw/2026/12/28/chip-control-act-nyt-us-china-tech-gap-expand/"
         },
         {
           "publication": "台股雷達早報",
-          "title": "川普改口不簽，AI晶片管制仍將自動成法",
-          "url": "https://tw.news.yahoo.com/%E7%BE%8E%E9%80%9A%E9%81%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E8%BC%9D%E9%81%94%E8%B7%8C%E9%80%BE4-5-%E5%88%86%E6%9E%90%E5%B8%AB%E9%BB%9E2%E5%84%AA%E5%8B%A2-%E7%9C%8B%E5%A5%BD%E6%98%8E%E5%B9%B4%E6%BC%B265-130917048.html"
+          "title": "美國晶片管制法案預計1月2日成法，中國揚言反制",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5686286"
         }
       ],
-      "text": "美國國會已通過涵蓋先進晶片與半導體設備的對中出口管制法案；川普即使不簽，只要未在年底前否決，法案仍會成為法律。後續管制如何執行、北京如何反制，將牽動台積電、ＡＩ伺服器與半導體設備鏈的訂單預期。川普據報私下提出的台海警告，是他的說法，並非經證實的風險評估。",
-      "title": "美國對中晶片管制，不簽仍可能成法"
+      "text": "美國國會已通過法案，川普表示不簽署也不否決；科技日報指元旦成法，台股雷達早報則指１月２日，日期仍待確認。新規將收緊高階ＡＩ晶片、製造設備與遠端存取限制，影響輝達高階 Blackwell；台股要看經東南亞出貨的審查是否拉長，以及中國揚言反制是否波及稀土與光通訊材料供應。",
+      "title": "美國對中晶片管制將入法"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "台股量縮收復3萬8，夜盤回吐299點",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%8F%E9%81%8E%E5%B9%B3%E5%AE%89%E5%A4%9C%E4%BD%86%E9%87%8F%E8%90%8E%E7%B8%AE-%E6%98%8E%E9%96%8B%E7%9B%A4%E5%89%8D3%E9%A2%A8%E9%9A%AA-140500271.html"
+          "title": "台股震盪逾千點失守3萬8，成交值今年次低",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%8C%E7%A0%B43%E8%90%AC8-%E9%83%AD%E5%93%B2%E6%A6%AE%E6%8B%89%E5%96%AE%E6%A7%93%E8%AB%8B%E7%BD%AA-%E6%9B%9D%E6%98%8E%E5%B9%B4%E7%AC%AC-%E5%AD%A3%E8%A1%8C%E6%83%85%E5%96%8A%E8%A9%B1-%E9%80%A2%E4%BD%8E%E5%B8%83%E5%B1%80-122100278.html"
+        },
+        {
+          "publication": "科技日報",
+          "title": "川普稱美軍攻擊哈瓦那港海軍造船廠，鎖定古巴無人機與飛彈計畫",
+          "url": "https://technews.tw/2026/12/28/trump-annouced-that-us-forces-had-stiked-cuban-military-targets/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "川普稱美軍打擊哈瓦那海軍造船廠，古巴無人機與飛彈庫存受損程度未明",
+          "url": "https://technews.tw/2026/12/28/trump-annouced-that-us-forces-had-stiked-cuban-military-targets/"
         },
         {
           "publication": "台股雷達早報",
-          "title": "外資連兩週回補，買盤聚焦金控",
-          "url": "https://tw.news.yahoo.com/%E9%80%B1-%E5%8F%B0%E8%82%A1%E9%99%B7%E9%A2%A8%E9%9A%AA-%E5%9C%8B%E5%AE%B6%E9%9A%8A%E8%B3%87%E9%87%91%E8%AD%B7%E8%88%AA10%E6%AA%94-160500169.html"
+          "title": "美襲古巴後古巴宣布斷交，費半與台指期夜盤先跌後漲",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5686265"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "外資連兩週買超台股，單週買超21.33億美元",
+          "url": "https://news.cnyes.com/news/id/6707010"
         }
       ],
-      "text": "美中貿易休兵延長半年，帶動權值電子與橡膠股走強，加權指數上漲７６９點，但成交量縮至５，７３２億元，台指期夜盤回吐２９９點。外資連兩週回補，上週買超約７０５億元，買盤集中在部分大型金控，但期貨仍有淨空單，不能據此認定外資全面轉多。",
-      "title": "台股站回三萬八，夜盤回吐"
+      "text": "晶片管制消息拖累半導體、ＰＣＢ與矽光子，台股震盪逾千點、成交值為今年次低，低檔買盤尚未擴及整體電子股。川普宣布美軍打擊古巴軍事設施，古巴宣布斷交；費半與台指期夜盤先跌後漲，台指期收漲６４４點。外資已連兩週買超台股，今早要看買盤能否繼續承接半導體與ＡＩ權值股。",
+      "title": "台股失守３萬８，夜盤翻紅"
+    },
+    {
+      "sources": [
+        {
+          "publication": "台股雷達早報",
+          "title": "晶圓代工傳漲價，先進製程5%至10%、成熟製程上看兩成",
+          "url": "https://money.udn.com/money/story/5612/9967294"
+        }
+      ],
+      "text": "市場傳出先進製程漲價５％至１０％，成熟製程漲幅上看兩成，目前仍待確認。若漲價落地，先進製程供不應求有望支撐台積電獲利；ＡＩ電源管理需求與客戶分散供應來源，也可能改善聯電、力積電的接單與毛利。",
+      "title": "晶圓代工傳漲價"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "美光單季營收達636億美元、股價盤後一度跌近8%，市場關注AI長約能否緩和記憶體景氣循環",
-          "url": "https://finance.technews.tw/2026/12/28/memory-profitability-micron-gross-margin-business-cycle-risk/"
-        },
-        {
-          "publication": "科技日報",
-          "title": "SK 海力士提前量產 8 層 32GB HBM4E，大規模出貨最快估在 2027 年下半年",
-          "url": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e/"
+          "title": "AI 基建舉債推升信用避險需求，甲骨文與多家科技企業 CDS 利差創新高",
+          "url": "https://finance.technews.tw/2026/12/28/ai-debt-insurance-cost-surges-to-record-level/"
         },
         {
           "publication": "台股雷達早報",
-          "title": "SK海力士率先量產HBM4E",
-          "url": "https://tw.stock.yahoo.com/news/sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E9%87%8F%E7%94%A232gb%E6%AC%A1%E4%B8%96%E4%BB%A3hbm4e-%E6%90%B6%E6%94%BB%E9%AB%98%E9%9A%8Eai%E6%99%B6%E7%89%87%E5%B8%82%E5%A0%B4-232852352.html"
+          "title": "AI企業信用避險成本攀升，市場盯資料中心融資",
+          "url": "https://tw.stock.yahoo.com/news/%E5%82%B5%E5%B8%82%E5%85%88%E5%96%8A%E6%80%95-%E8%BC%9D%E9%81%94-meta%E9%81%95%E7%B4%84%E4%BF%9D%E9%9A%9C%E5%89%B5%E6%96%B0%E9%AB%98-%E7%94%B2%E9%AA%A8%E6%96%87%E9%A6%96%E7%A0%B4420%E5%9F%BA%E9%BB%9E-%E8%BB%9F%E9%8A%80%E8%A1%9D%E4%B8%8A2009%E5%B9%B4%E4%BE%86%E6%9C%80%E9%AB%98-212002185.html"
         },
         {
           "publication": "台股雷達早報",
-          "title": "AI推升記憶體價格，消費電子成本承壓",
-          "url": "https://tw.stock.yahoo.com/news/ai%E6%90%B6%E8%B3%BC%E8%A8%98%E6%86%B6%E9%AB%94%E7%94%A2%E8%83%BD-%E6%B6%88%E8%B2%BB%E9%9B%BB%E5%AD%90%E6%BC%B2%E5%8B%A2%E9%9B%A3%E9%80%86%E8%BD%89-%E5%B9%B3%E6%9D%BF%E5%9B%9B%E5%B9%B4%E6%BC%B228-%E9%81%8A%E6%88%B2%E6%A9%9F%E4%B9%9F%E5%B0%87%E7%94%B1%E9%99%8D%E8%BD%89%E6%BC%B2-220006160.html"
+          "title": "泰國核准台達電集團加碼約132億元",
+          "url": "https://money.udn.com/money/story/5612/9967274"
         }
       ],
-      "text": "ＳＫ海力士提前啟動ＨＢＭ４Ｅ量產，但大規模出貨最快估在２０２７年下半年；客戶採用速度將牽動台積電先進封裝與台系測試鏈需求。美光次年高頻寬記憶體產能已全數售出，但主要記憶體廠同步擴產，仍可能壓抑後續報價。眼下漲價有利部分記憶體供應商，台系ＰＣ品牌與代工廠則要看能否轉嫁成本。",
-      "title": "ＡＩ推升記憶體需求，供應鏈有利有弊"
+      "text": "大型雲端業者舉債投入ＡＩ基建，甲骨文的信用違約避險成本創新高；若融資變貴使資料中心延後擴建，台灣伺服器、散熱與電源供應商的訂單也可能遞延。另一方面，泰國核准台達電集團加碼約１３２億元擴充ＡＩ相關產能，後續可觀察新增產能何時轉成出貨與營收。",
+      "title": "ＡＩ融資成本攀升，供應鏈盯擴建"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "AI 相關債務的違約保障成本升至歷史新高",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+          "title": "SK 海力士提前量產 8 層 32 GB HBM4E，可能領先三星數月",
+          "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
         },
-        {
-          "publication": "台股雷達早報",
-          "title": "華爾街轉看雲端巨頭，AI擴建仍卡電力與融資",
-          "url": "https://tw.stock.yahoo.com/news/bernstein-50%E5%A0%B4%E8%B7%AF%E6%BC%94%E6%8F%ADai%E7%94%A2%E6%A5%AD%E5%88%86%E6%AD%A7-%E4%BA%9E%E6%B4%B2%E6%8A%95%E8%B3%87%E4%BA%BA%E5%81%8F%E6%82%B2%E8%A7%80-%E9%9B%BB%E5%8A%9B%E8%88%87%E8%9E%8D%E8%B3%87%E6%88%90%E6%96%B0%E7%93%B6%E9%A0%B8-131002865.html"
-        }
-      ],
-      "text": "市場看好雲端大廠維持高支出，但軟銀旗下能源公司傳出暫緩上市，ＡＩ相關債務的違約保障成本也據報升至歷史新高，目前仍不清楚漲勢是否遍及整個產業。對台灣伺服器、散熱與電源廠而言，資料中心能否如期取得資金與電力，仍會左右出貨節奏。",
-      "title": "ＡＩ資料中心擴建仍看電力與融資"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "台積電德州2奈米大案，帆宣籌組第二支美國團隊",
-          "url": "https://money.udn.com/money/story/5710/9965026"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "台積電CoPoS封裝傳進入供應商測試",
-          "url": "https://ec.ltn.com.tw/article/breakingnews/5685304"
-        }
-      ],
-      "text": "台積電德州２奈米廠投資約２２６億美元，帆宣正籌組第二支美國團隊，後續可追蹤擴編何時轉為接單。台積電也傳出與供應商測試新封裝製程並洽談設備，能否由驗證轉為訂單，是先進封裝設備、材料與載板廠的觀察重點。",
-      "title": "台積電德州擴建與新封裝，後續看接單"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "Fed紀要將公布，市場押注1月再升息",
-          "url": "https://tw.stock.yahoo.com/news/%E6%9C%AC%E9%80%B1%E6%93%8D%E7%9B%A4%E7%AD%86%E8%A8%98-%E7%BE%8E%E5%9C%8B%E8%81%AF%E6%BA%96%E6%9C%83%E5%85%AC%E5%B8%83%E7%B4%80%E8%A6%81%E8%88%87%E4%BA%9E%E6%B4%B2%E7%B6%93%E6%BF%9F%E6%95%B8%E6%93%9A-135002445.html"
-        }
-      ],
-      "text": "市場押注聯準會１月再升息，接下來要看會議紀要是否顯示更多官員支持續升息。若美債殖利率與美元因此走高，可能壓抑台股高估值ＡＩ股，也可能影響外資配置。",
-      "title": "聯準會紀要將公布，高估值ＡＩ股留意利率"
-    },
-    {
-      "sources": [
         {
           "publication": "科技日報",
-          "title": "台灣綠電供應吃緊，蘋果與微軟提高供應商用電要求，出口商面臨接單風險",
-          "url": "https://technews.tw/2026/12/28/taiwan-green-energy-shortage-exporters-order-risks/"
+          "title": "SK海力士提前量產32GB HBM4E，能源效率較HBM4提升逾20%",
+          "url": "https://www.ithome.com.tw/news/181691"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "SK 海力士提前量產 32 GB HBM4E，能源效率較 HBM4 提升逾 20%",
+          "url": "https://www.ithome.com.tw/news/181691"
+        },
+        {
+          "publication": "科技日報",
+          "title": "Epoch AI 估輝達 AI 系統至 2027 年第二季將占全球 EUV 曝光產能約 8% 至 9%，HBM 用量超過 GPU 晶粒",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "長鑫存儲移出美國軍企名單，DRAM競爭添變數",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5686352"
         }
       ],
-      "text": "蘋果要求直接製造供應商在２０３０年前以百分之百再生電力生產其產品，微軟則要求部分高用量供應商在同一年前使用百分之百無碳電力。台灣企業可自由採購的綠電有限，目前沒有台廠因此遭撤單的公開案例，但若用電標準納入採購合約或評選，未達標可能影響訂單配額。",
-      "title": "台灣綠電吃緊，出口商留意採購門檻"
+      "text": "ＳＫ海力士提前量產３２ＧＢ的 HBM4E，能效較上一代提升逾兩成，讓ＡＩ加速器客戶能提早驗證。研究機構估計，到２０２７年第二季，輝達ＡＩ系統的高頻寬記憶體所需先進曝光產能，將超過其ＧＰＵ邏輯晶圓。另一方面，長鑫存儲移出美國軍企名單並不等於解除出口管制，但市場擔心其擴產加劇標準型ＤＲＡＭ競爭，牽動南亞科的報價與獲利預期。",
+      "title": "高階記憶體提前量產，標準型面臨競爭"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "國安基金上限擬翻倍至1兆元，立院初審通過",
-          "url": "https://money.udn.com/money/story/5607/9965181"
+          "title": "市場押注Fed明年1月升息，聚焦12月會議紀要",
+          "url": "https://www.ctee.com.tw/news/20261229700211-430201"
         }
       ],
-      "text": "國安基金上限擬翻倍至１兆元，已通過立院初審。修法若完成，可擴大市場劇烈波動時的護盤空間，但目前可用資金尚未因此增加，也不代表基金已進場買股。",
-      "title": "國安基金擬提高上限，仍待修法"
+      "text": "儘管川普公開要求降息，期貨市場仍高度押注明年１月升息，焦點是１２月會議紀要。若紀要強化升息預期，美債殖利率與美元可能走強，對高估值ＡＩ股形成壓力。",
+      "title": "市場押注聯準會１月升息"
+    },
+    {
+      "sources": [
+        {
+          "publication": "台股雷達早報",
+          "title": "景氣燈號連12紅，國發會看明年出口雙位數成長",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5686242"
+        }
+      ],
+      "text": "台灣景氣燈號連續１２個月亮紅燈，國發會看明年出口維持雙位數成長，有助支撐電子供應鏈獲利預期。不過，１１月景氣分數已小幅下降，明年仍要觀察高基期與美國晶片新規是否拖慢出口增速。",
+      "title": "景氣連１２紅，出口仍看雙位數成長"
+    },
+    {
+      "sources": [
+        {
+          "publication": "台股雷達早報",
+          "title": "工研院攜20家台廠布局矽光子，高明鐵秀奈米級耦光",
+          "url": "https://money.udn.com/money/story/5612/9967191"
+        }
+      ],
+      "text": "工研院攜手２０家台廠布局矽光子，高明鐵展示奈米級耦光技術。高速光模組能否放量，仍取決於光線對位與封裝良率；對設備、封裝與光通訊模組業者而言，重點是能否拿到量產訂單。",
+      "title": "台廠布局矽光子，量產看良率"
     }
   ],
   "schema_version": 1
