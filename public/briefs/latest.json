@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "editions": [
     {
-      "label": "2026-12-31",
+      "label": "2027-01-01",
       "publication": "科技日報",
       "url": "./"
     },
     {
-      "label": "2026-12-30 晚報",
+      "label": "2026-12-31 晚報",
       "publication": "科技晚報",
       "url": "./"
     },
     {
-      "label": "12/30 20:10 ～ 12/31 08:10",
+      "label": "12/31 20:10 ～ 01/01 08:10",
       "publication": "台股雷達早報",
-      "url": "https://tw-radar-site.pages.dev/e/2026-12-31-0810.html"
+      "url": "https://tw-radar-site.pages.dev/e/2027-01-01-0810.html"
     }
   ],
-  "generated_at": "2026-12-31T00:50:23.952214+00:00",
-  "lead": "台股封關前夜盤急跌７２０點，今天先看權值股有沒有買盤接手，另留意美國對中半導體管制動向，以及雲端大廠自研晶片的訂單機會。",
+  "generated_at": "2027-01-01T00:50:19.932106+00:00",
+  "lead": "台股封關失守３萬９，油價跳漲與美國升息預期升溫又壓低台指期夜盤，開年先看權值股買盤能否回流，以及新出口管制會不會拖慢半導體與ＡＩ伺服器出貨。",
   "model": "gpt-6.2-sol",
   "notes": [],
   "points": [
@@ -26,134 +26,174 @@
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "台股量縮收復3萬9，夜盤反挫720點",
-          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%80%A5%E6%8B%89749%E9%BB%9E%E5%8D%BB%E9%87%8F%E5%83%B9%E8%83%8C%E9%9B%A2-%E6%B1%9F%E5%9C%8B%E4%B8%AD%E6%80%A5%E5%96%8A%E5%88%A5%E5%81%9A%E9%8C%AF-%E9%BB%9E%E5%90%8D2%E5%A4%A7%E9%A1%9E%E8%82%A1%E8%BF%8E%E5%85%83%E6%9C%88%E8%A1%8C%E6%83%85-120900510.html"
+          "title": "台股封關失守3萬9，全年仍漲34.08%",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A12026%E5%B0%81%E9%97%9C%E6%97%A5%E4%B8%8B%E8%B7%8C%E6%94%B638835%E9%BB%9E-%E5%88%86%E6%9E%90%E5%B8%AB%E4%BC%B0%E6%98%8E%E5%B9%B4-%E7%98%8B%E7%89%9B%E8%BD%89%E6%85%A2%E7%89%9B-114033349.html"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "美伊疑慮推升油價，美股連四黑、台指期夜盤跌509點",
+          "url": "https://tw.stock.yahoo.com/news/%E5%BF%AB%E8%A8%8A-%E7%BE%8E%E8%82%A1%E5%B0%81%E9%97%9C%E6%97%A5%E8%B3%A3%E5%A3%93%E6%B9%A7%E7%8F%BE-%E6%81%90%E6%85%8C%E6%8C%87%E6%95%B8%E8%B7%B3%E6%BC%B2%E9%80%BE4-%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E9%BB%91-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E9%80%86%E5%8B%A2%E4%B8%8A%E6%BC%B2-144000826.html"
         }
       ],
-      "text": "台積電、聯發科與金融權值股尾盤拉抬，台股量縮收復３萬９千點，但外資轉為賣超１６４億元，夜盤又隨美股急跌７２０點。封關日先看權值股有沒有買盤接手，不能只憑前一日尾盤反彈判斷盤勢。",
-      "title": "台股收復３萬９千點，夜盤反跌７２０點"
+      "text": "台股全年仍漲３４．０８％，但封關日外資賣超約２１５億元，調節台積電與多檔金融股。美伊緊張推升布蘭特原油約７％，美股連四黑，台指期夜盤跌５０９點。開年先看權值股買盤能否回流；若油價居高不下，科技股評價與航空、運輸業成本都可能承壓。",
+      "title": "台股封關失守３萬９，夜盤再跌"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "美國參議院通過納入《MATCH 法案》的 S.6088，中國擴大反制規範增添半導體合規風險",
-          "url": "https://technews.tw/2026/12/30/semiconductor-supply-chain-faces-new-challenges/"
+          "title": "聯準會紀錄：通膨降溫停滯，2027 年可能再升息至少兩次",
+          "url": "https://finance.technews.tw/2026/12/31/fed-signals-more-hikes-in-2027-amid-sticky-inflation-pressure/"
         },
         {
           "publication": "科技晚報",
-          "title": "美國參議院通過納入《MATCH 法案》的法案，中國擴大反制規範，半導體供應鏈合規壓力升高",
-          "url": "https://technews.tw/2026/12/30/semiconductor-supply-chain-faces-new-challenges/"
+          "title": "聯準會會議紀錄：通膨降溫停滯，2027 年可能再升息至少兩次",
+          "url": "https://finance.technews.tw/2026/12/31/fed-signals-more-hikes-in-2027-amid-sticky-inflation-pressure/"
         },
         {
           "publication": "台股雷達早報",
-          "title": "美對中AI晶片新規將上路，北京揚言反制",
-          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%B0%8D%E4%B8%AD%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4%E5%B0%87%E6%AE%83%E5%8F%8A%E5%8F%B0%E7%81%A3-%E5%8C%97%E4%BA%AC%E8%AD%A6%E5%91%8A%E5%8D%8A%E5%B0%8E%E9%AB%94%E4%BE%9B%E6%87%89%E9%8F%88%E9%9B%A3%E9%80%83%E8%A1%9D%E6%93%8A-113837403.html"
+          "title": "Fed紀錄偏鷹，美債殖利率逼近5.2%、台幣創23年低",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%83%E5%BC%B7%E5%8B%A2%E5%A3%93%E9%A0%82-%E8%8B%B1%E9%8E%8A%E8%BF%8E2022%E5%B9%B4%E4%BB%A5%E4%BE%86%E6%9C%80%E6%85%98%E6%B7%A1%E5%B9%B4%E5%BA%A6%E8%A1%A8%E7%8F%BE-121005599.html"
         }
       ],
-      "text": "美國對中ＡＩ晶片新規將上路，北京揚言反制；另外，美國參院通過的法案擬把管制擴及晶圓產能與關鍵設備，但尚未生效。台積電與ＡＩ權值股須留意對中出貨是否受限、既有設備維修會否納管，以及北京反制是否波及台灣供應鏈。",
-      "title": "美國擬擴大對中管制，台廠留意出貨"
+      "text": "聯準會會議紀錄顯示，多數官員認為通膨降溫已停滯；經濟預測顯示，今年可能再升息至少兩次，但並非政策承諾。美債殖利率逼近５．２％、台幣創２３年低點，後續要留意外資如何調整台股配置，以及壽險業的債券評價與匯率避險成本。",
+      "title": "美國升息預期升溫，台幣創２３年低"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "《資訊報》：博通擬提供甲骨文最高 157 億美元貸款，用於採購 OpenAI 自研推論晶片",
-          "url": "https://technews.tw/2026/12/30/oracle-borrows-15-7-billion-broadcom-buy-openai-chips/"
+          "title": "美國新晶片出口管制涵蓋設備轉售與維修，中國晶圓廠面臨外商支援中斷風險",
+          "url": "https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/"
         },
         {
           "publication": "科技晚報",
-          "title": "外媒：博通擬貸款最高157億美元給甲骨文，支應採購OpenAI客製化推論晶片",
-          "url": "https://technews.tw/2026/12/30/oracle-borrows-15-7-billion-broadcom-buy-openai-chips/"
+          "title": "美國晶片設備出口管制將擴及轉售與維修，中國晶圓廠面臨既有機台維運風險",
+          "url": "https://technews.tw/2026/12/31/us-chip-controls-china-foundries-foreign-equipment-challenges/"
         },
         {
           "publication": "台股雷達早報",
-          "title": "甲骨文傳擬借157億美元採購OpenAI客製晶片",
-          "url": "https://tw.stock.yahoo.com/news/%E7%94%B2%E9%AA%A8%E6%96%87%E5%8F%88%E8%A6%81%E5%80%9F%E9%8C%A2-%E5%82%B3%E6%93%AC%E8%88%89%E5%82%B5157%E5%84%84%E7%BE%8E%E5%85%83%E8%B2%B7openai%E6%99%B6%E7%89%87-%E5%86%8D%E7%A7%9F%E7%B5%A6openai-214045083.html"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "Google自研TPU明年投片量傳逼近輝達",
-          "url": "https://money.udn.com/money/story/5612/9971926"
+          "title": "美國新晶片出口管制上路，台廠對中接單受關注",
+          "url": "https://tw.stock.yahoo.com/news/2027%E5%B9%B4%E7%B6%93%E6%BF%9F%E6%88%90%E9%95%B7%E7%8E%87%E4%BC%B0%E7%A0%B47-%E7%B6%93%E9%95%B7%E9%BE%94%E6%98%8E%E9%91%AB-%E6%A8%82%E8%A7%80%E7%9C%8B%E5%BE%85-115442916.html"
         }
       ],
-      "text": "外媒報導，博通擬提供甲骨文最高１５７億美元貸款，支應採購 OpenAI 客製推論晶片，但交易尚未獲獨立查證；Google 自研 TPU 明年投片量也傳出逼近輝達。若融資採購落地、雲端大廠加快採用自研晶片，台系晶圓代工、先進封裝與伺服器供應鏈可望受惠，聯發科、世芯－ＫＹ與創意也有機會爭取更多客製晶片訂單。",
-      "title": "自研ＡＩ晶片傳擴大採購"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "記憶體價格分化：行動DRAM喊漲，通路DDR4與SSD走跌",
-          "url": "https://money.udn.com/money/story/5612/9971928"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "海力士近70億美元買設備，長鑫競爭升溫",
-          "url": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E5%9C%8B%E8%A8%98%E6%86%B6%E9%AB%94%E5%A4%A7%E8%BB%8D%E4%BE%86%E4%BA%86-%E9%95%B7%E9%91%AB%E5%AD%98%E5%84%B2%E5%B8%82%E5%8D%A0%E8%BF%91-%E6%88%90-3%E5%BC%B5%E5%9C%96%E7%9C%8B%E6%87%82%E7%BE%8E%E5%85%89-sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E7%9A%84%E8%99%95%E5%A2%83-120003309.html"
-        }
-      ],
-      "text": "蘋果傳接受三星行動 DRAM 漲價，但華強北部分 DDR4 模組與 SSD 報價急跌；同時，海力士加碼ＡＩ記憶體設備，長鑫存儲也移出美國國防部的中國軍事企業名單。看南亞科、華邦電及威剛的獲利，得分開看產品組合與庫存成本，也要留意新增供給會不會壓縮漲價空間。",
-      "title": "記憶體報價分化，擴產增添變數"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "AWS高階AI算力預留方案漲價約一成",
-          "url": "https://money.udn.com/money/story/11162/9971707"
-        },
-        {
-          "publication": "台股雷達早報",
-          "title": "AI投資案過關，鴻海、台達電、緯創擴大赴美布局",
-          "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%8A%A0%E7%A2%BC%E5%8F%B0%E7%81%A3-%E6%8A%95%E5%AF%A9%E6%9C%83%E5%85%AC%E5%B8%8315%E5%84%84%E5%A2%9E%E8%B3%87%E6%A1%88%E9%81%8E%E9%97%9C-131004452.html"
-        }
-      ],
-      "text": "AWS 搭載輝達 B200 的高階算力預留方案漲價約一成，市場視為高階算力仍吃緊的訊號。鴻海、台達電與緯創擴大在美國的ＡＩ伺服器與研發布局，接下來要看在地供貨能否帶來更多訂單，以及新產線成本是否壓低初期毛利。",
-      "title": "高階算力漲價，台廠擴大赴美布局"
-    },
-    {
-      "sources": [
-        {
-          "publication": "台股雷達早報",
-          "title": "台積電遭勒索集團點名，外洩尚未證實",
-          "url": "https://money.udn.com/money/story/5612/9971943"
-        }
-      ],
-      "text": "目前只有勒索集團單方面聲稱，尚無法確認台積電是否有資料外洩。投資人應以公司後續說明為準，重點是客戶資料與生產營運有沒有受到影響。",
-      "title": "台積電遭勒索集團點名，外洩未證實"
+      "text": "美國今天生效的新規，除限制先進晶片製造設備輸往中國，也涵蓋中國境內相關設備的轉售與維修。中國晶圓廠仍依賴外商零件與技術支援，若支援中斷，既有機台可能降效甚至停機；台系晶圓代工、半導體設備與ＡＩ伺服器廠則要留意對中訂單的審核與出貨是否拉長。",
+      "title": "美國晶片設備新規上路，維修也納管"
     },
     {
       "sources": [
         {
           "publication": "科技日報",
-          "title": "MyData疑有近46萬戶戶籍資料遭不當下載，數發部停用有弱點的驗證程式並將強化API安全",
-          "url": "https://www.ithome.com.tw/news/181805"
+          "title": "半導體產業雙週回顧：Google 估 2027 年 AI 晶片產量接近輝達，英特爾傳獲中國客戶初步採購承諾",
+          "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/"
         },
         {
           "publication": "科技晚報",
-          "title": "MyData近46萬戶戶籍資料疑遭不當下載，數發部開放查詢並將強化API驗證",
-          "url": "https://www.ithome.com.tw/news/181805"
+          "title": "半導體雙週回顧：Google 估 2027 年 AI 晶片產量逼近輝達，英特爾傳獲中國客戶初步承諾",
+          "url": "https://semiengineering.com/chip-industry-two-weeks-in-review/"
         },
         {
-          "publication": "科技晚報",
-          "title": "MyData 疑似個資外洩波及近 46 萬戶，數發部開放線上查詢",
-          "url": "https://www.ithome.com.tw/news/181792"
+          "publication": "台股雷達早報",
+          "title": "馬斯克稱已部署逾120萬顆Blackwell晶片",
+          "url": "https://money.udn.com/money/story/5612/9974069"
         }
       ],
-      "text": "數發部估計，MyData 可能有近４６萬戶的戶籍資料遭不當下載，實際外洩範圍仍待確認，疑似涉及的資料不含銀行帳戶、信用卡、手機號碼或電子郵件。數發部已停用有弱點的驗證程式，並自１２月３０日起開放官方查詢，民眾可確認自身資料是否在疑似受影響範圍內。",
-      "title": "MyData 近４６萬戶資料疑遭下載"
+      "text": "據路透報導，Google 估計今年委外生產的ＡＩ晶片數量將與輝達大致相當；英特爾也傳出取得中國客戶的初步採購承諾，但尚未證實。另一方面，馬斯克稱已部署逾１２０萬顆 Blackwell 晶片，台系伺服器組裝、液冷與電源廠可藉此觀察高功耗機櫃需求。",
+      "title": "Google 估ＡＩ晶片產量追近輝達"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "紐時指黃仁勳協助 Megaspeed 拓展中國 AI 業務，新加坡起訴該公司涉非法轉移輝達伺服器",
+          "url": "https://technews.tw/2026/12/31/jensen-huang-singapore-megaspeed-820m-deal-bypasses-us-chip-ban/"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "紐時指黃仁勳協助 Megaspeed 拓展中國客戶業務，新加坡起訴該公司涉嫌非法轉移輝達伺服器",
+          "url": "https://technews.tw/2026/12/31/jensen-huang-singapore-megaspeed-820m-deal-bypasses-us-chip-ban/"
+        },
+        {
+          "publication": "科技日報",
+          "title": "Supermicro 投資人訴訟：吹哨者指執行長可能知悉輝達 AI 晶片走私案涉賄交易",
+          "url": "https://www.tomshardware.com/tech-industry/policy/whistleblower-claims-supermicro-ceo-knew-about-bribes-in-ai-gpu-smuggling-scheme-nvidia-inspector-allegedly-paid-off-while-middlemen-offered-colleagues-up-to-usd100-000-to-look-the-other-way-as-illicit-sales-continued-for-years"
+        },
+        {
+          "publication": "科技日報",
+          "title": "美超微股東修正證券訴狀，指輝達員工涉遭收買、放行出口稽核",
+          "url": "https://technews.tw/2026/12/31/smugglers-paid-off-nvidia-inspector-in-scheme-to-allow-2-5-billion-worth-of-chips-to-reach-china-lawsuit-claims/"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "美超微走私案訴狀指輝達員工疑遭收買",
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5689351"
+        }
+      ],
+      "text": "新加坡檢方起訴 Megaspeed，指控其非法轉移搭載輝達晶片的伺服器；另一起美超微股東訴訟則指稱，有輝達員工疑遭收買、放行出口查核。相關指控尚未經法院認定；若晶片與整機流向查核因此收緊，台系ＡＩ伺服器代工與零組件廠的驗證及交貨時程可能拉長。",
+      "title": "兩起伺服器轉運案，出貨查核受關注"
     },
     {
       "sources": [
         {
           "publication": "台股雷達早報",
-          "title": "美國原油庫存意外大增，油價跌約3%",
-          "url": "https://www.cna.com.tw/news/afe/202612310012.aspx"
+          "title": "美國對進口精煉銅課15%關稅，銅價急漲",
+          "url": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E7%AA%81%E8%A5%B2%E8%AA%B2%E9%8A%85%E9%97%9C%E7%A8%85-%E5%85%83%E6%97%A6%E8%B5%B7%E7%B2%BE%E7%85%89%E9%8A%85%E5%BE%B515-2028%E5%B9%B4%E7%BF%BB%E5%80%8D-%E7%BE%8E%E9%8A%85-%E5%BA%A6%E7%8B%82%E9%A3%8611-132240213.html"
         }
       ],
-      "text": "美國原油庫存意外大增，暫時蓋過中東供應疑慮，油價下跌約３％。若油價續跌，航空業的燃油成本有望減輕，塑化股則要留意庫存跌價壓力。",
-      "title": "油價跌約３％，航空與塑化影響不同"
+      "text": "美國對進口精煉銅課徵１５％關稅，銅價急漲，線纜、銅箔與銅箔基板廠面臨成本壓力。能否及時調價是觀察重點，有低價庫存與來不及轉嫁成本的業者，獲利影響可能不同。",
+      "title": "美國對進口精煉銅課稅，銅價急漲"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "資安週報：MyData 近 46 萬戶戶籍資料疑外洩，Cloudflare 指 12 月資安應變求助量暴增 30 倍",
+          "url": "https://www.ithome.com.tw/news/181841"
+        },
+        {
+          "publication": "科技日報",
+          "title": "MyData疑外洩近46萬戶個資，數發部將寄紙本通知、政院要求全面檢討資安",
+          "url": "https://www.ithome.com.tw/news/181838"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "資安週報：MyData近46萬戶戶籍資料疑外洩，Cloudflare稱12月以來應變求助量增至30倍",
+          "url": "https://www.ithome.com.tw/news/181841"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "MyData疑外洩45.9萬戶資料，數發部將寄紙本通知、政院要求全面檢討資安",
+          "url": "https://www.ithome.com.tw/news/181838"
+        }
+      ],
+      "text": "MyData 的戶籍及身分證相關資料疑遭不當下載，估計涉及近４６萬戶，實際外洩範圍仍未確認。民眾已可線上查詢，數發部也將與內政部合作寄發紙本通知；行政院要求全面檢討平台功能與安全性，目前尚未承諾賠償。",
+      "title": "MyData 近４６萬戶資料疑外洩"
+    },
+    {
+      "sources": [
+        {
+          "publication": "科技日報",
+          "title": "美國點名四類面臨 AI 研究風險的密碼技術，籲加速移轉至後量子密碼學",
+          "url": "https://www.ithome.com.tw/news/181835"
+        },
+        {
+          "publication": "科技日報",
+          "title": "報導稱美國五機關敦促加速導入後量子密碼，指 AI 發現部分公鑰密碼弱點",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
+        },
+        {
+          "publication": "科技晚報",
+          "title": "美國五機構首度點名四類受 AI 研究進展影響的密碼技術，籲加速移轉至後量子密碼",
+          "url": "https://www.ithome.com.tw/news/181835"
+        },
+        {
+          "publication": "台股雷達早報",
+          "title": "美國加速汰換高風險加密技術，台系資安迎換裝需求",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E5%AE%89%E5%B1%80%E5%86%8D%E7%A4%BA%E8%AD%A6-ai%E5%A8%81%E8%84%85%E8%AE%93%E6%AF%94%E7%89%B9%E5%B9%A3%E6%8C%A8%E6%89%93-%E5%8D%BB%E8%AE%937%E6%AA%94%E8%B3%87%E5%AE%89%E8%82%A12026%E5%B9%B4%E7%BF%BB%E5%80%8D-160745728.html"
+        }
+      ],
+      "text": "美國五個聯邦機構呼籲加快移轉至後量子密碼，優先處理高價值資產及保存長期敏感資料的系統；聯合聲明未訂統一移轉期限，也未認定已有立即且廣泛的威脅。若金融與企業客戶跟進，投資人可觀察中華資安、創泓等台廠能否把合規需求轉為專案收入。",
+      "title": "美方促加快後量子密碼換裝"
     }
   ],
   "schema_version": 1
